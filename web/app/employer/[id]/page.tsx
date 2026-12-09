@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { getEmployer, getFilings } from "../../../lib/data";
 import Explanation from "./Explanation";
+import { explain } from "../../../lib/explain";
 
 const v = (x: unknown) => (x == null || x === "" ? "" : String(x));
 const money = (x: unknown) => (x == null ? "" : `$${Math.round(Number(x)).toLocaleString()}`);
@@ -10,6 +11,7 @@ export default async function EmployerPage({ params }: { params: Promise<{ id: s
   const e = getEmployer(id);
   if (!e) notFound();
   const filings = getFilings(id);
+  const ex = e.risk_tier !== "LOW" ? await explain(e.employer_id) : null;
   const reasons = e.score_reasons ? e.score_reasons.split("; ") : [];
   const row = (label: string, value: unknown) => (
     <tr key={label}><th scope="row">{label}</th><td>{v(value)}</td></tr>
@@ -33,7 +35,7 @@ export default async function EmployerPage({ params }: { params: Promise<{ id: s
           ) : (
             <p>No scored rule fired.</p>
           )}
-          {e.risk_tier !== "LOW" && <Explanation id={e.employer_id} />}
+          {ex && <Explanation text={"text" in ex ? ex.text : null} />}
         </section>
 
         <section className="panel">

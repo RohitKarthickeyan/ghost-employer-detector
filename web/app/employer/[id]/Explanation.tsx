@@ -1,15 +1,5 @@
-"use client";
-import { useEffect, useState } from "react";
-
-export default function Explanation({ id }: { id: string }) {
-  const [text, setText] = useState<string | null>();
-  useEffect(() => {
-    fetch(`/api/explain/${encodeURIComponent(id)}`)
-      .then((r) => r.json())
-      .then((r) => setText(r.text ?? null), () => setText(null));
-  }, [id]);
-  if (text === undefined) return <p className="explain muted">Generating explanation...</p>;
-  if (text === null) return <p className="explain muted">Explanation unavailable.</p>;
+export default function Explanation({ text }: { text: string | null }) {
+  if (!text) return <p className="explain muted">Explanation unavailable.</p>;
   return (
     <section className="explain">
       {text.split("\n").filter(Boolean).map((p, i) => <p key={i}>{p}</p>)}
