@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence with a confirmed FEIN, but it lists this employer's entity status as \"NOT REGISTERED\" while its right to transact is \"ACTIVE\". The employer holds one certified filing, with six employers sharing its address, three sharing its phone, and three sharing its point of contact, all within a linked group of 10. The certified wage on that filing averages $230,000 against a prevailing wage of $142,958, and the single job title, occupation code and worksite state are all the same. These figures are consistent with registry records that disagree with each other about the entity's standing, alongside contact details that overlap across several other employers. The first thing to verify is the entity's current status on the Texas Secretary of State's public search, using the FEIN or exact name, to see whether the \"NOT REGISTERED\" label still appears. The most plausible innocent explanation is that the advisory firm is registered under a related or differently named entity, or as a foreign entity, so the label reflects a naming or registration-category mismatch, and that the shared address, phone and contact belong to affiliated entities or a common filing agent. This would need ruling out before anything else.\n\nPut it simply: Texas registry records for this employer give two different answers about whether it is registered, so someone should check the registry directly.",
+  "model": "claude-sonnet-5-5",
+  "key": "SIXTH STREET SPECIALTY LENDING ADVISERS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 460,
+    "output_tokens": 1503,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

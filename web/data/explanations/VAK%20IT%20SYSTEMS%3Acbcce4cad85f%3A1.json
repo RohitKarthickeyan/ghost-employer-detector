@@ -1,0 +1,11 @@
+{
+  "text": "Vak IT Systems Inc of Irving holds 81 certified filings and sits in a phone-sharing group of 8 employers, an address-sharing group of 5 and a point-of-contact group of 4, and those links place it in one connected component of 8. The component is tied together by address, phone and contact fields at once, which is more than a headcount of the grouping. The employer is absent from the USCIS hub, its adjudicated count is 0, and its conversion ratio is undefined because no aligned positions exist to divide by. The Texas registry confirmed the FEIN and shows the entity ACTIVE with right to transact ACTIVE and one officer listed. Its 81 filings cover 20 job titles, 5 occupation codes and 18 worksite states, with an average wage of $92,130 against an average prevailing wage of $91,242. Together these figures are consistent with several employer records being reached through the same contact channels while the USCIS hub shows no matching activity for this one. First, call the shared phone number and ask which businesses it answers for. The most plausible innocent explanation is that a common outside administrator, such as an HR or immigration filing service, handles contact details for several unrelated clients, while the multi-state spread reflects an IT consulting firm placing staff at client sites.\n\nPut it simply: this company's records share a phone number, address or contact person with other employers and it does not appear in the USCIS hub data, which is a reason for a person to check, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "VAK IT SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 2000,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry search for Provate Inc. in McKinney returned no result, though the registry's evidence was usable, and the employer falls in an address cluster of 5 and a representation cluster of 5 while holding 3 certified filings. Those filings show an average annual wage of 225,617 against an average prevailing wage of 187,880, across 2 job titles, 1 occupation code and 1 worksite state. One adjudicated petition appears in the broader count, none are matched, so the conversion ratio is undefined; entity status, right to transact and the lottery-withdrawal figure are unavailable. This is consistent with an employer name on federal filings that does not line up with a Texas registry record, alongside an address and a representation grouping that other employers also appear in. The first check is to search the Texas Secretary of State business database by hand for Provate Inc. and close spelling variants, and note whether any entity appears at the McKinney address. The most plausible innocent explanation is that the business is registered under a different legal name, or as an out-of-state entity, while the shared address and representation reflect a common office suite or one law firm filing for several clients.\n\nPut it simply: the Texas business registry search returned no match for this employer's name, and its address and representation are each shared with other employers, so a person should check the name by hand.",
+  "model": "claude-sonnet-5-5",
+  "key": "PROVATE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 434,
+    "output_tokens": 2323,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

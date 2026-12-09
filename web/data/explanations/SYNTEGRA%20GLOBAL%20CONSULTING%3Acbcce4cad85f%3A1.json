@@ -1,0 +1,11 @@
+{
+  "text": "Syntegra Global Consulting Inc holds 13 certified filings that cover worksites in 4 states, 4 occupation codes and 8 job titles, and it falls in an address grouping of 7 employers within a linked component of 8. The average annual wage is 82,914 against an average prevailing wage of 81,101, which are close, although a wages-below-market rule appears in the score reasons and no per-filing figures were provided for it. A shared address together with certified work spread across four states is consistent with filings made from one location for placements elsewhere, and the address grouping carries weight here only because of that dispersion. The first thing to verify is the filed street address: search it in a browser and a map view to see what kind of building it is and who else is listed there. The most plausible innocent explanation is that this Leander consulting firm places staff at client sites in several states and uses a multi-tenant or shared-suite address, which would account for both the shared address and the dispersion.\n\nPut it simply: the records group this employer's address with other employers and show its 13 certified filings spread across four states, which merits a human check but does not by itself show anything wrong.",
+  "model": "claude-sonnet-5-5",
+  "key": "SYNTEGRA GLOBAL CONSULTING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1716,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

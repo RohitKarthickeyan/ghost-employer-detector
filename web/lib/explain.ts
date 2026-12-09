@@ -117,20 +117,42 @@ export type Result = Explanation | { error: "not_found" | "low_tier" | "unavaila
 
 type Opts = { client?: Pick<Anthropic, "messages">; regenerate?: boolean; dataVersion?: string; promptVersion?: string };
 
+// Committed, pre-warmed cache (`npm run warm`) shipped with the app; Vercel can only write /tmp.
+const BUNDLED = path.join(process.cwd(), "data", "explanations");
+const inflight = new Map<string, Promise<Result>>();
+let lastLive = 0;
+
 export async function explain(id: string, o: Opts = {}): Promise<Result> {
   const e = getEmployer(id);
   if (!e) return { error: "not_found" };
   if (e.risk_tier === "LOW") return { error: "low_tier" };
   const key = `${id}:${o.dataVersion ?? getMeta().data_version}:${o.promptVersion ?? PROMPT_VERSION}`;
-  // ponytail: Vercel only allows /tmp (per instance, lost on cold start); shared store (Upstash Redis) if cost matters
-  const dir = process.env.EXPLAIN_CACHE_DIR ?? (process.env.VERCEL ? "/tmp/explanations" : path.join(process.cwd(), ".cache", "explanations"));
-  const file = path.join(dir, encodeURIComponent(key) + ".json");
+  const dir = process.env.EXPLAIN_CACHE_DIR ?? (process.env.VERCEL ? "/tmp/explanations" : BUNDLED);
+  const name = encodeURIComponent(key) + ".json";
+  const file = path.join(dir, name);
   if (!o.regenerate) {
-    try {
-      return { ...JSON.parse(await readFile(file, "utf8")), cached: true };
-    } catch {}
+    for (const f of process.env.EXPLAIN_CACHE_DIR ? [file] : [path.join(BUNDLED, name), file]) {
+      try {
+        return { ...JSON.parse(await readFile(f, "utf8")), cached: true };
+      } catch {}
+    }
   }
   if (!o.client && !process.env.ANTHROPIC_API_KEY) return { error: "unavailable" };
+  if (process.env.VERCEL) {
+    // ponytail: per-instance dedupe and 1 live call per 10 s; shared store (Upstash Redis) if traffic grows
+    const pending = inflight.get(key);
+    if (pending) return pending;
+    if (Date.now() - lastLive < 10_000) return { error: "unavailable" };
+    lastLive = Date.now();
+    const p = generate(e, key, dir, file, o).finally(() => inflight.delete(key));
+    inflight.set(key, p);
+    return p;
+  }
+  return generate(e, key, dir, file, o);
+}
+
+async function generate(e: Employer, key: string, dir: string, file: string, o: Opts): Promise<Result> {
+  const id = e.employer_id;
   try {
     const client = o.client ?? new Anthropic();
     const r = await client.messages.create({

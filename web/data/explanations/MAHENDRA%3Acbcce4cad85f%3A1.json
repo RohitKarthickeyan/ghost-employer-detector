@@ -1,0 +1,11 @@
+{
+  "text": "Mahendra Inc of Plano holds 30 certified filings, yet it is absent from the USCIS employer hub, shows 0 adjudicated petitions, and has an undefined conversion ratio because there were no aligned positions to divide by. All 30 filings show one job title, one occupation code and one worksite state, with an average wage of 114,607 against an average prevailing wage of 103,210. That uniformity is consistent with the template-filing rule, and the score also includes an extreme-burst rule that has no figure among the fields provided. The Texas registry returned usable evidence, but its name search produced no result, and the employer shares an address with a group of 3 employers where the group as a whole shows zero adjudicated petitions. First, search the exact legal name and obvious spelling variants in the Texas Secretary of State public business search to see whether any entity appears. The most plausible innocent explanation is that the employer is registered or petitions under a different legal name, or as an out-of-state entity, so name matching missed it.\n\nPut it simply: this employer has 30 certified filings on record, but the other records compared show no matching petition activity and the state registry name search found nothing, so a person should check whether the name is recorded differently.",
+  "model": "claude-sonnet-5-5",
+  "key": "MAHENDRA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1854,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

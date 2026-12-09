@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, but lists the entity as INACTIVE with the right to transact shown as FRANCHISE TAX ENDED, while the records show 2 certified filings. It also sits in groups of 6 employers sharing an address, 4 sharing a phone number, and 6 sharing a point of contact. That combination is consistent with a registry status that does not match current certified filing activity, alongside contact details that overlap with other employers. For balance, the average certified wage is 184,811.95 against an average prevailing wage of 122,772, and the filings cover 2 job titles in 1 occupation code in 1 state. The first thing to verify is the entity's current status on the Texas Comptroller's franchise tax account search, to see whether the ended franchise tax status is current or has been cured. The most plausible innocent explanation is that this is part of a large corporate family whose related entities share an address, phone and filing contact, and that the inactive status reflects a restructuring or a move of the tax account to a related entity.\n\nPut it simply: The Texas registry lists this employer as inactive with franchise tax ended while it holds 2 certified filings, and it shares an address, phone and contact person with a few other employers, so the records need a human check before any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "AT AND T MANAGEMENT SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 468,
+    "output_tokens": 1374,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

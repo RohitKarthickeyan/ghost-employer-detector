@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry lists Modernbuild Construction LLC as INACTIVE with its right to transact shown as \"FRANCHISE TAX INVOLUNTARILY ENDED,\" and it confirmed the employer's FEIN, while the employer holds 4 certified filings. The score also reflects a formation date within 18 months of the first filing, and 21 employers share this employer's representation, though its address, phone and point of contact are shared with no other employer. Together these are consistent with a recently formed entity whose state standing is no longer current, yet which continues to appear in federal filing records. The certified wage averages $92,893.25 against an average prevailing wage of $84,515.50, across 2 job titles, 2 occupation codes and 1 worksite state, so nothing in the wage or dispersion fields adds to the picture. The first check is to look the entity up on the Texas Secretary of State and Comptroller sites and note when and why the franchise tax status ended. The most plausible innocent explanation is an administrative franchise tax lapse at a small construction firm that remains in business, with the shared representation being one law firm or filing agent serving many clients.\n\nPut it simply: The state registry lists this company as inactive with its franchise tax status ended even though it holds four certified filings, which is a mismatch between records for a person to check, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "MODERNBUILD CONSTRUCTION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1712,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

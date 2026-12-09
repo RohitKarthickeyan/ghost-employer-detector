@@ -1,0 +1,11 @@
+{
+  "text": "Qubitz Tech Systems LLC of Frisco holds 76 certified filings, but it does not appear in the USCIS hub data and shows 0 adjudicated petitions, so its conversion ratio is undefined rather than zero. The 76 filings span only 2 job titles, 1 occupational code and 2 worksite states, with an average offered wage of $101,856 against an average prevailing wage of $101,770. The employer also sits in an address cluster of 6 and shares phone and point-of-contact details with one other employer, forming a linked pair. The pattern is consistent with a block of certifications that has no matching petition records, filed in a narrow, repetitive form, and tied to contact details held in common. The first check is to search the USCIS H-1B Employer Data Hub for \"Qubitz Tech Systems\" with the spelling corrected, since the filings read \"SYSYTEMS\". The most plausible innocent explanation is that this typo broke the name match, so petitions may exist under the correct spelling, and the shared contacts may simply reflect a common office or preparer.\n\nPut it simply: this employer has 76 certified filings but no matching entry in the federal petition data we checked, and it shares contact details with one other employer, so a person should confirm whether the records line up.",
+  "model": "claude-sonnet-5-5",
+  "key": "QUBITZ TECH SYSYTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 2016,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Ramsons Innovations INC of Irving holds 20 certified filings but does not appear in the USCIS employer hub, and the records show 0 adjudicated petitions, so its conversion ratio is undefined rather than zero. Its average offered wage is $92,122.57 against an average prevailing wage of $92,119.97, and those 20 filings span 10 job titles, 5 occupation codes and 3 worksite states. Its address is shared by 12 employers, while its phone and point-of-contact groupings each have a size of 1, so the address is the only contact detail shared here. These records are consistent with an employer whose federal petition activity cannot be corroborated, with wages set at the prevailing level, and with filings spread across several states from a shared address. The Texas registry did not return usable evidence, so nothing can be drawn from that source either way. First, search the exact employer name in the USCIS H-1B Employer Data Hub and confirm whether any record exists. The most plausible innocent explanation is that the company files petitions under a different legal or trade name than the one on its certifications, and that the shared address is a multi-tenant office building.\n\nPut it simply: this employer holds 20 certified filings, but the records provided show no matching federal petition activity for it, and that gap should be checked against a possible name difference before anything else is concluded.",
+  "model": "claude-sonnet-5-5",
+  "key": "RAMSONS INNOVATIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 451,
+    "output_tokens": 1903,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

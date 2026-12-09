@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence confirming the employer's FEIN, yet its entity status reads NOT REGISTERED while its right to transact reads ACTIVE. The employer also falls in a representation cluster of 15 employers and an address cluster of 12, and holds 7 certified filings. Those two registry fields contradict each other, which is consistent with a registration record that is out of step with the employer's other state records. The shared address and representation groupings are the only links to other employers: the phone, point-of-contact and component counts are all 1, so the size of the groupings is not itself evidence. The filings show 6 distinct job titles under 1 occupation code across 2 worksite states, with an average offered wage of 126,369 against an average prevailing wage of 107,168. Of 3 adjudicated petitions, 2 matched, a conversion ratio of 0.67. The first check is to search the Texas Secretary of State records by this employer's name and FEIN and see which status appears. The most plausible innocent explanation is that the entity is filed under a slightly different legal name or as a foreign entity, so the status field misreads a registration that is in good standing.\n\nPut it simply: Two Texas records for this employer disagree about whether it is registered, so a person should look up its current registration status.",
+  "model": "claude-sonnet-5-5",
+  "key": "GLOBAL BUSINESS AND TECHNOLOGIES ASSOCIATES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 451,
+    "output_tokens": 1558,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

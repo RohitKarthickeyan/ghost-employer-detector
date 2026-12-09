@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records, which returned usable evidence with a confirmed FEIN, list HAZION LLC as INACTIVE with its right to transact shown as FRANCHISE TAX ENDED, while the employer holds 2 certified filings. It also sits in an address cluster of 5 and a representation cluster of 6, and its point of contact is shared within a group of 2. These figures are consistent with an entity whose state standing has lapsed while it still appears in federal filing records, alongside shared address and representation attributes. The wage pair is near equal, with an average of $57,250 against an average prevailing wage of $57,096, and both adjudicated records matched. Verify first the entity's franchise tax status and the date it ended, by searching the name in the Texas Comptroller's public lookup. The most plausible innocent explanation is an administrative franchise tax lapse at a small business that is still operating, with the shared representation reflecting a common filing representative and the shared address a multi-tenant building.\n\nPut it simply: Texas records show this company as inactive with its franchise tax ended, even though it holds 2 certified filings, and that mismatch needs a person to check it.",
+  "model": "claude-sonnet-5-5",
+  "key": "HAZION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 434,
+    "output_tokens": 1294,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

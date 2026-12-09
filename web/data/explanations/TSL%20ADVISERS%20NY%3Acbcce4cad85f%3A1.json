@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence that confirms the FEIN, and it lists TSL Advisers - NY, Inc. as NOT REGISTERED with right to transact FORFEITED and zero officers on record. The employer holds 1 certified filing. That filing lists an average wage of $240,000 against a prevailing wage of $179,088, with one job title, one occupation code and one worksite state. The employer is also in a connected group of 10, sharing an address with 6 employers, a phone number with 3, and a point of contact with 3. That is consistent with common contact details across several records while the state record shows no active standing and no named officers. The first thing to verify is the entity's current status on the Texas Comptroller franchise tax account lookup or the Secretary of State search, including whether a re-registration or successor entity exists under the same name or FEIN. The most plausible innocent explanation is an administrative lapse, such as a missed franchise tax report, at a firm whose \"NY\" name suggests a New York base and which shares office space and an outside filing contact with related entities.\n\nPut it simply: The Texas registry shows this company's right to transact business as forfeited with no officers listed, and it shares an address, a phone number and a point of contact with other employers, so the records merit a human look.",
+  "model": "claude-sonnet-5-5",
+  "key": "TSL ADVISERS NY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1992,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for this employer's name returned no result, and that evidence was flagged usable. The employer also shares a point of contact with a group of three employers and an address with a group of three. Its nine certified filings span six job titles, five occupation codes and six worksite states, with an average offered wage of $90,055 against an average prevailing wage of $88,897. The conversion ratio is 0, with 0 matched adjudicated petitions and 3 adjudicated overall. Those counts are separate measures and neither explains the other. Together these figures are consistent with an employer whose name, contact and address details overlap with other employers' while the registry shows no matching entity. First, search the Texas Secretary of State business database for \"Sysconsult\" and variants, and compare any hit with the legal name and Frisco address on the certified filings. The most plausible innocent explanation is that the business is registered under a different legal name, a trade name or another state's registry, and that a shared immigration filing contact or office building accounts for the overlaps.\n\nPut it simply: a Texas registry search under this company's name found nothing, and it shares a contact person and an address with other employers, so someone should check whether it is registered under a different name.",
+  "model": "claude-sonnet-5-5",
+  "key": "SYSCONSULT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 446,
+    "output_tokens": 2106,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

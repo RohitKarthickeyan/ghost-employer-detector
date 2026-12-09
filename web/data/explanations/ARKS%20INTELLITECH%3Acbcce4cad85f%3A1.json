@@ -1,0 +1,11 @@
+{
+  "text": "The employer holds 11 certified filings spanning 5 job titles, 3 occupation codes and worksites in 5 states, and it sits in an address grouping of 4 employers and a representation grouping of 22 employers. Its average offered wage is $109,031 against an average prevailing wage of $108,933, and 5 adjudicated petitions matched, for a conversion ratio of about 0.45. These figures are consistent with positions certified at many locations under shared filing arrangements, with pay recorded almost exactly at the benchmark, and the score also reflects a template-filings rule that has no figure among these fields. The Texas registry did not return usable evidence, so that source adds nothing either way. The first thing to verify is whether the filed McKinney address is a real suite this employer occupies, by checking it in a browser and calling the listed contact number. The most plausible innocent explanation is an IT consulting firm (sector 54) placing certified positions at client sites in several states, using a multi-tenant office building and the same immigration law firm or filing agent as many other clients, which would produce this dispersion, address sharing and templated paperwork.\n\nPut it simply: this employer's certified filings cover five states, share an address with three other employers and a filing representative with others, and list pay nearly identical to the government benchmark, which is worth a human check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "ARKS INTELLITECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 1599,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

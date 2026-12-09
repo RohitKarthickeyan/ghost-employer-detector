@@ -1,0 +1,11 @@
+{
+  "text": "Eight employers share a point of contact with Noah Wireless LLC, and the address, phone and representation groupings each contain 4 employers within a linked group of 5. The registry search for this name also returned no result, and the registry's evidence was usable. The employer holds 3 certified filings, with an average wage of $84,167 against an average prevailing wage of $83,186, so those two figures are close. These records are consistent with several employers' filings being tied together by common contact details, alongside a name that did not match in the Texas registry. The first thing to verify is whether the Texas Secretary of State business search shows an entity filed under a different legal name or assumed name that matches this Stafford address. The most plausible innocent explanation is that this is a retail wireless business registered or operating under another name, with related stores or an outside preparer or law firm supplying the shared address, phone and contact.\n\nPut it simply: the state registry search found no business under this exact name, and several employers' filings list the same contact details, which is a reason for a person to check the records and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "NOAH WIRELESS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 429,
+    "output_tokens": 1419,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

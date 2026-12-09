@@ -1,0 +1,11 @@
+{
+  "text": "AG Fintax in Frisco holds 5 certified filings, and its score of 48 rests mainly on the rule filed_before_registration (+40), with a smaller addition for no officers on record (officerCount 0). The registry did return usable evidence: it confirmed the FEIN and shows the entity and its right to transact as ACTIVE. Those figures are consistent with certified filings that carry dates earlier than the entity's registration record, alongside a thin public record of who runs the entity. The remaining fields give no further contradiction: the average wage is 99,290 against an average prevailing wage of 95,367.8, and the 5 filings span 4 job titles, 2 occupation codes and 2 worksite states. The first thing to verify is the entity's registration date on the Texas Secretary of State search, compared with the date of the earliest certified filing. The most plausible innocent explanation is that the business filed under an earlier or out-of-state registration, or a predecessor entity, before registering in Texas, and that its officers are simply listed elsewhere or not filed.\n\nPut it simply: Texas records show this employer as active, but a rule flagged that its certified filings may predate its registration and the registry lists no officers, so a person should check the dates.",
+  "model": "claude-sonnet-5-5",
+  "key": "AG FINTAX:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 424,
+    "output_tokens": 1329,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

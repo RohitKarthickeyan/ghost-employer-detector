@@ -1,0 +1,11 @@
+{
+  "text": "Han IT Inc holds 30 certified filings, and its average offered wage of $84,040.40 matches its average prevailing wage of $84,040.40. Its records also fall in a representation cluster of 21 employers and an address cluster of 6 employers, and the filings are flagged as templated. Those filings cover one occupational code and three job titles but three worksite states, which is why the dispersed-worksites rule fired alongside the address cluster. This is consistent with filings prepared from a common template and a common preparer, with worksites spread beyond the shared Farmers Branch address. The first check is to call the phone number on the filings and ask whether Han IT Inc operates from the listed address. The most plausible innocent explanation is that the address is a multi-tenant office building and the 21-employer representation cluster is one law firm or filing agent serving many clients. A single occupation placed at client sites in three states would also fit an ordinary consulting business paying the prevailing wage. The Texas registry returned usable evidence that the FEIN is confirmed and the entity is active with a right to transact, so nothing there points the other way.\n\nPut it simply: Han IT Inc's 30 certified filings show an average wage equal to the required wage, and its records sit in a group of 6 employers at one address and a group of 21 sharing representation, which warrants a look but is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "HAN IT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 470,
+    "output_tokens": 1510,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

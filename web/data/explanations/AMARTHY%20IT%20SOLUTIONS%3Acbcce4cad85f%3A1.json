@@ -1,0 +1,11 @@
+{
+  "text": "AMARTHY IT SOLUTIONS LLC of Austin holds 140 certified filings, and its records fall in a shared point-of-contact group of 3 employers, an address group of 3, and a phone group of 2. Those filings list 96 distinct job titles across 27 occupation codes and 3 worksite states, with an average offered wage of $96,544 against an average prevailing wage of $95,432. This is consistent with separate employer records that share contact details while the filings spread across many roles and locations at wages sitting essentially at the required level. The first thing to verify is the shared phone number: call it and ask which of the grouped businesses it belongs to and who handles its filings. The most plausible innocent explanation is that a common immigration law firm, staffing consultant or registered agent supplies the contact details for several clients, and that an IT consulting firm placing people at client sites would naturally list many titles and states.\n\nPut it simply: this employer's records share an address, a phone and a contact with a small number of other employers, and its listed wages sit very close to the required minimum, which is a reason to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMARTHY IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 477,
+    "output_tokens": 1716,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming the FEIN, and it lists the entity status as NOT REGISTERED with right to transact shown as FRANCHISE TAX ENDED and no officers on record. The employer holds one certified filing, with one job title, one occupation code, one worksite state, and average wage and prevailing wage both listed as 108,243. Address, phone, and point of contact (both person and email) each link a group of three employers, and the connected component is also three, so the same small group appears to recur across several attributes rather than just one. A fourth link, a representation cluster, groups 14 employers. These figures are consistent with a registry record that does not match the employer's current filing activity, alongside overlapping contact details with a small set of other employers. The first thing to verify is the entity's current status on the Texas Comptroller's franchise tax account search and the Secretary of State lookup, to see whether the lapse is still shown. The most plausible innocent explanation is a corporate group in which this general partner entity files under its own name while a related entity holds the active registration, and shares an office, phone, and contact person with its affiliates.\n\nPut it simply: Texas records show this employer as not registered with its franchise tax ended, yet it holds one certified filing and shares an address, phone number, and contact with two other employers, which a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "SUNOCO LOGISTICS PARTNERS GP:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 476,
+    "output_tokens": 1224,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

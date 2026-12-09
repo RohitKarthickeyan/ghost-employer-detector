@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, and it lists the entity as NOT REGISTERED, with right to transact FORFEITED and 0 officers on record, while the employer holds 2 certified filings. Its records also show 3 adjudicated petitions with 0 matched, a conversion ratio of 0, 9 employers at its address and 22 in its representation grouping, with no shared phone or point of contact. The two certified wage figures are an average of $120,225 against an average prevailing wage of $85,633.50.\n\nThese figures are consistent with a filer whose state registration standing does not line up with its federal records. The address and representation overlaps are shared attributes and add nothing on their own. The first check is to search the Texas Secretary of State or Comptroller records by name and FEIN and confirm the current status and the date of the forfeiture. The most plausible innocent explanation is an administrative forfeiture, such as a missed franchise tax report, that was or can be cured by reinstatement, or filings made under the Ameri100 name that sit with a related registered entity.\n\nPut it simply: the Texas registry lists this employer as not registered with its right to transact forfeited, yet it holds 2 certified filings, so a person should check its registry status.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMERI AND PARTNERS DBA AMERI100:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1956,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

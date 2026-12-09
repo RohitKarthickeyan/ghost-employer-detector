@@ -1,0 +1,11 @@
+{
+  "text": "The 11 certified filings for Spectra Tekshapers LLC show an average offered wage of $94,980.36 and an average prevailing wage of $94,980.36, the same figure, and the employer is absent from the USCIS Employer Data Hub. The filings also trigger the rule for a high burst of filings, for which no figure is among the fields given. Those 11 filings span 9 job titles, 5 occupation codes and 5 worksite states, which reads as one observation of broad dispersion. The records also carry shared-contact flags for address, phone, point of contact and representation, and place the employer in a linked group of 6 employers. This combination is consistent with wage levels set exactly at the legal minimum, positions spread widely across roles and states, and no matching USCIS record, though the conversion ratio is undefined because no positions aligned and the Texas registry did not return usable evidence. The first thing to verify is whether the employer appears in the USCIS H-1B Employer Data Hub search under a variant spelling, trade name or prior legal name. A plausible innocent explanation is a Houston consulting firm that places staff at client sites in several states, pays at the required level, and is listed under a different name, with the shared contacts coming from a common filing agent or law firm.\n\nPut it simply: the 11 certified filings list the same average pay as the government's required pay level, and the USCIS employer lookup returned no record under this name, which is a reason to check and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "SPECTRA TEKSHAPERS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 1668,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

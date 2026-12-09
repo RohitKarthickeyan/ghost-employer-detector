@@ -1,0 +1,11 @@
+{
+  "text": "Itek Info Inc, a Dallas employer, holds 123 certified filings but 14 matched adjudicated petitions, a conversion ratio of 0.114, and it sits in an address cluster of 5 employers and a representation cluster of 8. Its filings span 13 job titles, 4 occupation codes and 5 worksite states, which I read as one observation of dispersed placement. The average wage on its filings is $111,652 against an average prevailing wage of $110,004, which are close. Together these figures are consistent with a pattern in which certified positions are not matched by petition records, alongside shared address and representation links with other employers. The first thing to verify is the Dallas address on the filings: look it up and call to ask whether Itek Info occupies a suite there. The most plausible innocent explanation is an IT services firm placing staff at client sites in several states, using a filing firm that other employers also use, in a multi-tenant office building, with many certifications unused or not yet petitioned. The Texas registry did not return usable evidence for this employer, so no registry finding is drawn either way.\n\nPut it simply: the records show 123 certified filings but only 14 matched petitions, and the employer shares an address with other employers, so a person should check whether the records line up.",
+  "model": "claude-sonnet-5-5",
+  "key": "ITEK INFO:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 1676,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

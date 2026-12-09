@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence listing this employer's entity status as NOT REGISTERED while its right to transact shows ACTIVE, with zero officers on record, for an employer holding one certified filing. That pairing is consistent with Texas records that disagree about whether the entity is registered, and the employer also sits in an address grouping of 15 employers and a representation grouping of five. Those grouping sizes alone prove little. The filing itself looks internally consistent: one job title, one occupation code, one worksite state, and an average wage of 110,573 against a prevailing wage of 110,573. The one adjudicated petition is matched to the one aligned certified position, which is a record of adjudication and not a statement about approval. The first check is to search the Texas Secretary of State and Comptroller records by name and FEIN and confirm what kind of registration is on file. The most plausible innocent explanation is that this is a South Carolina entity transacting in Texas under a foreign registration, so the NOT REGISTERED label may reflect registration type or naming rather than a gap in its standing.\n\nPut it simply: Texas records for this employer disagree, one listing it as not registered and another listing its right to transact as active, and a person should check which is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "OWEN ELECTRIC STEEL OF SC:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 444,
+    "output_tokens": 1545,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

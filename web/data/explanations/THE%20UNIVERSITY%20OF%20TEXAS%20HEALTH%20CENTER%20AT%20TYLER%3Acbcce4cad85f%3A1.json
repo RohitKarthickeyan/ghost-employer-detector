@@ -1,0 +1,11 @@
+{
+  "text": "The employer holds 21 certified filings, and its filings share a point of contact (person and email) in a group of four employers. Separate groups of three share its address and its phone number, and it sits in a three-employer linked component marked reviewable. Those filings carry 16 distinct job titles across 7 occupation codes in one worksite state, with an average offered wage of $161,309 against an average prevailing wage of $59,193. The employer does not appear in the USCIS hub data, adjudicated counts are 0, and the conversion ratio is undefined because there were no aligned positions to divide by. The Texas registry did not return usable evidence, so nothing is inferred from it.\n\nThese figures are consistent with several employers' filings being routed through the same contact, address and phone, which is the overlap the records-comparison rules are built to surface. The first thing to verify is whether the shared point-of-contact name and email on the filings match a published university directory listing, such as a central human resources or faculty-affairs office. The most plausible innocent explanation is that this is a University of Texas institution whose filings are handled by a shared administrative office, which would also explain the common contact details and the wide range of titles in a single state.\n\nPut it simply: this employer's filings share a point of contact with a group of four employers and an address and phone with groups of three, which is a records overlap worth one verification call and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "THE UNIVERSITY OF TEXAS HEALTH CENTER AT TYLER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 1334,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

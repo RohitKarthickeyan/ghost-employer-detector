@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for HYDROGEO LLC of Houston returned no result, and that evidence was marked usable. The employer holds 3 certified filings and shares a point-of-contact person with 4 employers in total, and representation with 6. Its address is shared by 3 employers, and a linked group of 3 is flagged reviewable. This is consistent with an employer whose registry identity could not be matched while its contact, representation and address records overlap with other employers' records. The average annual wage on its filings is 93,915.67 against an average prevailing wage of 90,105.67, which are near equal. The first check is to search the Texas Secretary of State business records for name variants of \"Hydrogeo\" (with and without LLC, and with spacing differences) and see whether a registration appears under another legal name. The most plausible innocent explanation is that the company is registered under a different legal or assumed name, or as a foreign entity formed in another state. In that case the name search would miss it, and a shared contact and representative could reflect one outside preparer serving several small energy-sector firms.\n\nPut it simply: the Texas business registry search found no record under this employer's name, and its contact person and representation are shared with other employers, which is worth a quick check but proves nothing on its own.",
+  "model": "claude-sonnet-5-5",
+  "key": "HYDROGEO:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 444,
+    "output_tokens": 2421,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

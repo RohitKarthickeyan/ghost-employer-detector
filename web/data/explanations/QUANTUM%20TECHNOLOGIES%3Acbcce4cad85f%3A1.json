@@ -1,0 +1,11 @@
+{
+  "text": "Quantum Technologies LLC in Duncanville shares a point of contact in a group of 10 employers and sits in an address cluster of 17, with a smaller phone cluster of 3, across 30 certified filings. Those filings list worksites in 19 states, 25 distinct job titles and 7 occupation codes. The average annual wage and the average prevailing wage are both about $78,487. The conversion ratio is 0.55, with 16 matched adjudicated petitions, and the broader adjudicated count is 17. The registry confirmed the FEIN and shows the entity and its right to transact as active, with one officer listed.\n\nThe overlap of contact, address and phone with other employers, combined with certified positions spread across many states, is consistent with several separately named entities being administered from one place or by one party. That overlap is what makes the address grouping notable, not its size.\n\nThe first thing to verify is the listed phone number: call it and ask whether Quantum Technologies LLC operates at the Duncanville address.\n\nThe most plausible innocent explanation is that the shared contact is an outside filing agent or law firm handling paperwork for many clients, and that the address is a shared office building. A consulting firm in a professional-services sector could also legitimately place work in many states.\n\nPut it simply: Ten employers share this company's point of contact and 17 share its address, while its certified filings list worksites in 19 states, so someone should check the contact and address against the company directly.",
+  "model": "claude-sonnet-5-5",
+  "key": "QUANTUM TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 499,
+    "output_tokens": 1582,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

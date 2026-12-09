@@ -1,0 +1,11 @@
+{
+  "text": "VSIT LLC of Plano holds 46 certified filings in which the average offered wage and the average prevailing wage are both $97,466.87, and three employers, including this one, are recorded at a shared address. The same filings span 22 distinct job titles, 6 occupation codes and 3 worksite states, which is one observation of broad spread, and the rules for a high filing burst and for dispersed worksites alongside a cluster also fired. These figures are consistent with a filer whose offered wages sit at the required minimum, whose filings arrive in concentrated bursts, and whose address is shared with other registrants. Of its certified positions, 28 adjudicated petitions matched, a conversion ratio of about 0.64, and the Texas registry did not return usable evidence either way, so nothing is inferred from that. The first thing to verify is whether the shared address is a multi-tenant office building or a single-suite location, which a browser search of the address can show. The most plausible innocent explanation is an IT consulting firm placing staff at client sites in several states, paying the standard prevailing wage and filing in a seasonal burst, at a building that houses several unrelated tenants.\n\nPut it simply: VSIT LLC's certified filings show average pay equal to the average required wage, and its address is shared with two other employers, which is worth a human check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "VSIT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 1473,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

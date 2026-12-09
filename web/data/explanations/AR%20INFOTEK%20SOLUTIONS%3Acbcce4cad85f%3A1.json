@@ -1,0 +1,11 @@
+{
+  "text": "This employer's records fall into a group of 3 sharing a point of contact, including the same contact person and email, and into groups of 3 sharing a phone number and a street address. It holds 66 certified filings spanning 50 distinct job titles and 13 occupation codes, all in one worksite state. The average wage on those filings is $103,478.55 against an average prevailing wage of $102,853.27, and the conversion ratio is about 0.045, with 3 matched adjudications. These figures are consistent with several employers being administered through one shared contact point, with wages set at the reference level. The first thing to verify is the shared phone number and street address: search both in a browser and see whether the other employers in each group list the same people or office. The most plausible innocent explanation is that an outside immigration attorney or filing agent supplies the contact details for several clients, and that this is an IT consulting or staffing business, where a wide spread of job titles is routine.\n\nPut it simply: this employer's records share a contact person, phone number and address with groups of three employers, and its certified wages sit almost exactly at the government's reference wage, so a person should check whether those employers are connected.",
+  "model": "claude-sonnet-5-5",
+  "key": "AR INFOTEK SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 472,
+    "output_tokens": 2069,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Giga Cloud Services Inc holds 12 certified filings and overlaps with other employers on four attributes: point of contact (group of 5), phone (4), address (8) and filing representation (20), within a linked component of 24. It is also absent from the USCIS hub, and the Texas registry search for this name returned no result. Its average annual wage is $103,344.87 against an average prevailing wage of $103,344.70, and its 12 filings span 6 job titles, 4 occupation codes and 7 worksite states. Together these figures are consistent with the same contact, phone, address and representation details recurring across several employers' paperwork, alongside no presence in the hub. The first thing to verify is whether the company is registered with the Texas Secretary of State under a variant of this name, by searching the registry website with spelling and suffix variations. The most plausible innocent explanation is that the company is registered under a different legal name than the one on its filings, and that a common outside filing agent or law firm supplies the shared contact and representation details. Put it simply: this company's records overlap with other employers' records on contact, phone, address and filing representation, and a Texas registry search by its name returned no result, so a person should check whether the name matches.",
+  "model": "claude-sonnet-5-5",
+  "key": "GIGA CLOUD SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 484,
+    "output_tokens": 1972,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The state registry search for this employer returned no result, and the registry did return usable evidence. Its records also sit in a connected group of 11 employers, with an address grouping of 10, a phone grouping of 11, contact person and contact email groupings of 11 each, and a representation grouping of 24. The employer holds 1 certified filing, with one job title, one occupation code and one worksite state, at an average annual wage of 95,000 against a prevailing wage of 89,482.\n\nThe group is notable for more than its size. The same address, phone, contact person and contact email recur across it, while this employer's own name did not turn up in the registry. That is consistent with records that point to a common contact point, not to a distinct, separately registered practice. The group's size alone would not be evidence.\n\nThe first thing to verify is the Texas Secretary of State business lookup: search the exact name \"Redmond Ridge Physical Therapy, PLLC\" plus close variants, and confirm whether a matching entity exists.\n\nThe most plausible innocent explanation is that the practice is registered under a slightly different legal or assumed name, and that a shared management, billing or legal contact supplies the common address, phone and contact person across several unrelated clients.\n\nPut it simply: the state business registry search returned no match for this physical therapy employer, and its address, phone number and contact person also appear in the records of a group of 11 employers, so a person should check the name first.",
+  "model": "claude-sonnet-5-5",
+  "key": "REDMOND RIDGE PHYSICAL THERAPY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 453,
+    "output_tokens": 1564,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

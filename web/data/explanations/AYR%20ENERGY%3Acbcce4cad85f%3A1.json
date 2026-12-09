@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence confirming the FEIN, but its entity status reads NOT REGISTERED while its right to transact reads ACTIVE, and it lists 0 officers. AYR Energy, Inc. of Houston holds 1 certified filing, with an average certified wage of $125,000 against an average prevailing wage of $96,387. Records also place it in a representation grouping of 7 employers and an address grouping of 3, with no shared phone or point of contact.\n\nThese figures are consistent with registry entries that disagree with each other about the company's standing. The only links to other employers are the shared address and the shared representation.\n\nThe first thing to verify is the entity's current status on the Texas Secretary of State or Comptroller public lookup, to see which of the two conflicting entries is current.\n\nThe most plausible innocent explanation is that the entity status field is out of date or tied to a different registration record, while the ACTIVE right to transact reflects the company's real standing, and that the registry simply does not list officers for this entity type.\n\nPut it simply: the state registry's own entries for this company disagree, one saying not registered and another saying active, and a person should check which is current.",
+  "model": "claude-sonnet-5-5",
+  "key": "AYR ENERGY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 1997,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

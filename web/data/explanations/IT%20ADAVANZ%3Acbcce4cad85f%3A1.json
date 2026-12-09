@@ -1,0 +1,11 @@
+{
+  "text": "IT ADAVANZ LLC of Richardson holds 14 certified filings, and the Texas registry search for the name returned no result, with the evidence marked usable. The employer is also absent from the USCIS employer data hub and has zero adjudicated petitions, so the conversion ratio is undefined. All 14 filings sit in one representation cluster, and the employer shares its address, phone and point of contact with exactly one other employer. Average wage and average prevailing wage are identical at $92,863.07, across 6 job titles, 2 occupation codes and 1 worksite state. These figures are consistent with an employer whose state registration, federal petition history and filing records do not line up with one another, which is why a person should look. The first thing to verify is whether the Texas Secretary of State database lists this entity under a spelling variant such as \"Advanz\" or under a different legal name. The most plausible innocent explanation is a naming mismatch between the filings and the registry, or a recent rename, which would also explain why the hub shows no match.\n\nPut it simply: the state registry search for this exact name found nothing, and the federal petition data shows no matching petitions for an employer that holds 14 certified filings, so someone should check the name.",
+  "model": "claude-sonnet-5-5",
+  "key": "IT ADAVANZ:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 446,
+    "output_tokens": 1325,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

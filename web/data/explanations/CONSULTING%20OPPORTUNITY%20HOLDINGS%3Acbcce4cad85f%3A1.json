@@ -1,0 +1,11 @@
+{
+  "text": "This employer's address is grouped with 6 employers and its legal representation is grouped with 5, while phone and point-of-contact groupings stand at 1 each. Its 15 certified filings list worksites in 5 states, across 4 job titles and 4 occupation codes, and the rules also flag template-style filings. Average offered wage is $87,641.53 against an average prevailing wage of $86,191.07. These figures are consistent with a set of filings that share an address and a representative, are spread across several states, and record wages essentially at the prevailing level. The first check is to search the filed Dallas address in a browser, or call the suite, to see whether it is a multi-tenant or managed office building. The most plausible innocent explanation is that the address is a shared office suite and the same immigration law firm serves several tenants there, which would explain both groupings. Wages at the prevailing level are also routine. The Texas registry did not return usable evidence for this employer, so nothing is inferred from it.\n\nPut it simply: Six employers are grouped at one address and five share the same representation, and this employer's 15 certified filings list worksites in five states, which is a reason for a person to check the records, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CONSULTING OPPORTUNITY HOLDINGS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 475,
+    "output_tokens": 1197,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

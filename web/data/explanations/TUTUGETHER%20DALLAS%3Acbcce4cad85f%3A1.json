@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for Tutugether Dallas LLC of Carrollton: the FEIN is confirmed, the entity status is INACTIVE, the right to transact reads \"FRANCHISE TAX INVOLUNTARILY ENDED,\" and zero officers are on record. The employer holds one certified filing, and the score also reflects a formation date the scoring rules place within 18 months of that first filing. That pattern is consistent with a registry record that does not match an entity actively sponsoring a position, and the filing record and the state record point in different directions. The single filing lists one job title, one occupation code and one worksite state, with an average wage of $53,000 against an average prevailing wage of $52,062. One adjudicated petition record is present and matched, so the conversion ratio is 1. The first thing to verify is the entity's current status and the date its franchise tax account ended, using the Texas Comptroller's franchise tax lookup or the Secretary of State search for this name. The most plausible innocent explanation is that a small, newly formed business completed its one filing and then wound down or missed a franchise tax report, so the inactive status and missing officer listing may only reflect a lapse or an incomplete registry record.\n\nPut it simply: The state registry lists this business as inactive with no officers on record, even though it holds one certified H-1B filing.",
+  "model": "claude-sonnet-5-5",
+  "key": "TUTUGETHER DALLAS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 459,
+    "output_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

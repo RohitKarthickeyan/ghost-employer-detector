@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer, and the outcome was a FEIN mismatch. The same point of contact, by both person and email, appears across a group of 3 employers. The employer holds 14 certified filings and sits in an address cluster of 4 and a phone cluster of 3, within a connected group of 3. It does not appear in the USCIS hub data, adjudicatedAll is 0, and the conversion ratio is undefined because there were no aligned positions. The filings show an average wage of 93,619.64 against an average prevailing wage of 93,619.64, one occupation code, 5 job titles and 2 worksite states, and the template-filings rule also fired. These figures are consistent with records that do not tie back to one verifiable registered entity and that share contact details with other employers. The first thing to check is the employer's name in the Texas Secretary of State business search, comparing the FEIN on that registry record with the FEIN on the filings. The most plausible innocent explanation is that this healthcare professional corporation filed under a related entity's or management company's FEIN, or shares an outside filing agent or law firm with the other employers, which would account for both the mismatch and the shared contact details.\n\nPut it simply: The state registry returned a result that did not match the tax ID number on this employer's filings, and its contact details overlap with a small number of other employers, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "HEALTHCARE CLINICAL EMPLOYEE SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 473,
+    "output_tokens": 1843,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

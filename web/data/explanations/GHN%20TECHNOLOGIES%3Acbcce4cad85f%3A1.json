@@ -1,0 +1,11 @@
+{
+  "text": "GHN Technologies Inc holds 17 certified filings and sits in a linked group of 5 employers, where 5 share its address, 4 share its phone number and 3 share its point of contact. Sharing all three attributes at once is the least common feature here, and the shared point of contact adds to it. The same filings list 8 job titles across 4 occupation codes and worksites in 3 states, with an average wage of $97,018.59 against an average prevailing wage of $96,945.18. This is consistent with one set of contact details recurring across a small group of linked employers while the work is spread across several locations. The registry did not return usable evidence for this employer, so that source adds nothing either way. The first thing to check is the shared phone number: call it and ask which of the linked employers it answers for. The most plausible innocent explanation is that an outside law firm, payroll provider or HR consultant is listed as the point of contact for several clients and uses one office address and line.\n\nPut it simply: this employer's filings share an address, a phone number and a point of contact with other employers, which is worth one phone call to understand.",
+  "model": "claude-sonnet-5-5",
+  "key": "GHN TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 1194,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

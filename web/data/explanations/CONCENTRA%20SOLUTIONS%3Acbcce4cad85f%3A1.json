@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer, confirmed by FEIN, listing it as INACTIVE with right to transact shown as \"FRANCHISE TAX ENDED\", while it holds 7 certified filings. Its point of contact, by person and by email, is shared across 4 employers, and its representation is shared across a group of 12. It also sits in a 9-employer address grouping, which on its own would say little, and in a reviewable 6-employer component. Those figures are consistent with filings being handled through a common contact or representative while the registry status does not show an active entity. The 7 filings span 6 job titles, 2 occupation codes and 3 worksite states, and the average wage is $121,013 against an average prevailing wage of $117,672. The first thing to verify is the entity's current status on the Texas Comptroller or Secretary of State lookup, including whether it points to a successor or renamed entity. The most plausible innocent explanation is that the franchise tax lapse is an administrative or restructuring event and the business continues under a related entity, with the shared contact and representation being one law firm or HR vendor serving several clients.\n\nPut it simply: Texas records list this company as inactive with franchise tax ended, yet it holds 7 certified filings and shares a point of contact with 3 other employers, which a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "CONCENTRA SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 465,
+    "output_tokens": 1375,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

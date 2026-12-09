@@ -1,0 +1,11 @@
+{
+  "text": "Slesha IT Inc in Irving holds 52 certified filings, and its records place it in a point-of-contact cluster of 9, a phone cluster of 8 and an address cluster of 5. Its average wage is $92,283 against an average prevailing wage of $91,607. Those figures are consistent with one contact person, phone number and address recurring across several employers' filings, with pay set essentially at the required level. The filings also span 17 job titles, 4 occupation codes and 10 worksite states, which reads as one dispersion pattern rather than three separate signals. The first thing to verify is the phone number listed on the filings: call it and ask which employers it answers for. The most plausible innocent explanation is that an outside immigration preparer or staffing-services contact is listed for several clients, which would explain the shared details and the multi-state footprint. The Texas registry did not return usable evidence for this employer, so it adds nothing either way.\n\nPut it simply: Slesha IT Inc's certified filings share a contact person, phone number and address with other employers' filings, and its average wage is close to the required wage, which is a reason for a person to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SLESHA IT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

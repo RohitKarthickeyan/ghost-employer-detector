@@ -1,0 +1,11 @@
+{
+  "text": "SBAS IT Systems Inc of Dallas holds 57 certified filings, and its average offered annual wage is listed as 2,653,419.63 against an average prevailing wage of 97,413.89. Those two figures are nowhere near equal, yet the score includes a wages_at_prevailing_floor rule, so the wage fields and that rule point in different directions. The same record carries the burst_extreme rule and an address shared with 2 other employers, which are the other scored reasons. No other employer shares its phone, representation or point of contact, so the address is the only shared attribute. The filings are spread over 18 job titles, 7 occupation codes and 2 worksite states, and the Texas registry did not return usable evidence, which supports no conclusion either way. That wage pair is consistent with wage fields that disagree with each other, which would make the records hard to reconcile as filed. The first thing to verify is the wage entries on this employer's filings in the public Department of Labor disclosure data, checking whether a few entries show an implausible wage or a wrong pay unit. The most plausible innocent explanation is a data-entry or unit error, such as an hourly figure or an extra digit recorded as annual pay on one or two filings, which would pull the average up sharply. A multi-tenant Dallas office building would also explain the shared address on its own. Put it simply: the records list this employer's average offered wage as far above its average required wage, which does not fit the wages-at-minimum flag in its score, so someone should check whether the wage entries were recorded correctly.",
+  "model": "claude-sonnet-5-5",
+  "key": "SBAS IT SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 446,
+    "output_tokens": 1780,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

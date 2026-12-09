@@ -1,0 +1,11 @@
+{
+  "text": "Elxi Technologies Inc, Dallas, holds 33 certified filings. The rule for an extreme filing burst fired, which is the rarest and heaviest reason on its score, though no timing figures are among the fields I was given. The average certified wage and the average prevailing wage are the same figure, $98,565.64, and 10 employers sit in this employer's address cluster. Those 33 filings cover only 4 job titles, 2 occupation codes and 1 worksite state. This is consistent with a concentrated set of templated filings that were certified at the prevailing wage and filed from an address shared with other employers. The shared phone (2 employers) and the reviewable 2-employer component are what set this grouping apart from an ordinary office building. The registry did not return usable evidence for this employer, so nothing is inferred from that. A reviewer should first pull the filing dates for these 33 certifications from the public Department of Labor disclosure data and see how tightly they bunch. The most plausible innocent explanation is that a professional-services firm (sector 54) filed many near-identical positions at once for one client contract or hiring cycle, and shares a multi-tenant Dallas office building with unrelated tenants.\n\nPut it simply: this Dallas employer holds 33 certified filings that were flagged for an extreme burst and for an average listed wage identical to the prevailing wage, at an address shared with 10 employers, so a person should check whether there is an ordinary explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "ELXI TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1886,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

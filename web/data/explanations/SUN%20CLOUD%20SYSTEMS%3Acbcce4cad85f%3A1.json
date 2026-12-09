@@ -1,0 +1,11 @@
+{
+  "text": "Sun Cloud Systems Inc of Aubrey holds 10 certified filings, and the records trigger the extreme-burst rule, which flags an unusually concentrated cluster of certifications; no figure for the burst window was provided. The employer is also absent from the USCIS employer hub, and the records show no adjudicated petitions, so the conversion ratio is undefined rather than zero. The 10 filings span 7 job titles but only 2 occupation codes and 1 worksite state, and the average wage of $86,344.80 equals the average prevailing wage of $86,344.80. The Texas registry did not return usable evidence, so it adds nothing either way. This is consistent with a burst of certifications that has no matching trace in the federal hub. The first thing to check is a search of the USCIS H-1B Employer Data Hub for this employer's name, to confirm the absence. The most plausible innocent explanation is that the certifications are recent, so petitions have not yet been filed or decided, or that the hub lists the employer under a different legal name.\n\nPut it simply: Records show this employer holds 10 certified filings in a concentrated burst, but the federal employer hub has no entry for it, which is a reason for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SUN CLOUD SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1310,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

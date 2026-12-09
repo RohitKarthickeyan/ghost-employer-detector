@@ -1,0 +1,11 @@
+{
+  "text": "VDRIVE IT SOLUTIONS, INC. holds 68 certified filings that list worksites in 18 states, yet those filings show only 4 distinct job titles and 3 occupation codes, and the average listed wage is $3,329,438 a year against an average prevailing wage of $88,736. The employer also sits in a representation cluster of 21 employers, and the registry confirms it as ACTIVE with an ACTIVE right to transact. These figures are consistent with a wage field that was recorded inconsistently across filings, together with certified positions spread widely across states under a narrow set of occupations, and the scoring rule for wages at the prevailing floor fired despite the gap between those two figures. The first thing to verify is the wage: open one or two of this employer's certified filings in the public Department of Labor disclosure data and check whether the stated wage is a real annual figure or a unit or entry error. The most plausible innocent explanation is that this is an IT consulting firm placing consultants at client sites in many states, with the large average caused by a few mis-keyed wage entries and the shared representation reflecting a law firm that serves many employers. Put it simply: this Richardson IT firm's certified filings cover 18 states and carry an average wage figure that does not look like a plausible salary, so a person should check the underlying filings.",
+  "model": "claude-sonnet-5-5",
+  "key": "VDRIVE IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 488,
+    "output_tokens": 1553,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

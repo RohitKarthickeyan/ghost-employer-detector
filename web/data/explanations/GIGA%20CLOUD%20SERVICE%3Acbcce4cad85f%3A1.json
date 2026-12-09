@@ -1,0 +1,11 @@
+{
+  "text": "Giga Cloud Service Inc, a Houston employer holding 2 certified filings, shares a point of contact with 5 employers and a phone number with 3, and its address is shared by 8. All of these sit within a linked group of 24 employers marked reviewable. The Texas registry search returned usable evidence but no matching result for the name. The filings show 1 job title, 1 occupation code and 2 worksite states, with an average offered wage of 113,141.50 against an average prevailing wage of 113,141.50. These figures are consistent with an employer whose registry record, contact details and location do not line up cleanly with the entity named on its filings, and the overlap spans contact, phone and address rather than just one. The first check is to search the Texas Secretary of State registry for spelling variants of the name and see whether a differently worded registration exists. The most plausible innocent explanation is that the business is registered under another legal or assumed name, or as an out-of-state entity, and that the shared contact is a preparer or filing agent who handles several employers. No adjudicated petitions are recorded, and the conversion ratio is undefined because there were no aligned positions.\n\nPut it simply: the Texas registry search returned no match for this employer's name, and its contact details are shared with other employers in the records, which warrants a check but does not by itself show anything improper.",
+  "model": "claude-sonnet-5-5",
+  "key": "GIGA CLOUD SERVICE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 433,
+    "output_tokens": 1265,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

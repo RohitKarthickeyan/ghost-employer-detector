@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for Leaf Metal Industry, LLC returned no result, and that evidence was usable. The employer's address, phone number and point of contact are each shared within a group of three employers, and a representation grouping has four. It holds 2 certified filings, with an average offered wage of $74,424.80 against an average prevailing wage of $71,718.30, which are close together. This is consistent with an employer whose registry presence cannot be confirmed while its contact details overlap with other employers' records. First, search the Texas Secretary of State business name lookup for \"Leaf Metal Industry\" and close variants, to see whether an entity exists under another spelling or name. The most plausible innocent explanation is that the LLC is registered under a slightly different legal name, or that the shared phone and contact belong to an outside preparer or shared office serving several unrelated employers.\n\nPut it simply: The Texas registry search found no match for this employer's name, and its address, phone number and contact person each also appear on records for other employers, which is a reason for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "LEAF METAL INDUSTRY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1675,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence matching this employer's FEIN, listing the entity as NOT REGISTERED with right to transact FORFEITED and zero officers on record, while the employer holds one certified filing. The same records place it in a group of 7 employers sharing a point of contact, a group of 4 sharing a phone number, and a group of 3 sharing an address. That combination is consistent with a registry standing that has lapsed while the filing's contact details overlap with other employers' filings. The filing lists an average wage of $113,568 against an average prevailing wage of $97,157, which is the one factor that lowered the score. A person should first search this entity by name and FEIN on the Texas Secretary of State or Comptroller lookup and confirm the current status and the date of the forfeiture. The most plausible innocent explanation is an administrative lapse, such as a missed franchise tax report, later cured or never updated in the records. The shared contact details could also belong to an outside filing agent or law firm that handles several clients.\n\nPut it simply: Texas records list this company as not registered, with its right to transact forfeited and no officers, and its contact details also appear on filings by other employers, so someone should check its current status.",
+  "model": "claude-sonnet-5-5",
+  "key": "MOUNTAIN STATE SOFTWARE SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1343,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence listing this employer as INACTIVE, with right to transact shown as \"FRANCHISE TAX INVOLUNTARILY ENDED\" and zero officers on record, while the employer holds one certified filing. It also sits in a representation group of 13, an address group of 6, and a point-of-contact group of 3. These records are consistent with an entity whose state standing and listed contacts do not match its federal filing activity, and the rules for a first filing soon after formation and for shared contact details also fired. The certified wage on that filing averages $110,000 against an average prevailing wage of $79,414. The first thing to check is the entity's current status on the Texas Comptroller or Secretary of State lookup, to confirm the inactive listing and its date against the filing date. The most plausible innocent explanation is that this is a small US subsidiary of a foreign parent that let its franchise tax account lapse administratively, with the shared address and representation reflecting a common office suite or one law firm.\n\nPut it simply: Texas records list this employer as inactive with no officers on file, and it also holds one certified filing that a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "SPRAY ENGINEERING DEVICES US:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 497,
+    "output_tokens": 1296,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

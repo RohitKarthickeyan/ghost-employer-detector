@@ -1,0 +1,11 @@
+{
+  "text": "Accelera Technologies Inc of Dallas sits in an address cluster of 10 employers, and its 37 certified filings span 4 job titles, 3 occupation codes and worksites in 11 states. Its average annual wage offered and average prevailing wage are the same figure, 93,070.57, and its ratio of adjudicated matched petitions to aligned certified positions is 0.19, with 7 petitions adjudicated in total. The address is the only attribute it shares with other employers, since its phone, representation and point-of-contact groupings each contain just one employer. These figures are consistent with a business whose registered address is shared, whose certified positions are spread across many states, and whose adjudicated petitions cover a low share of its certified positions. The registry did not return usable evidence, so nothing is inferred from it. First, search the street address in a browser map and directory to see whether it is a multi-tenant or serviced-office building and whether Accelera is listed there. A plausible innocent explanation is a Dallas technology consulting firm that rents space in a shared office building and certifies positions at client sites in many states, where wages at the prevailing level are routine for the occupation.\n\nPut it simply: This employer's filings list worksites in 11 states, its address is shared with a group of 10 employers, and its offered and prevailing wages are identical, which makes it worth a quick address check but is not a finding on its own.",
+  "model": "claude-sonnet-5-5",
+  "key": "ACCELERA TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 468,
+    "output_tokens": 1956,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The registry lists no officers for K-Tech Engineering USA LLC (officerCount 0), and the rule that flags formation within 18 months of its first certified filing also fired. Four employers share its address, and it holds three certified filings in the construction sector (NAICS 23). The registry did return usable evidence: the FEIN was confirmed and the entity shows ACTIVE with right to transact ACTIVE. The average annual wage on its filings is $69,666.40 and the average prevailing wage is also $69,666.40. These figures are consistent with a recently registered entity whose public records show little about who runs it and that sits at an address used by other filers. The filings themselves show narrow dispersion, with 2 job titles, 3 occupation codes and 1 worksite state. The first thing to verify is the entity's Texas Secretary of State record, to see whether any managers, members or governing persons are listed and whether the registered agent and address match the filings. The most plausible innocent explanation is that this LLC is managed by its members or by a manager, so the registry's officer field is simply empty, and that it is a newly established office in a shared suite, which would explain both the sparse officer data and the common address.\n\nPut it simply: Records show a Houston construction-sector LLC with three certified filings, no officers listed in the registry, and an address shared by four employers, which warrants a quick check but does not establish any wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "K TECH ENGINEERING USA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1581,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

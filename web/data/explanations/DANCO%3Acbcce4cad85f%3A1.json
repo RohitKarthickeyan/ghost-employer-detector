@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for Danco, LLC returned no result and the evidence was usable, while its address, phone number and point of contact (both person and email) each sit in a group of 4 employers. It holds 4 certified filings, and the conversion ratio is undefined because there were no aligned positions to divide by. Together, these figures are consistent with a filed employer name that does not line up with the state registry, alongside contact details common to several filers. The first thing to verify is the Texas Secretary of State business name search for \"Danco\" and close spellings, to see whether an entity appears under a different legal name. The most plausible innocent explanation is that the company is registered under a different legal name, or is one of several related entities that legitimately share an office, phone line and contact person, perhaps through a common filing representative.\n\nPut it simply: the state registry search found no listing under this employer's filed name, and its address, phone number and contact person are each shared across a group of 4 employers, so a person should check the name against the registry.",
+  "model": "claude-sonnet-5-5",
+  "key": "DANCO:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 427,
+    "output_tokens": 1932,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

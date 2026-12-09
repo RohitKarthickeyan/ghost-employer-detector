@@ -1,0 +1,11 @@
+{
+  "text": "Elixor Solutions Inc, a Dallas employer, holds 22 certified filings that triggered the extreme-burst rule, which fires on relatively few employers; no burst figure was supplied, so none is quoted here. Its average offered wage and its average prevailing wage are both $95,939.27, and the filings span 4 job titles, 2 occupation codes and 1 worksite state. These figures are consistent with a group of similar filings submitted close together for a narrow set of roles at the wage floor, along with template-style filing content. Seven employers share its address, but no shared phone, representative or point of contact appears, so the address grouping adds little by itself. The Texas registry did not return usable evidence, which is not a finding either way. The first thing to verify is the received dates of the 22 filings in the public Department of Labor disclosure data, to see how tightly they cluster. The most plausible innocent explanation is a Dallas consulting firm filing for one client project or one annual hiring cycle, where similar roles and wages set at the prevailing level would be expected, and a shared office building would explain the address.\n\nPut it simply: Elixor Solutions Inc holds 22 certified filings flagged as unusually bunched, with average offered pay and average required pay both at $95,939.27, and a person should check the filing dates first.",
+  "model": "claude-sonnet-5-5",
+  "key": "ELIXOR SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1336,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

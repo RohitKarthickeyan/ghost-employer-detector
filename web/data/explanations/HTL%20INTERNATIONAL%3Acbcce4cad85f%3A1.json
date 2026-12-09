@@ -1,0 +1,11 @@
+{
+  "text": "HTL International LLC holds 11 certified filings that list an average annual wage of $446,246 against an average prevailing wage of $83,894, across 7 job titles, 2 occupation codes and 1 worksite state. Of 7 adjudicated petitions, 1 matched to certified positions (conversion ratio 0.2), and the score also reflects the lowest wage level being used on senior job titles. These figures are consistent with filings whose stated pay, wage level and job titles describe the positions in ways that do not agree with each other. The first thing to verify is the wage field on these 11 certified filings in the Department of Labor public disclosure data, to confirm the $446,246 average matches what is written on the forms. The most plausible innocent explanation is that one or two very highly paid executive or specialist positions, or a data-entry error in the wage field, are inflating the average, and the senior titles at the lowest wage level could be a classification choice. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way.\n\nPut it simply: In the government filings reviewed, this employer's stated pay and job titles do not line up cleanly with its wage levels and petition outcomes, so a person should check the wage figures against the original forms.",
+  "model": "claude-sonnet-5-5",
+  "key": "HTL INTERNATIONAL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 444,
+    "output_tokens": 1894,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

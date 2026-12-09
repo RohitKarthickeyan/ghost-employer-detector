@@ -1,0 +1,11 @@
+{
+  "text": "Cloud Odyssey of Frisco holds one certified filing, and three employers in total share its address, its phone number, and its point of contact (the same person and email), forming a linked group of three. A Texas registry search under this name returned no result, and the registry did return usable evidence. The filing shows one job title, one occupation code, one worksite state, and an average wage and prevailing wage that are identical at $345,550. No adjudicated petitions are recorded, and the conversion ratio is undefined because there were no aligned positions. These figures are consistent with several employer names being managed through common contact details, alongside a registry record that does not match the name on the filing. The first thing to verify is the exact name \"Cloud Odyssey\" in the Texas Secretary of State business search, including close spelling variants. The most plausible innocent explanation is that the entity is registered under a different legal name with Cloud Odyssey as a trade name, and that the three employers share an office suite or a common business-services contact.\n\nPut it simply: A Texas business registry search found no entry under this employer's name, and two other employers share its address, phone number, and contact person, which is a reason to check the records and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUD ODYSSEY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 423,
+    "output_tokens": 1541,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

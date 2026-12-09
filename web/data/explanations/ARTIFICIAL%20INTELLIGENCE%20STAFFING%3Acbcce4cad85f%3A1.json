@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer and the recorded outcome was a tax ID (FEIN) mismatch. The employer also holds 51 certified filings, was flagged for an extreme burst of filings, and does not appear in the USCIS hub data. Those filings span 41 distinct job titles, 7 occupation codes and 18 worksite states, and the average wage and the average prevailing wage are both 83,967.18. The employer is also tied to an address cluster of 17, a phone cluster of 4 and a shared point of contact across 4 records. Together these are consistent with records that do not line up with one another, especially the registry mismatch combined with a very wide spread of worksites. The first thing to check is the Texas registry entry for the legal name on the filings, comparing the registered name and address with the Duncanville filing details. The most plausible innocent explanation is that this is a staffing business placing consultants in many states, with a FEIN keyed incorrectly or recorded under a related or predecessor entity, and with a shared filing agent supplying the common address, phone and contact.\n\nPut it simply: the state registry check came back as a tax ID mismatch for this employer, which also shares an address, phone number and contact with other employers' records, so a person should check the name and number first.",
+  "model": "claude-sonnet-5-5",
+  "key": "ARTIFICIAL INTELLIGENCE STAFFING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 515,
+    "output_tokens": 1826,
+    "cache_creation_input_tokens": 2008,
+    "cache_read_input_tokens": 0
+  }
+}

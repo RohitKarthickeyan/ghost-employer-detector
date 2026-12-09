@@ -1,0 +1,11 @@
+{
+  "text": "RightRev, Inc. of Austin holds 5 certified filings, and the Texas registry search under its name returned no result, even though the registry evidence was usable. The records also place it in an address grouping of 10 employers and a representation grouping of 6. The 5 filings span 4 job titles, 2 occupation codes and 3 worksite states, and the average wage and average prevailing wage are the same figure, $145,675. Together these are consistent with an employer whose federal filing identity does not match the state registry's records, with address and representation overlaps that merit a joint look. First, a person should search the Texas Secretary of State business records for \"RightRev\" and close variants to see whether any entry appears. The most plausible innocent explanation is that the company is registered under a different legal or assumed name, or as a foreign entity, so the name searched did not match, and the shared address may simply be a multi-tenant office building.\n\nPut it simply: A Texas registry search under this employer's name returned no result, and its address and representation each overlap with other employers' records, which warrants a check but is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "RIGHTREV:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1699,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

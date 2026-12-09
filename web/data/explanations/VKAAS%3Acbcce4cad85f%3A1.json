@@ -1,0 +1,11 @@
+{
+  "text": "The rule that fired on this employer, filed_before_registration (+40), is the most unusual fact in the record, and no date or count for it was among the fields supplied. VKAAS LLC in Frisco holds 2 certified filings, and the Texas registry returned usable evidence: the FEIN was confirmed, the entity status is ACTIVE, and the right to transact is ACTIVE. The adjudicated-petition fields show adjudicatedAll of 1 and adjudicatedMatched of 0, with a conversion ratio of 0, and these are separate counts. The wage pair is identical, with average offered wage and average prevailing wage both at $89,710.50. The address is shared with 8 employers, but phone, representation and point-of-contact groupings each hold only this employer, so the address count has no corroboration here. This is consistent with certified filings carrying dates earlier than the entity's registration record. A reviewer should first pull VKAAS LLC's Texas Secretary of State record in a browser and compare its registration date with the certification dates on the two filings. The most plausible innocent explanation is that the business operated under a predecessor entity or an earlier name, or that the filing was prepared while formation paperwork was pending, and that explanation would need to be ruled out.\n\nPut it simply: A records rule flagged that this employer's two certified filings appear to be dated before its Texas registration, so a person should compare those dates.",
+  "model": "claude-sonnet-5-5",
+  "key": "VKAAS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 419,
+    "output_tokens": 1404,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

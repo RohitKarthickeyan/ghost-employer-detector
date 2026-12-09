@@ -1,0 +1,11 @@
+{
+  "text": "Covasant Data Sciences, Inc. of Frisco holds 4 certified filings, and the Texas registry returned usable evidence that confirms its FEIN and shows it as ACTIVE with right to transact ACTIVE, yet it lists 0 officers. Its records also sit in an address cluster of 20 and a representation cluster of 11, within a linked component of 8 that is marked reviewable. The phone cluster and all three point-of-contact clusters are 1, so no phone number or contact is shared with other employers. The filings show 3 job titles, 4 occupation codes and 3 worksite states, and the average wage of $153,883.50 sits close to the average prevailing wage of $153,727.50. This is consistent with an employer whose registry record names no responsible individuals while its address and representation tie it to a wider group of records. The first thing to verify is the entity's Texas Secretary of State record, to see whether any officers, directors or only a registered agent are listed. The most plausible innocent explanation is that the registry lists a registered agent but not officers, while the shared address is a multi-tenant office building in Frisco and the shared representation is one ordinary representative serving several clients.\n\nPut it simply: the Texas registry shows this employer as active but lists no officers, and its address and its representation are each shared with other employers' records, which may have an ordinary explanation but is worth a look.",
+  "model": "claude-sonnet-5-5",
+  "key": "COVASANT DATA SCIENCES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1577,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

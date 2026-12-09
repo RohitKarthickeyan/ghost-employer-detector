@@ -1,0 +1,11 @@
+{
+  "text": "The same point of contact, name and email appear across a group of 10 employers, and eight employers share a representation grouping with this one, while the registry lists 0 officers for Knapp Medical Center despite a confirmed FEIN and an ACTIVE entity status. Its component of 4 linked employers has no adjudicated petitions, and this employer's own adjudicated count is 0 against 3 certified filings. Together these are consistent with filings prepared and managed through a common outside channel, with little governance detail visible in the public records. The first thing to verify is the Texas Secretary of State record for this entity, checking whether directors or officers appear on the most recent public filing. The most plausible innocent explanation is that a Weslaco hospital organized as a nonprofit records its board as directors rather than officers, and uses one outside law firm or HR vendor for its filings, which would account for both the blank officer field and the shared contact. For context, the certified filings show an average wage of $56,596.80 and an average prevailing wage of $43,680, across 2 job titles in 1 state.\n\nPut it simply: this Weslaco medical center holds 3 certified filings, shares its contact person with a group of 10 employers, and has no officers listed in the state registry, so a person should confirm who actually handles its paperwork.",
+  "model": "claude-sonnet-5-5",
+  "key": "KNAPP MEDICAL CENTER A NON PROFIT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 474,
+    "output_tokens": 1280,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

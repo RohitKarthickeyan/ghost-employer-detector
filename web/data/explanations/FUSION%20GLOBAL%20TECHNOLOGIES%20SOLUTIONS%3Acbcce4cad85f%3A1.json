@@ -1,0 +1,11 @@
+{
+  "text": "Fusion Global Technologies Solutions Inc in Plano holds 13 certified filings and sits in an address cluster of 4, a phone cluster of 3, a point-of-contact cluster of 3 and a representation cluster of 15. The employer is also absent from the USCIS hub, and no adjudicated petitions are counted for it, so its conversion ratio is undefined rather than zero. The Texas registry did not return usable evidence, and no inference is drawn from that. Those 13 filings use 3 job titles and 3 occupation codes across 4 worksite states and are flagged as template filings, with an average offered wage of $96,846 against an average prevailing wage of $94,251. Together this is consistent with several employer records linked by common contact details, filed in similar form and spread across states, with no hub record to cross-check them against. The first thing to verify is the phone number on the filings: call it and ask which companies it answers for. The most plausible innocent explanation is that a shared immigration law firm, HR provider or staffing administrator supplies the address, phone, contact person and filing format for several unrelated clients, and the missing hub record reflects timing or a name mismatch.\n\nPut it simply: this employer's filings share contact details with a small number of other employers and the employer is missing from the USCIS hub, which is a reason for a person to check the records, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "FUSION GLOBAL TECHNOLOGIES SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 495,
+    "output_tokens": 2122,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "TEXAS MOBILE PCS, LLC holds 22 certified filings and shares a point of contact with a group of 3 employers, an address with a group of 5, a phone number with a group of 3, and representation with a group of 6. All of these fall within one linked component of 10 employers that is flagged reviewable. The overlap on all four attributes at once, not the size of any one group, is what stands out. The records are consistent with filings from several employers being routed through the same contact points. The 22 filings also carry 17 distinct job titles across 13 occupation codes in a single worksite state, and the average offered wage of about $63,876 sits close to the average prevailing wage of about $63,195. Of 21 adjudicated petitions, 20 are matched, and the conversion ratio is 0.69. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way. The first thing to verify is to call the phone number on the filings and ask which businesses it answers for. The most plausible innocent explanation is that these are affiliated companies under common ownership, or clients of one outside filing agent or law firm, which would naturally share an address, a phone number, a representative and a contact.\n\nPut it simply: this employer's filings share an address, a phone number, a representative and a point of contact with other employers' filings, and a person should confirm why.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEXAS MOBILE PCS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1664,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Cortracker Inc. in Irving holds 73 certified filings, and its point of contact falls in a group of 3 employers, with 2 sharing a contact email and 3 sharing a named contact person. It also shares a phone number with 2 employers, an address with 12, and representation with 25, and it sits in a linked component of 6 employers. Its average wage is $106,548.58 against an average prevailing wage of $106,548.54, which is nearly identical. These figures are consistent with filings prepared or routed through common contact, address and representation details, with wages set at the prevailing floor. Its 73 filings cover 9 job titles, 5 occupation codes and 3 worksite states, which should be read as one observation about spread. The first thing to verify is the shared contact phone number on the filings: search it in a browser and see whether it belongs to a law firm or filing agent. The most plausible innocent explanation is that one outside immigration firm or HR service handles filings for several clients and appears as the contact, address and representative, which would also explain the shared groupings and identical wage figures.\n\nPut it simply: this employer's filings share a contact, an address and a representative with other employers, and its stated wages match the government benchmark almost exactly, so a person should check who prepared them.",
+  "model": "claude-sonnet-5-5",
+  "key": "CORTRACKER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 469,
+    "output_tokens": 1689,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

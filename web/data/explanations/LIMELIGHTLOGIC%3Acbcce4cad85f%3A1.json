@@ -1,0 +1,11 @@
+{
+  "text": "Limelightlogic Inc. of Houston holds 31 certified filings with an average stated wage of $93,026 against an average prevailing wage of $92,502, which are near equal. Those filings span 6 worksite states, 8 job titles and only 2 occupation codes, and the address is grouped with 4 employers in total. The pattern is consistent with a roughly uniform wage-floor profile across widely dispersed worksites, set against an address that other employers also use. The first thing to verify is the filed address: search it in a browser to see whether it is a multi-tenant office building or shared suite. The most plausible innocent explanation is a Houston consulting firm that places staff at client sites in several states, pays at the required wage level as a matter of course, and rents space in a shared building. The registry returned usable evidence, listing the entity as ACTIVE with an active right to transact, and no phone, representation or point-of-contact grouping is shared with other employers.\n\nPut it simply: this employer's certified wages sit almost exactly at the government's required wage level, its filings cover six states, and its address is shared with other employers, which merits a quick check but shows nothing wrong by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "LIMELIGHTLOGIC:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 476,
+    "output_tokens": 1312,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

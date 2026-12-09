@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet it lists the entity status as NOT REGISTERED while the right to transact reads ACTIVE, with zero officers on record. The employer also falls in a group of 12 sharing one point of contact (same person and email), a group of 15 sharing a phone number, and a group of 17 sharing representation. Its single certified filing lists one job title, one occupation code and one worksite state, with an average wage of 110,240 against an average prevailing wage of 106,475.2. These figures are consistent with a registry record that contradicts itself and with contact and representation details shared across a group of employers, which is why a person should look. The first check is to search the Texas Secretary of State and Comptroller public lookups by employer name and FEIN and see whether the entity appears under a different legal or assumed name. The most plausible innocent reading is that the healthcare operator is registered under a related or renamed entity, and that one outside filing agent or law firm lists its own contact details on several clients' paperwork.\n\nPut it simply: the state's records disagree with each other on whether this employer is registered, and it shares contact details with other employers, so someone should check the name lookup before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "SANDSTONE CREST HEALTHCARE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 469,
+    "output_tokens": 2241,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

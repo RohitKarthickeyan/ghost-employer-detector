@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records show Venn Technologies Inc of McKinney as INACTIVE, with right to transact listed as \"franchise tax involuntarily ended\" and zero officers on record. The formation-timing rule (within 18 months of its first filing) also fired, and the employer holds 7 certified filings. Its average wage and average prevailing wage are the same figure, $102,844.29, and its filings cover 2 job titles, 1 occupation code and 2 worksite states. Twelve employers share its address, but no phone, representation or point-of-contact grouping links it to any of them. The pattern is consistent with an entity whose state registration is not in good standing and names no officer, while certified filings exist in its name. The first check is to look up the company in the Texas Secretary of State or Comptroller public search and confirm its current status and whether any officer or registered agent is listed. The most plausible innocent explanation is a young small business that missed a franchise tax report while operating normally, or one that re-registered under another entity so the record shows no officers.\n\nPut it simply: The Texas registry lists this company as inactive with its franchise tax involuntarily ended and no officers on record, while federal records show it holds 7 certified filings.",
+  "model": "claude-sonnet-5-5",
+  "key": "VENN TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 480,
+    "output_tokens": 1490,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

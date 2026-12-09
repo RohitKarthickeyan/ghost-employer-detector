@@ -1,0 +1,11 @@
+{
+  "text": "Ashpra Technologies LLC holds 14 certified filings and appears in a group of 10 employers sharing the same representation and a group of 6 sharing an address, and scoring also flagged a filing burst. Those 14 filings span 8 job titles, 5 occupation codes and 4 worksite states, which is consistent with overlapping location and paperwork channels combined with widely dispersed worksites. The wages_below_market rule fired, but its basis is not among the fields given. The average wage is $82,978 against an average prevailing wage of $78,985. The Texas registry did not return usable evidence, so nothing is inferred from it. Verify first by looking up the filed address on a map and street view to see whether it is a multi-tenant office building or suite. The most plausible innocent explanation is a small IT consultancy in Little Elm that rents space in a shared office and uses the same immigration law firm as many other local clients, which would produce both clusters. The phone number and point of contact are shared with no other employer in these records.\n\nPut it simply: Government records show Ashpra Technologies sharing a filing address with a group of 6 employers and a legal representative with a group of 10, which is a reason for a person to take a look and not a conclusion about the company.",
+  "model": "claude-sonnet-5-5",
+  "key": "ASHPRA TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1845,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

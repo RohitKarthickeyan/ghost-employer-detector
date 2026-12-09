@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 37 certified filings, and their average offered annual wage is recorded as 5,796,267 against an average prevailing wage of 110,371. The score includes a rule for wages at the prevailing floor, yet these two averages are not close. Its address cluster is 3 and its phone cluster is 2, and the score also includes a high-burst filing rule, for which no figure was supplied. Across the 37 filings there are 11 distinct job titles, 5 occupation codes and 3 worksite states. These figures are consistent with wage fields that do not agree with each other, alongside shared contact details and filings spread across several roles and states. The first thing to verify is the wage field on a handful of the 37 filings in the Department of Labor public disclosure file, to see whether the multimillion-dollar figure appears on the forms themselves. The most plausible innocent explanation is a keying or unit error on a few filings that inflates the average, with the shared address and phone explained by a multi-tenant Dallas office building. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way.\n\nPut it simply: the average wage recorded on this employer's 37 certified filings is far above the average prevailing wage recorded for them, which may be a data error, so a person should check the source forms.",
+  "model": "claude-sonnet-5-5",
+  "key": "BROWSE PROSPECTS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1801,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

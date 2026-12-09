@@ -1,0 +1,11 @@
+{
+  "text": "Cloud Network Technology USA, Inc. of Houston holds 12 certified filings, and its records share a point of contact with 3 employers (same person and same email), an address with 4 employers, and a phone number with 4 employers. It also sits in a linked component of 5 employers that is marked reviewable. The Texas registry confirmed its FEIN, lists the entity as ACTIVE with a right to transact of ACTIVE, and shows 3 officers. A shared contact, address and phone appearing together is consistent with employers whose paperwork is administered from one place, which is more informative than any single count. The average wage is $58,898 against an average prevailing wage of $56,023, so the two are close, and the wages_below_market rule carries no separate figure in the data I was given. The conversion ratio is 0.36, with 4 adjudicated matched petitions and 4 adjudicated overall. Those two counts are separate measures. Representation is shared across a group of 15, and its 8 job titles across 4 occupation codes and 2 states are one observation, not three. First, call the shared phone number and ask which businesses it answers for and who the named contact works for. The most plausible innocent explanation is a group of related affiliates sharing one office and one administrative contact, or a common outside preparer listed on each filing, which would need ruling out.\n\nPut it simply: this employer's records share a contact person with 3 employers, and an address and a phone number with 4 employers, which may have an ordinary explanation and is worth one phone call.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUD NETWORK TECHNOLOGY USA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 468,
+    "output_tokens": 1329,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

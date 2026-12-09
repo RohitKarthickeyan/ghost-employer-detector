@@ -1,0 +1,11 @@
+{
+  "text": "Energy Transfer Partners, L.L.C. holds 47 certified filings but does not appear in the USCIS hub data, and it has no adjudicated petitions, matched or otherwise, so the conversion ratio is undefined. Its address, phone number and point of contact are each shared by a group of three employers, and the three make up a single connected component, so the overlap is on all three details together rather than one. Its filings also share representation with a grouping of 14 employers, and the filings span 40 distinct job titles across 15 occupation codes in 2 worksite states. These figures are consistent with several separately named filers using one set of contact details while the employer's own filings leave no matching trace in the hub. The first thing to verify is the shared phone number and address: look both up publicly and confirm whether the three names are related entities. The most plausible innocent explanation is that the three are corporate affiliates of one energy group using a shared headquarters, phone line and immigration contact, with the hub gap coming from a name or entity mismatch. The Texas registry did not return usable evidence for this employer, so it neither supports nor undercuts that reading.\n\nPut it simply: three employers' filings share one address, one phone number and one point of contact, and this employer does not appear in the USCIS hub records, so a person should check whether those three companies are related.",
+  "model": "claude-sonnet-5-5",
+  "key": "ENERGY TRANSFER PARTNERS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1488,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

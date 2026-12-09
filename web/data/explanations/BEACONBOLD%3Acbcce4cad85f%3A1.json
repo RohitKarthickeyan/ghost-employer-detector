@@ -1,0 +1,11 @@
+{
+  "text": "Beaconbold Inc holds 46 certified filings, and its point-of-contact grouping covers 6 employers, with a separate phone grouping of 3. Its filings span 15 job titles, 2 occupation codes and 8 worksite states, and the average wage is $92,442.50 against an average prevailing wage of $92,304.43. The pattern is consistent with one contact person and phone number being reused across several employers' filings, while the positions are spread across many states at wages recorded almost exactly at the benchmark. The registry did return usable evidence, with the FEIN confirmed and the entity and its right to transact both shown as active, so the question is about the filings rather than registration. The first thing to check is to call the contact number on these filings and ask which of the grouped employers it represents and in what role. The most plausible innocent explanation is that an outside immigration law firm or HR agent serves as filing contact for several unrelated clients, which would account for the shared contact and phone without any link between the employers themselves.\n\nPut it simply: Beaconbold's filings share a contact point with a group of 6 employers, and its recorded average wage of $92,442.50 sits almost exactly at the $92,304.43 benchmark, so a phone call to confirm who prepared the filings is the sensible next step.",
+  "model": "claude-sonnet-5-5",
+  "key": "BEACONBOLD:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 473,
+    "output_tokens": 1470,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

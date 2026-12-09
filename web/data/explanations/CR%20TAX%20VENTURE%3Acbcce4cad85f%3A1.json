@@ -1,0 +1,11 @@
+{
+  "text": "This Plano employer holds one certified filing, yet it sits in a group of 9 employers sharing the same representation and a group of 11 sharing its address, within a connected component of 3. The rule for registration falling within 18 months of the first filing also fired, using a date the system treats as reliable, though no date figure was supplied here. The overlap of shared address, shared representation and recent registration is what the review score reflects, and no one of these is unusual alone. The Texas registry returned usable evidence: the FEIN was confirmed, the entity is ACTIVE and its right to transact is ACTIVE. The wage pair is an average of $62,000 against a prevailing figure of $55,598, and the single job title, occupation code and worksite state are consistent with one position. The one adjudicated petition matched the aligned certified position, so the conversion ratio is 1, and that petition is not itself an approval. First, search the street address in a browser and see whether it is a multi-tenant office building or a suite shared by several named businesses. The most plausible innocent explanation is that this is a small professional-services firm in an ordinary multi-tenant office building that uses the same filing representative as other tenants, which would need ruling out.\n\nPut it simply: This business holds one certified filing and its state registration is active, but its address is shared with a group of 11 employers and its filing representation with a group of 9, which is worth a quick check.",
+  "model": "claude-sonnet-5-5",
+  "key": "CR TAX VENTURE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 436,
+    "output_tokens": 1448,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

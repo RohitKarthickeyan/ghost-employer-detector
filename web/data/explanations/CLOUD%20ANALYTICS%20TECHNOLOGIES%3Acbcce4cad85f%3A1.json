@@ -1,0 +1,11 @@
+{
+  "text": "Cloud Analytics Technologies LLC holds 62 certified filings, and its records share a point of contact with 3 employers (including one shared email), a phone number with 3, and an address with a cluster of 13. The same filings span 22 worksite states, 40 distinct job titles and 9 occupation codes, and the average certified wage and the average prevailing wage are identical at $90,148.24. These figures are consistent with a group of related filings that share contact details, with positions spread widely and wages recorded exactly at the prevailing level. Only 1 adjudicated petition is matched to the certified positions, a conversion ratio of 0.083, and the registry did not return usable evidence, so nothing can be drawn from that. First, search the Duncanville filing address in a browser to see whether it is a multi-tenant or shared-office building. An innocent explanation to rule out is an IT consulting or staffing firm placing consultants in many states, using a filing agent or attorney whose contact details also appear on other clients' filings, in a building that hosts many tenants.\n\nPut it simply: this employer's filings share an address, phone number and contact person with other employers, and records show only 1 adjudicated petition matched to its certified positions, which is a reason for a person to look, not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUD ANALYTICS TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 517,
+    "output_tokens": 1340,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

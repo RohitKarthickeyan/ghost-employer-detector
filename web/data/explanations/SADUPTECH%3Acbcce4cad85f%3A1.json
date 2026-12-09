@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for Saduptech Inc. returned no result, and that answer was usable. The employer holds 8 certified filings, sits in an address cluster of 8 employers, shares representation with 22 employers, and falls in a connected group of 11. Those 8 filings list worksites in 4 states but only 3 job titles and 2 occupation codes, and the average offered wage and average prevailing wage are both 114145.25. This is consistent with records that do not agree on where, or under what name, the entity operates: no registry match, several shared-attribute links, and a geographic spread that the narrow range of occupations does not obviously explain. The first check is to search the Texas Secretary of State business lookup for the exact name and close variants, and see whether any entity is registered at the Dallas address on the filings. The most plausible innocent explanation is that the entity is registered under a different legal name or a trade name that differs from the one on the filings, with the shared address and representation reflecting a common office suite and a single law firm filing for many clients.\n\nPut it simply: A Texas business registry search found no record under this employer's name, and its address and legal representation are shared with other employers, so someone should confirm what name it is registered under.",
+  "model": "claude-sonnet-5-5",
+  "key": "SADUPTECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1918,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 3 certified filings, and its address, its phone number and its point of contact each appear in a group of 4 employers, within a linked group of 6 marked reviewable. The Texas registry search returned no result under this name, and that outcome counts as usable evidence here, though entity status and officer details are blank. The 3 filings span 3 worksite states with 1 occupation code and 2 job titles, and the average offered wage is $86,800 against an average prevailing wage of $80,939.67. Together these figures are consistent with an entity whose contact details overlap with several other employers and which the registry does not clearly identify as a separate business under this name. The first thing to verify is a Texas Secretary of State name search for E-Future Logistics Inc. and for any alternate name tied to the Richardson address, to confirm the no-result outcome. The most plausible innocent explanation is that an outside filing agent or law firm supplied the shared phone and point of contact, and that the company is registered under a slightly different legal name.\n\nPut it simply: this employer's address, phone and contact person each match those of other employers, and the state registry search did not find it under this name, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "E FUTURE LOGISTICS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1692,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

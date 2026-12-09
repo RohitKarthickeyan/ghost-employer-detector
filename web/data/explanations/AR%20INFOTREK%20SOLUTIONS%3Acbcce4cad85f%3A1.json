@@ -1,0 +1,11 @@
+{
+  "text": "AR Infotrek Solutions LLC holds one certified filing, and its address, phone number and point of contact each appear in a group of three employers, while the registry search under its name returned no matching entity. The contact person and contact email also fall in groups of three. The filing shows one job title, one occupation code and one worksite state, with an average wage of $91,562 against an average prevailing wage of $91,562. These figures are consistent with one filing whose registry record and contact details do not line up with other records, and the shared address, phone and contact each add weight to the same pattern. The first check is to search the Texas Secretary of State business database for this exact name and the Georgetown address, to see whether the entity is registered under a different legal or assumed name. The most plausible innocent explanation is that the company is registered under a variant name, or that the three employers share an office suite or a common preparer, which would explain the shared address, phone and contact without any inconsistency in the records.\n\nPut it simply: the Texas business registry search returned no matching record for this employer, and its address, phone number and contact person each also appear in a group of three employers, which is a reason for a person to check and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "AR INFOTREK SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1243,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this Plano employer: the FEIN was confirmed, the entity status reads INACTIVE, and the right to transact reads FRANCHISE TAX ENDED, yet the employer holds 8 certified filings. Its address is shared with a group of 6 employers, and 11 employers share its representation link. Those 8 filings span 7 job titles, 3 occupation codes and 3 worksite states, which together describe one spread-out footprint rather than three separate signals. The average wage of 105,866.75 sits close to the average prevailing wage of 103,711.38. This is consistent with an entity whose registry standing has lapsed while certified filings continue, with address and representation links that warrant a closer look. The first thing to verify is the entity's current status and the date its franchise tax ended, using the Texas Comptroller's public franchise tax account lookup. The most plausible innocent explanation to rule out is that the business reinstated or re-registered under a successor entity, or simply let an administrative franchise tax lapse while operating. The shared address could also be a multi-tenant office building, and the shared representation could be one common filing representative.\n\nPut it simply: The state registry lists this employer as inactive with its franchise tax ended, and separately it holds 8 certified filings, so a person should check its current registration status.",
+  "model": "claude-sonnet-5-5",
+  "key": "RELIANT INFOTECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1957,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

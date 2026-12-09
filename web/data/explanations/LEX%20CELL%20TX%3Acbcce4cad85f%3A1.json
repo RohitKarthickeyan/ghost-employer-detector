@@ -1,0 +1,11 @@
+{
+  "text": "LEX CELL-TX, LLC of Plano holds 16 certified filings, and its average annual wage and average prevailing wage are the same figure, $89,170.925. It is also one of nine employers in a shared-representation grouping, and the USCIS hub has no record of it. The Texas registry returned usable evidence: the FEIN is confirmed, the entity is active, the right to transact is active, and one officer is listed. These figures are consistent with filings prepared to a common template, with pay set exactly at the benchmark wage and little independent footprint in federal records. The first thing to verify is a search of the USCIS H-1B Employer Data Hub by the employer's name and FEIN, including likely name variants, to confirm the absence is real. The most plausible innocent explanation is that the company files under a slightly different legal name or began sponsoring recently, and that the nine-employer grouping is one filing agent or law firm serving many unrelated clients.\n\nPut it simply: this company is active in the Texas registry, but its 16 certified filings list average pay exactly equal to the government benchmark, it shares a filing representative grouping with eight others, and it does not appear in the USCIS hub.",
+  "model": "claude-sonnet-5-5",
+  "key": "LEX CELL TX:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 469,
+    "output_tokens": 1434,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

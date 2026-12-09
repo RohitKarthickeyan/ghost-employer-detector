@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet it lists the entity status as NOT REGISTERED while the right to transact shows ACTIVE, with zero officers on record. The employer holds one certified filing, with one job title, one occupation code and one worksite state, and average offered and prevailing wages are both $201,115. These figures are consistent with state records that disagree about the entity's standing and leave no public trace of who runs it. Separately, 18 employers are grouped with it by shared representation and 4 by shared address. The first check is to search the entity on the Texas Secretary of State and Comptroller lookups and see whether the two sources still show these conflicting statuses and whether any officers or registered agent appear. The most plausible innocent explanation is a timing or record-keeping difference between the two state sources, such as a lapsed registration that was later cured or officer details that were never filed, and that would need ruling out.\n\nPut it simply: Two Texas records for this employer give different answers about whether it is registered, and no officers are listed, so a person should check which record is current.",
+  "model": "claude-sonnet-5-5",
+  "key": "ENERGYCOMNETWORK:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 444,
+    "output_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

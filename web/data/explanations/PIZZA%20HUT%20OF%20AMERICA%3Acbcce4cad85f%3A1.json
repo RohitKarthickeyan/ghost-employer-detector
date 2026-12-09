@@ -1,0 +1,11 @@
+{
+  "text": "Pizza Hut of America, LLC (Plano, 17 certified filings) shares its point of contact with a group of 4 employers, by name and by email, and shares its address with a group of 4 and its phone number with a group of 3. A high-burst filing-timing rule also fired, and no figure for it was provided. The Texas registry returned usable evidence: FEIN confirmed, entity status ACTIVE, right to transact ACTIVE, 3 officers listed. The filings show 12 distinct job titles, 5 occupation codes and 2 worksite states, and the average offered wage is $128,316 against an average prevailing wage of $123,482.\n\nThese figures are consistent with several employer records being tied together through one contact person, one address and one phone line, with filings arriving in concentrated bursts.\n\nThe first thing to verify is the shared contact: look up the contact name and email on the filings and confirm whether it belongs to a single in-house or outside preparer.\n\nThe most plausible innocent explanation is that a large restaurant brand routes its filings through one corporate immigration contact at a common Plano address and phone, which would explain the overlap without any inconsistency. That reading needs ruling out against the filing dates.\n\nPut it simply: the records for this employer share a contact person, an address and a phone number with groups of three to four employers, which may be routine corporate practice and is worth one quick check.",
+  "model": "claude-sonnet-5-5",
+  "key": "PIZZA HUT OF AMERICA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1264,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

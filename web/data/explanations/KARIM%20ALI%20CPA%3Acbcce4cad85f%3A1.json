@@ -1,0 +1,11 @@
+{
+  "text": "Across its 10 certified filings, Karim Ali CPA PC in Dallas shows an average offered wage of $56,559 and an average prevailing wage of $56,559, with one job title, one occupation code and one worksite state. Its address sits in a cluster of 3 employers, and its point of contact is shared with one other employer. The score also records rules for wages below market and Level 1 wages on senior titles, but no figures for those two are given here. Identical wage figures with no variation in title, occupation or state are consistent with filings built from a single template, and the shared address and contact add a modest overlap with other employers' records. The first check is to open the public certified filings for this employer and read the job title and wage level to see whether they fit each other. The most plausible innocent explanation is a small accounting firm repeatedly certifying one entry-level role from one office, which would produce uniform titles and floor-level wages, while the shared address could simply be a multi-tenant office building. The registry did not return usable evidence for this employer, so nothing is inferred from that.\n\nPut it simply: this employer's certified filings show the same average wage and benchmark wage of $56,559 for a single job title, and its address is shared with other employers, which is worth a human look but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "KARIM ALI CPA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 1719,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

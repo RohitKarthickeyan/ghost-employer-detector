@@ -1,0 +1,11 @@
+{
+  "text": "MANJU SOFTWARE SOLUTIONS INC of Plano holds 21 certified filings but does not appear in the USCIS hub (inUscisHub is 0), and it sits in an address grouping of 5 employers. Its certified positions span 7 job titles, 3 occupation codes and 6 worksite states, and the scoring also flags template-style filings. The pattern is consistent with certified labor applications that have no matching petition record in the hub, spread across several states under repeated filing wording. The wage figures are close: an average offered wage of about $99,511 against an average prevailing wage of about $97,257. First, search the USCIS H-1B Employer Data Hub by the employer's name and Plano address to confirm it is absent, including under spelling variants. The most plausible innocent explanation is that the hub lists this employer under a different legal name or parent entity, or that its certified applications have not yet led to petitions. The Texas registry returned no usable evidence and the conversion ratio is undefined, so neither adds anything either way. The phone and point-of-contact groupings each contain only this employer, so the address grouping is not tied to other shared details.\n\nPut it simply: the records show 21 certified filings for this employer, but it does not appear in the USCIS hub records checked, and a person should confirm whether it is listed there under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "MANJU SOFTWARE SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1345,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

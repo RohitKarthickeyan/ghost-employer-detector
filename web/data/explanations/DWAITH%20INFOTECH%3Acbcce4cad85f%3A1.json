@@ -1,0 +1,11 @@
+{
+  "text": "Five employers are in the same address cluster, while this employer's 30 certified filings span 6 worksite states, 6 occupation codes and 11 job titles. Its conversion ratio is 0.16, with 4 matched adjudicated petitions (5 adjudicated in all). The average wage is $101,063.89 against an average prevailing wage of $101,009.53. The Texas registry did not return usable evidence, so that source says nothing either way.\n\nTogether, these figures are consistent with an address shared with other employers that is separate from where the certified work is located, and with few certified positions lining up with adjudicated petitions. The first thing to check is the shared Plano address itself. Pull it up in a browser map and street view to see whether it is a multi-tenant, serviced or virtual office. The most plausible innocent explanation is an IT consulting firm that places consultants at client sites in several states and uses a shared or serviced office in Plano as its base. Wages near the prevailing figure and a low conversion ratio could then simply reflect how that firm files and staffs its work.\n\nPut it simply: this employer holds 30 certified filings and sits in an address cluster of five employers, and only a small share of its certified positions (0.16) match adjudicated petitions, which warrants a human look but does not by itself show a problem.",
+  "model": "claude-sonnet-5-5",
+  "key": "DWAITH INFOTECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 456,
+    "output_tokens": 1507,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

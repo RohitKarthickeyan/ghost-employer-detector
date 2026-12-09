@@ -1,0 +1,11 @@
+{
+  "text": "E3 Global, Inc. holds 26 certified filings, and the point-of-contact records tie it to a group of 3 employers, with the same group size appearing in its phone cluster, while 5 employers share its address and 23 share its representation. The filings carry only 4 job titles and 3 occupation codes but list worksites in 9 states, and the average certified wage is $212,887 against an average prevailing wage of $107,614. These figures are consistent with overlapping contact details across related records, filings that follow a common template, and wage levels well separated from the prevailing benchmark. The first check is to call the shared phone number and ask which employers it answers for and whether E3 Global is among them. The most plausible innocent explanation is an affiliated group of professional-services firms using one office, phone line and filing contact, with a common immigration law firm accounting for the shared representation and specialized roles at client sites explaining the 9 states and higher wages. The registry confirmed the FEIN and lists the entity as active, and 7 of its adjudicated petitions are matched (ratio 0.7), against 18 adjudicated overall.\n\nPut it simply: this employer's records share an address, phone number and contact person with a small number of other employers, and its reported average wage of $212,887 is higher than the average prevailing wage of $107,614, so a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "E3 GLOBAL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 474,
+    "output_tokens": 1464,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

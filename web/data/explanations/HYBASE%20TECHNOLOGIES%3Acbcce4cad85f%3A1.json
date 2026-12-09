@@ -1,0 +1,11 @@
+{
+  "text": "Hybase Technologies Inc holds 25 certified filings and triggered the extreme filing-burst rule, the heaviest-weighted reason on its score, and its average annual wage and average prevailing wage are both 97,062.08. The address-cluster rule also fired, with an address group of 6 employers and a phone group of 2, and the template-filings rule fired as well. Those 25 filings span only 4 job titles, 3 occupation codes and 2 worksite states. This is consistent with filings submitted in a concentrated window from similar paperwork, for a narrow set of roles, at pay set exactly at the required level. The first thing to verify is the filed Dallas address: search it in a browser and confirm whether Hybase is listed as an occupant there. The most plausible innocent explanation is that Hybase rents space in a shared or managed office building, and that one project-driven hiring round was prepared by a single filer using a standard template. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way.\n\nPut it simply: Hybase's certified filings show pay exactly equal to the required wage and an unusually concentrated burst of filings, and its address is shared with other employers, which warrants a records check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "HYBASE TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 435,
+    "output_tokens": 1604,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

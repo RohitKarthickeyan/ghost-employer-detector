@@ -1,0 +1,11 @@
+{
+  "text": "SLG Lighting Inc. of Stafford holds 1 certified filing, sits in a linked group of 3 employers where none has a matched adjudicated petition, and shares its representation with 6 other employers (7 in total). Its petition-matching ratio is 0 with 0 matched adjudications, and the broader adjudicated count is 1. Two employers share its phone and its point of contact. These figures are consistent with a recently formed entity whose records connect to others through shared representation and contacts, while its certification does not line up with any matched petition record. The certified average wage is 58,500 against a prevailing wage of 47,050. The first thing to verify is the Texas Secretary of State record for this entity, comparing its formation date with the date of its first certified filing. The most plausible innocent explanation is a newly started wholesale business with a single filing that uses a common immigration law firm, and whose petition is still pending or filed under a different record, so no match appears.\n\nPut it simply: This employer has one certified filing, a formation date the rules flag as close to that filing, and no matching petition record, which is a reason for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SLG LIGHTING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1903,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

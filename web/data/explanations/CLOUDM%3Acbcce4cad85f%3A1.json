@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for CloudM Inc. of Frisco, and its outcome was a FEIN mismatch, which is the sharpest contradiction in this file. The employer also holds 16 certified filings and sits in a linked group of 18 employers, with 10 sharing its address, 4 its phone, 4 its point of contact, and 22 its representation. The scoring also flagged an extreme burst of filings and template-like filings, but no figures were supplied for those rules. These records are consistent with an employer whose identifiers do not line up across sources and whose filings are connected to others through several separate shared attributes, not just one address. The filings show 4 job titles across 2 occupation codes and 4 worksite states, and average wage and prevailing wage are near equal at $82,481 and $82,315. The first thing to verify is the FEIN printed on the filings against the FEIN on the Texas registry record for this exact entity name. The most plausible innocent explanation is a data-entry error, or filings made under a parent or affiliate's FEIN, with shared representation and contacts simply reflecting a common law firm or corporate group.\n\nPut it simply: the Texas registry returned a record whose federal tax ID does not match the one on this employer's filings, and a person should check why.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUDM:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 472,
+    "output_tokens": 1508,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

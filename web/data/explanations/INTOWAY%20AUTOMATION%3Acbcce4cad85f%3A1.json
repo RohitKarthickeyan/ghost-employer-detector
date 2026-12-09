@@ -1,0 +1,11 @@
+{
+  "text": "The strongest linking facts are that INTOWAY AUTOMATION LLC sits in a group of 18 employers sharing the same representation and a group of 11 sharing an address. It is also in a three-employer component tied together by a shared phone and shared point of contact (2 in each). The scoring rule on formation also fired, meaning the entity was formed within 18 months of its first filing, and the registry confirmed the FEIN with an ACTIVE status. These figures are consistent with a recently formed entity whose address, representative and contact details overlap with other employers' records. That overlap goes beyond what a shared address alone would show. The employer holds 2 certified filings, both for one job title, one occupation code and one worksite state, so the dispersion fields add nothing unusual. The reported average wage is $84,193 against an average prevailing wage of $77,834, and both adjudicated petitions are matched (conversion ratio 1). The first thing to verify is the street address, by searching it online to see whether it is a multi-tenant office building or coworking suite. The most plausible innocent explanation is that this is a young automation firm renting space in such a building and using the same representative as other tenants, which would explain the address and representation overlap without any irregularity.\n\nPut it simply: this Austin employer, which holds 2 certified filings, was formed within 18 months of its first filing and shares an address and a representative with other employers, which is a reason to check, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "INTOWAY AUTOMATION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1420,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

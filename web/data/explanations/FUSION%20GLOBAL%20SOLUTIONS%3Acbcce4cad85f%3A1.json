@@ -1,0 +1,11 @@
+{
+  "text": "Fusion Global Solutions LLC of Plano holds 48 certified filings and sits in a group of 3 employers sharing a point of contact, a group of 3 sharing a phone, and a group of 4 sharing an address. Its filings also share a representation link with 18 employers, and the score includes a template-filings rule. Its certified positions span 11 worksite states but only 5 job titles and 3 occupation codes, with an average offered wage of $109,373 against an average prevailing wage of $104,670. This is consistent with several employers' filings being administered through common contact details while the certified positions are spread widely across states and narrowly across occupations. The Texas registry did not return usable evidence, so it adds nothing either way. The first check is to call the shared phone number on the filings and ask which of the employers it answers for. The most plausible innocent explanation is a common outside filing agent or immigration law firm serving affiliated consulting entities, with the 11 states reflecting client-site work typical of a professional-services firm, and that would need to be ruled out.\n\nPut it simply: this employer's paperwork shares a contact person, a phone number and an address with a few other employers, and a phone call could confirm whether that overlap has an ordinary explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "FUSION GLOBAL SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 460,
+    "output_tokens": 1965,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

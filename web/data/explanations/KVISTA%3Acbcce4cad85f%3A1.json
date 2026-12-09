@@ -1,0 +1,11 @@
+{
+  "text": "KVISTA LLC of Leander holds one certified filing, and the only rule that fired is filed_before_registration (+40), for which I was given no dates. The other records are unremarkable: the registry returned usable evidence with the FEIN confirmed, the entity status and right to transact both read ACTIVE, and the average wage and average prevailing wage are both $96,866. The filing is consistent with a certification dated earlier than the entity's state registration, which is a sequence the two records should not normally show. The first thing to verify is the date order: look up KVISTA LLC in the Texas Secretary of State search and compare its registration date with the certification date on the public Department of Labor disclosure record for the filing. The most plausible innocent explanation is that a new small business prepared its filing while its registration was still being completed, or that an earlier registration under the same name existed and the registry now shows a later one. That would need ruling out.\n\nPut it simply: One rule flagged that this company's filing appears to come before its state registration, and the date order is what needs checking.",
+  "model": "claude-sonnet-5-5",
+  "key": "KVISTA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 406,
+    "output_tokens": 1250,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

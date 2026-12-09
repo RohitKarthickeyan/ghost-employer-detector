@@ -1,0 +1,11 @@
+{
+  "text": "Webber Waterworks, LLC holds 15 certified filings, and its records tie it to other employers on three points: a point of contact shared by 3 employers, an address shared by 5, and a phone number shared by 4, all within one linked group of 12 employers marked reviewable. Overlap on contact, address and phone together, rather than the group size alone, is what sets this grouping apart. This is consistent with these employers' paperwork being administered from common contact details. The registry returned usable evidence: the FEIN is confirmed and the entity is active with a right to transact, so the registry raises no concern here. The wage rule is also listed, though the employer-level averages are $82,271 against a prevailing average of $73,070, so any shortfall would sit in individual filings. The first thing to verify is the shared phone number: call it and ask which businesses it serves and who answers for them. The most plausible innocent explanation is that the employers are related construction or water-infrastructure companies under common ownership, or share an outside preparer or office manager listed as contact, which would need ruling out.\n\nPut it simply: State records link Webber Waterworks to other employers through a shared contact person, address and phone number, and a person should check why.",
+  "model": "claude-sonnet-5-5",
+  "key": "WEBBER WATERWORKS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1357,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "ARTIFINT TECHNOLOGIES LLC sits in a group of three employers sharing a point of contact and a group of nine at one address, though no phone number is shared. Its 180 certified filings span 94 job titles, 25 occupation codes and 28 worksite states, and average annual wages are $85,588 against an average prevailing wage of $85,327. These figures are consistent with a contact and address arrangement shared across several employers, combined with a wide spread of occupations and locations, and wages that track the required minimum almost exactly. The first thing to verify is the filed street address: look it up in a browser to see whether it is a multi-tenant or business-center building and whether this employer's suite appears there. The most plausible innocent explanation is that this is an IT consulting or staffing business using a shared office and an outside immigration or HR contact common to several clients, with consultants placed remotely in many states. The Texas registry did return usable evidence, showing a confirmed FEIN and active status, so registration itself is not in question.\n\nPut it simply: Records show this employer shares a contact point with a group of three employers and an address with a group of nine, and its average pay sits almost exactly at the required minimum, which warrants a check but is not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "ARTIFINT TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 492,
+    "output_tokens": 1453,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

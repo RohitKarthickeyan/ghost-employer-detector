@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search returned no result for SparkCognition, Inc., and the usable-evidence flag is set, so that outcome counts. The employer also appears in an address group of 4 employers and a representation group of 11, and holds 7 certified filings. Those filings span 7 job titles, 6 occupation codes and 4 worksite states, and the average wage is $127,487 against an average prevailing wage of $105,385. These figures are consistent with an entity whose registry record does not line up with the name on its filings, while sharing an address and representation with other filers across scattered worksites. The first thing to verify is whether the Texas Secretary of State business search finds a registered entity under a variant or parent name of SparkCognition at the Austin address on the filings. The most plausible innocent explanation is that the company is registered under a slightly different legal name than the one used on the filings, and that the shared address is a multi-tenant office building. Both would need ruling out before reading anything into the missing registry match.\n\nPut it simply: The state business registry search returned no result under this name, and the employer's records also share an address and representation with other employers, which warrants a quick name check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SPARKCOGNITION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 1610,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

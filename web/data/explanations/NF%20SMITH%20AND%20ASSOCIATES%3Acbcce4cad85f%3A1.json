@@ -1,0 +1,11 @@
+{
+  "text": "N.F. Smith & Associates, L.P. holds 16 certified filings, and the Texas registry returned usable evidence with a FEIN mismatch outcome. The employer also appears in an address cluster of 3, a phone cluster of 3, and a representation cluster of 6, within a linked component of 5, and is absent from the USCIS hub. Its 16 filings carry 13 distinct job titles across 12 occupation codes in a single worksite state, with an average wage of 105,612.56 against an average prevailing wage of 92,911.06. These figures are consistent with an employer whose identifying details do not line up cleanly across government records and who overlaps on contact and representation details with a small set of other employers. No adjudicated petitions are recorded, and the conversion ratio is undefined because there were no aligned positions to divide by. The first thing to verify is the entity's Texas registry record: compare the FEIN listed there with the FEIN on the filings. The most plausible innocent explanation is that this limited partnership uses a different FEIN from a related or predecessor entity, or that the number was mistyped on one record, with the shared address, phone and representation explained by a common office building or a single law firm or preparer.\n\nPut it simply: The Texas registry returned a FEIN that did not match for this employer, which holds 16 certified filings and shares address, phone and representation details with other employers, so the records are worth a human check.",
+  "model": "claude-sonnet-5-5",
+  "key": "NF SMITH AND ASSOCIATES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 1905,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

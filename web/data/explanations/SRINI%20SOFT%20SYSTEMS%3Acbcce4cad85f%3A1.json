@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 40 certified filings, and its records show a shared-address grouping of 3 employers, a shared point-of-contact grouping of 2, and a filing burst flagged as high, with no figure supplied for the burst. Its average offered wage is $77,830 against an average prevailing wage of $76,971, essentially level, and the filings span 16 job titles, 4 occupation codes and 3 worksite states. These figures are consistent with a pattern where several records point to the same location and contact while the stated work is spread across states and roles, though the address count alone would not be notable. The first thing to verify is the shared street address: search it in a browser and call the building's management to ask whether this employer occupies a suite there. The most plausible innocent explanation is an IT consulting firm (sector 54) in a multi-tenant or shared-suite building, placing staff at client sites in other states, where near-prevailing wages and varied titles are ordinary. The Texas registry did not return usable evidence, so that source offers no answer either way.\n\nPut it simply: this employer's filings show wages almost exactly at the required level, and its address is shared with two other employers in the records, which is worth a quick check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SRINI SOFT SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

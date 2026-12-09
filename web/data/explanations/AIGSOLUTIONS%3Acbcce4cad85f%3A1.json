@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, with entity status \"NOT REGISTERED,\" right to transact \"FORFEITED,\" and zero officers on record, while the employer holds 4 certified filings. Those filings list 4 distinct job titles, 4 occupation codes and 4 worksite states, which reads as one observation of spread across the filings. The records are consistent with an entity whose state standing lapsed while certified filings under its name continued to exist. Average annual wage and average prevailing wage are identical at 90,334.40, so the wage figures show no gap. The conversion ratio is 0.25, with one adjudicated petition matched. First, look up the entity on the Texas Secretary of State and Comptroller public search to confirm the current status and the date the forfeiture was recorded. The most plausible innocent explanation is an administrative forfeiture, such as a missed franchise tax report, that was later cured or that reflects a renamed or successor entity now operating under a different registration.\n\nPut it simply: The state registry shows this employer's right to do business in Texas as forfeited with no officers listed, while it holds four certified filings, and that mismatch is worth a person checking.",
+  "model": "claude-sonnet-5-5",
+  "key": "AIGSOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 467,
+    "output_tokens": 1233,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

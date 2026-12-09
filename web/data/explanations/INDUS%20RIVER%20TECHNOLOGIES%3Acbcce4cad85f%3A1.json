@@ -1,0 +1,11 @@
+{
+  "text": "Indus River Technologies Inc, in Irving, appears in a point-of-contact cluster of 4, an address cluster of 6 and a phone cluster of 3, and it belongs to a linked group of 5 employers. Its 58 certified filings span 29 job titles, 7 occupation codes and 12 worksite states, with an average stated wage of $97,645.63 against an average prevailing wage of $97,639.85. Together these figures are consistent with employer records tied by overlapping contact details, with widely scattered worksites and wages sitting essentially at the benchmark. The Texas registry did return usable evidence, confirming the FEIN with an active entity status and an active right to transact. First, call the phone number shared across these filings and note who answers and which businesses they say it serves. The most plausible innocent explanation is a Dallas-area IT consultancy placing staff at client sites in many states, with affiliated companies or one outside administrator handling contacts for several of them. That would account for the shared details, the dispersion and the floor-level wages.\n\nPut it simply: This employer's filings share contact details with a few other employers and list wages almost exactly at the government benchmark, which warrants a human check but does not show wrongdoing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "INDUS RIVER TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 477,
+    "output_tokens": 2040,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

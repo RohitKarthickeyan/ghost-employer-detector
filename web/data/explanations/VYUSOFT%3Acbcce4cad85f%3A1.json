@@ -1,0 +1,11 @@
+{
+  "text": "VYUSOFT INC holds 29 certified filings but a conversion ratio of only 0.138, with 4 adjudicated petitions matched, and the records show five employers sharing its address. A burst-of-filings rule also fired, though no figure for it is among the fields given. Its certified positions span 10 worksite states, 10 occupation codes and 13 job titles, which is one observation about geographic and occupational spread. The average wage is $83,728 against an average prevailing wage of $82,078, which are near equal. The pattern is consistent with a limited share of certified positions linking to matched petitions, alongside a shared address and widely scattered worksites. The first thing to verify is the Irving address: search it in a browser and see whether it is a multi-tenant office building or suite where the five names would be expected side by side. The most plausible innocent explanation is an IT consulting firm placing staff at client sites in many states, which would explain the spread and could involve filing in bursts, with a shared suite or virtual office explaining the address and later or differently named petitions explaining the low ratio.\n\nPut it simply: the records show 29 certified filings with only 4 matched adjudicated petitions and an address shared by five employers, which is a reason for a person to check, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "VYUSOFT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1681,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

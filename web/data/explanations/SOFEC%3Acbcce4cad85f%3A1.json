@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, and it lists Sofec, Inc. as INACTIVE with right to transact shown as \"FRANCHISE TAX ENDED\", while the employer holds 5 certified filings. Its phone number is shared within a group of 3 employers, and its point of contact is shared within a separate group of 3. These facts are consistent with an entity whose registry standing has lapsed while its filing contact details overlap with other employers' records. The first thing to verify is the entity's current status and the date its franchise tax ended, using the Texas Comptroller or Secretary of State public search, and compare that date to the dates of the certified filings. The most plausible innocent explanation is an administrative franchise tax lapse that was never cured, combined with a shared phone and contact that belong to an outside law firm or HR service preparing filings for several clients.\n\nPut it simply: The state registry lists this company as inactive with its franchise tax ended, and it shares a phone number and a point of contact with other employers, which is worth a check but does not by itself show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SOFEC:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1585,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

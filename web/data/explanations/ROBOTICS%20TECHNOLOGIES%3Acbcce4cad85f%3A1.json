@@ -1,0 +1,11 @@
+{
+  "text": "Robotics Technologies LLC in Duncanville holds 178 certified filings. Its point of contact is shared across a cluster of 3 employers, and its address is shared by a cluster of 17. Those filings carry 99 distinct job titles across 28 occupation codes and 27 worksite states. The average annual wage is $82,872.76 against an average prevailing wage of $82,685.09, which are near equal. The registry returned usable evidence: FEIN confirmed, entity status ACTIVE, right to transact ACTIVE, two officers listed.\n\nTogether, the shared address, the shared contact and the very wide spread of titles and states are consistent with a filing footprint that overlaps with other employers' records while the worksites are far from the listed address. The near-equal wage pair is consistent with wages set at the prevailing floor. The records do not show why these overlaps exist.\n\nThe first thing to verify is the Duncanville address itself. Look it up on a map and in a business listing to see whether it is a multi-tenant suite, shared office or mail-handling location.\n\nThe most plausible innocent explanation is that this is a legitimate engineering or technology firm placing staff at client sites in many states. It may work from shared office space and use an outside preparer or agent whose contact details appear on several employers' filings.\n\nPut it simply: this employer's records show an address shared by 17 employers, a contact shared by 3, and certified filings spread over 27 states, which a person should check against ordinary explanations.",
+  "model": "claude-sonnet-5-5",
+  "key": "ROBOTICS TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 492,
+    "output_tokens": 1459,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

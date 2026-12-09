@@ -1,0 +1,11 @@
+{
+  "text": "Spireon holds 6 certified filings, and its address, phone number and point of contact each fall in a grouping of five employers; the contact grouping shares the same email and the same named person. The registry did return usable evidence: the FEIN is confirmed and both entity status and right to transact read ACTIVE, but the record lists zero officers. The filings show an average annual wage of 152,122 against an average prevailing wage of 122,599, spread over 5 job titles, 4 occupation codes and 3 worksite states. There are 5 adjudicated petitions and 0 matched, and the conversion ratio is undefined because no aligned positions exist to divide by. These figures are consistent with several employers' filings being routed through one shared contact and location, with no named officer in the registry record to tie Spireon to that arrangement. The first check is to search the shared phone number in a browser and see which employers and organizations it is publicly listed under. The most plausible innocent explanation is that the grouped employers are affiliated entities of one corporate family, or that one outside filing contact handles paperwork for all of them, which would account for the shared details and the empty officer field.\n\nPut it simply: Spireon shares its address, phone number and contact person with other employers in groups of five, and the state registry lists no officers for it, which is a reason for a human to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SPIREON:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 475,
+    "output_tokens": 2268,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

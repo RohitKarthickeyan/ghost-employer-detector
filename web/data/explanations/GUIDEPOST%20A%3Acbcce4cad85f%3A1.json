@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, with entity status ACTIVE but right to transact listed as FORFEITED, and the employer is absent from the USCIS hub with zero adjudicated petitions. The conversion ratio is undefined because there were no aligned positions to divide by. It shares an address, a phone number and a point of contact with two other employers, and that linked group of three shows no adjudicated petitions. Its 14 certified filings span 9 job titles, 4 occupation codes and 7 worksite states, with an average wage of $66,150 against an average prevailing wage of $57,667. These figures are consistent with records that do not line up. The registry standing is impaired, no matching USCIS records appear, and the shared contact details sit alongside entry-level wage designations on senior titles and worksites spread across several states. The first thing to verify is the Texas Comptroller's public franchise tax account lookup for this entity, to confirm whether the forfeiture is still in effect and when it began. The most plausible innocent explanation is an administrative lapse, such as a missed franchise tax report, that can be cured, combined with one outside filing agent or common management handling paperwork for three related entities, which would account for the shared address, phone and contact.\n\nPut it simply: State records list this company's right to transact business in Texas as forfeited, federal records show no adjudicated petitions for it, and it shares an address, phone and contact with two other employers, which warrants a human look and proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "GUIDEPOST A:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 494,
+    "output_tokens": 2052,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

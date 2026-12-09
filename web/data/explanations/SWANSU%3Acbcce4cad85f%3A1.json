@@ -1,0 +1,11 @@
+{
+  "text": "Swansu Inc holds 21 certified filings that all use a single job title and a single occupation code but list worksites in six states, and its address is shared by a cluster of four employers. The average annual wage on those filings is 95,974 and the average prevailing wage is also 95,974, so the two figures match. Taken together, this is consistent with templated filings for one role spread across many locations from a shared address, and the score also carries a template-filings rule and a wage-floor rule. The first thing to verify is the Houston address: look it up in a browser and call the contact number on the filings to confirm that Swansu Inc is there and whether it shares a suite with the other three employers. The most plausible innocent explanation is a consulting firm that places one type of role at client sites in several states and rents space in a shared or serviced office building, where paying at the prevailing level is routine. The Texas registry did not return usable evidence for this employer, which is not a finding either way.\n\nPut it simply: this employer's certified filings show one job type in six states at pay equal to the benchmark wage, and its address is shared by four employers, which is a reason to check the records and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "SWANSU:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1728,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

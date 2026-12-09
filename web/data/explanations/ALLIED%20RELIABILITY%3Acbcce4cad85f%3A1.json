@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry evidence was usable and confirmed the FEIN, yet it lists Allied Reliability's entity status as \"NOT REGISTERED\" while its right to transact reads ACTIVE, with 0 officers on record, against 3 certified filings. The employer also sits in an address group of 3 employers, a phone group of 2 and a point-of-contact group of 2. These figures are consistent with registry entries that disagree with each other and are incomplete about who is responsible for the entity, with some contact details shared with other employers. The certified wages are close to the prevailing wages, at an average of $73,203 against $69,410, so the wage figures add little. First, search the Texas Secretary of State and Comptroller records by name and FEIN and read the current status and listed officers. The most plausible innocent explanation is that the entity recently converted, merged or re-registered, so the status label lags behind the active right to transact and officer filings sit under another record. The shared address could also be a multi-tenant office building.\n\nPut it simply: the state registry's own entries for this employer contradict each other on whether it is registered and list no officers, so a person should check its current registration.",
+  "model": "claude-sonnet-5-5",
+  "key": "ALLIED RELIABILITY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 1389,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

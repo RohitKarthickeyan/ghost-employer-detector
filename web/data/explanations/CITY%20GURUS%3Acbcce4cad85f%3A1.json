@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming the FEIN, but its entity status reads NOT REGISTERED while right to transact reads ACTIVE, and it lists 0 officers. The employer holds 6 certified filings across 3 worksite states, 4 job titles and 2 occupation codes, with average offered and prevailing wages both at $120,386.83. Two petitions are adjudicated and matched, giving a conversion ratio of 0.5. The registry fields disagree with each other, and the employer also falls in an address cluster of 3 and a linked group of 5. That is consistent with records that do not reconcile, though the address grouping alone would not show that. The first thing to verify is the entity's current status and listed officers by searching the Texas Secretary of State site by name and FEIN. The most plausible innocent explanation is that the entity was renamed, converted or re-registered, so the status field reflects a different or older registry record while the active right to transact belongs to the current one, and that the shared address is a multi-tenant office building.\n\nPut it simply: Two Texas registry fields for this company disagree about whether it is registered, and a person should check the registry directly.",
+  "model": "claude-sonnet-5-5",
+  "key": "CITY GURUS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 460,
+    "output_tokens": 1567,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

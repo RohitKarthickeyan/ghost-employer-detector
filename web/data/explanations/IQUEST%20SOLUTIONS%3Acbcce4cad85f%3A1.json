@@ -1,0 +1,11 @@
+{
+  "text": "Iquest Solutions Corp. of Plano sits in a representation grouping of 25 employers and an address grouping of 6, and its 39 certified filings show an average wage of $88,274 against an average prevailing wage of $88,031. These figures are consistent with filings prepared from a common template through shared channels, which is what the template_filings and address_cluster rules in the score name. The filings cover 5 job titles, 3 occupation codes and 3 worksite states. The Texas registry did not return usable evidence for this employer, so it adds nothing in either direction. The first thing to verify is the representative named on these filings, by searching the public Department of Labor disclosure data to see whether it is a single immigration law firm that files for many clients. The most plausible innocent explanation is that Iquest is an IT services firm using a high-volume law firm that prepares standardized filings, with wages set at the published prevailing level and staff placed at client sites in several states.\n\nPut it simply: the filings for this Plano employer share a legal representative grouping with a set of 25 employers and report wages almost identical to the required wage, which is a reason for a person to check the records, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "IQUEST SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 467,
+    "output_tokens": 1962,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

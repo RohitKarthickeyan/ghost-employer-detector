@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence, matched by FEIN, listing Biostate AI, Inc. as NOT REGISTERED with right to transact FORFEITED and zero officers on record, while the employer holds 9 certified filings. Six employers share its address and five share its representation, and its average offered wage of 122,443 sits beside an average prevailing wage of 110,023. This is consistent with federal filing activity continuing while the state record does not show current good standing. The first check is to search the Texas registry by the employer's name and FEIN and confirm whether the status and forfeiture are current. The most plausible innocent explanation is a lapse, such as a missed franchise tax or report filing, that has since been cured or not yet updated in the registry, or a registration held under a slightly different legal name.\n\nPut it simply: The state registry lists this company as not registered with its right to transact forfeited, while federal records show 9 certified filings, a mismatch a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "BIOSTATE AI:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 1987,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

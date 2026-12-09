@@ -1,0 +1,11 @@
+{
+  "text": "Staffworxs LLC of Cedar Park holds 47 certified filings, and the only scoring rule that fired is filed_before_registration. The fields supplied here give no dates, so the size of any gap is not stated. That rule is consistent with a certification record that is dated earlier than the registration record the Texas registry holds for this entity, which is a timing mismatch between two sets of government records. The rest of the file is unremarkable on its face. The registry confirmed the FEIN and lists the entity as ACTIVE with right to transact ACTIVE, and the average wage of 90,083.68 sits close to the average prevailing wage of 87,698.06. The 18 job titles across 6 occupation codes and 13 worksite states read as one observation of broad geographic spread. The employer has 30 adjudicated petitions, 28 of them matched, for a conversion ratio of about 0.76. The first check is to open the Texas registry entry for this entity and compare its registration date with the earliest certified filing date on the employer's record. The most plausible innocent explanation is that the business was formed or registered elsewhere or under an earlier name, and its Texas registration or name change came later, so the dates differ without any real gap in existence.\n\nPut it simply: one check flagged that a filing date may come before the company's registration date, and a person should compare those two dates against the registry.",
+  "model": "claude-sonnet-5-5",
+  "key": "STAFFWORXS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 432,
+    "output_tokens": 2018,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Intigno Inc of Prosper holds 14 certified filings but does not appear in the USCIS employer hub, shows 0 adjudicated petitions, and has an undefined conversion ratio because no aligned positions exist to divide by. Its filings also share a representation record with 22 employers, and 5 employers share its address. Those figures are consistent with certified filings that have no matching petition-stage records under this employer name, plus a shared-representation grouping that adds to the score. The 14 filings span 8 job titles, 6 occupation codes and 4 worksite states, which read together as one wide spread. The averages are $103,768 annual wage and $101,688 prevailing wage, close to each other, and the Texas registry did not return usable evidence either way. First, search the USCIS H-1B Employer Data Hub for \"Intigno\" and close name variants to see whether any record exists under another spelling. The most plausible innocent explanation is that petitions were filed under a different legal or trade name, or have not yet been filed, and the 5-employer address grouping may be a shared office suite, since no phone or contact is shared.\n\nPut it simply: Intigno Inc holds 14 certified filings in Texas records but does not appear in the USCIS hub under that name, so a person should check whether the records match.",
+  "model": "claude-sonnet-5-5",
+  "key": "INTIGNO:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 1314,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

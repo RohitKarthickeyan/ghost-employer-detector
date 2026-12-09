@@ -1,0 +1,11 @@
+{
+  "text": "This employer is grouped with 25 employers under the same representation link, and it sits in an address grouping of 3, with a registry entry showing 0 officers on record. The registry did return usable evidence with a confirmed FEIN, but its entity status reads NOT REGISTERED while its right to transact reads ACTIVE. Those two entries do not agree with each other. The employer holds 1 certified filing with one job title, one occupation code and one worksite state, at an average wage of 55,390 against an average prevailing wage of 55,390. One record is adjudicated and none are matched, so the conversion ratio is undefined. These figures are consistent with a registry record that does not line up with the filing record, plus a representation link shared with other employers. The first thing to verify is the employer's entry on the Texas Secretary of State or Comptroller lookup, using the confirmed FEIN, to see which status it currently shows. The most plausible innocent explanation is a registration that was renamed, amended or re-filed, leaving the status and right-to-transact fields out of step. A single filing agent or law firm serving many small clients would also explain the shared representation link.\n\nPut it simply: the state registry lists this employer as not registered and as active to transact business at the same time, with no officers on record, so a person should check which is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "CHINA EDUCATION NETWORK:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1256,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

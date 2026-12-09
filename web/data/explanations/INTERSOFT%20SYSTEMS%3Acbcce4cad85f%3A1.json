@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence that confirms the employer's FEIN and lists the entity as INACTIVE, with right to transact shown as \"FRANCHISE TAX INVOLUNTARILY ENDED\" and zero officers on record. Its federal footprint is one certified filing with one job title, one occupation code and one worksite state, and the average wage and prevailing wage are both 84,094. Five employers share its address, but no phone, representative or point of contact is shared, so that grouping adds little here. Conversion is undefined because there were no aligned positions, and adjudicatedAll is 0. These figures are consistent with a state registration that is no longer in good standing while a federal certification remains on file, and the two sets of records disagree about the employer's current standing. The first thing to verify is the entity's current status and franchise tax standing in the Texas Comptroller's public account status search, noting when the lapse was recorded. The most plausible innocent explanation is a small business that missed a franchise tax report or an officer-information filing, or that has since been reinstated, and the certified filing may simply predate the lapse.\n\nPut it simply: Texas records show this employer as inactive, with its franchise tax status ended and no officers listed, while federal records show one certified filing, and a person should check whether that mismatch has a routine explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "INTERSOFT SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 1324,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

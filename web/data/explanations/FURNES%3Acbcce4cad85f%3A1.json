@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence and confirmed the FEIN, yet it lists Furnes LLC's entity status as NOT REGISTERED while its right to transact reads ACTIVE, with zero officers on record. The employer holds one certified filing, and nine employers share its address and 19 share its representation. Those registry fields are consistent with records that contradict each other on standing, with the address and representation overlaps adding to the score. Neither phone nor point of contact is shared, and the average wage of 63003.2 sits against a prevailing wage of 63003. The first check is to search Furnes LLC on the Texas Secretary of State public lookup and read the status, right-to-transact entry and officer listing as they appear today. The most plausible innocent explanation is a registry record that is stale or filed under a slightly different legal name, with the shared address being a multi-tenant office building and the shared representation being a common filing agent.\n\nPut it simply: the Texas registry shows this employer as not registered but also as active, lists no officers, and a person should check which entry is current.",
+  "model": "claude-sonnet-5-5",
+  "key": "FURNES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1454,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

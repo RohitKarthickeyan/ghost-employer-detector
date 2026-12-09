@@ -1,0 +1,11 @@
+{
+  "text": "CloudQuest IT LLC in Prosper holds 16 certified filings, but only 1 adjudicated petition is matched to them, a conversion ratio of 0.0625. The filings also trip the rule for a high burst of filing activity, though no figure for that rule was supplied. The average annual wage and the average prevailing wage are identical at 81,088.875, and the 16 filings span 8 job titles, 5 occupation codes and 6 worksite states. These figures are consistent with a pattern where many certifications are not followed by matching petitions, with wages recorded exactly at the prevailing level across several states. The Texas registry did not return usable evidence for this employer, so it adds nothing either way. The first thing to verify is this employer's entry in the USCIS H-1B Employer Data Hub, to see whether its petition counts agree with the single matched adjudication. The most plausible innocent explanation is timing: if most of the 16 certifications are recent, their petitions may not yet be filed or decided, and multi-state client projects would also account for the spread of worksites.\n\nPut it simply: the records show 16 certified filings for CloudQuest IT LLC but only one adjudicated petition matched to them, and a person should check whether that gap has an ordinary explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUDQUEST IT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 1317,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

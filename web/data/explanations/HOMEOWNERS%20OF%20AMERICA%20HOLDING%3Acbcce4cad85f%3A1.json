@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet it lists the entity status as NOT REGISTERED while the right to transact reads ACTIVE, with seven officers on record. Five employers share its address cluster, and nine share its representation cluster. It holds one certified filing, for one job title, one occupation code and one worksite state, with an average wage of $98,155 against a prevailing wage of $98,155. One adjudicated record exists and none were matched, so the conversion ratio is undefined rather than zero. These figures are consistent with registry fields that disagree about registration standing, alongside shared address and representation links. The first check is to look this entity up in the Texas Secretary of State or Comptroller search and read its current status and entity type. A plausible innocent explanation is that this is a holding corporation registered in a form or under a name that the registry's status field labels differently from its right-to-transact field, sharing an office and counsel with related entities.\n\nPut it simply: two fields in the Texas registry record for this company point in different directions on whether it is registered, so someone should check the registry directly before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "HOMEOWNERS OF AMERICA HOLDING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 432,
+    "output_tokens": 2110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

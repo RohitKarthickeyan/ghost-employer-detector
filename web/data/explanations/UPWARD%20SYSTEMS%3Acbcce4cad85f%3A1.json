@@ -1,0 +1,11 @@
+{
+  "text": "Upward Systems Inc holds 19 certified filings and sits in a group of 12 employers sharing the same representation. It is also in a group of 4 sharing an address, and its average certified wage of $94,091.54 equals its average prevailing wage of $94,091.54. Its conversion ratio is about 0.14, with 2 adjudicated matched petitions, and its 19 filings span 9 job titles, 4 occupation codes and 3 worksite states. These figures are consistent with an employer whose filings are tied to other employers through a common representative and address, whose certified wages sit exactly at the prevailing level, and whose certified positions are matched to few adjudicated petitions. The first thing to verify is the filed address, by looking it up on a public map and listing service to see whether it is a single-tenant site or a shared building. The most plausible innocent explanation is that the address is a multi-tenant office building in Houston and the shared representation is one immigration law firm serving many clients, with wages set at the prevailing level because that is the occupational floor the employer chose.\n\nPut it simply: this employer's certified wages match the government wage benchmark exactly, it sits in a group of 4 employers at one address and a group of 12 with shared representation, and only 2 of its petitions are matched as adjudicated, which is a reason for a person to look and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "UPWARD SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 473,
+    "output_tokens": 1695,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

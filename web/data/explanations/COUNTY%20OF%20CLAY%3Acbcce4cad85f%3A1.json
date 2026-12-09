@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence with the FEIN confirmed, yet it lists County of Clay's entity status as NOT REGISTERED, its right to transact as ACTIVE, and zero officers on record. Four employers share its address and phone number and form one linked group of four, and two of them share a point of contact. The employer holds one certified filing with one job title, one occupation code and one worksite state, listing an average wage of $55,432 against a prevailing wage of $50,793.60. No adjudicated petitions are recorded, so the conversion ratio is undefined rather than zero. These figures are consistent with registry records that do not line up with the employer's filings, together with contact details that overlap across a small group of employers.\n\nVerify first whether the address and phone on the filing match the official Clay County government listing for Henrietta.\n\nThe most plausible innocent explanation is that this is a county government body. Such a body would not be expected to appear as an officer-bearing business entity in the registry, and a courthouse address and main phone line could be shared by several offices.\n\nPut it simply: the state registry shows this employer as not registered but with an active right to transact, and four employers share its address and phone, which is a records mismatch to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "COUNTY OF CLAY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1451,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

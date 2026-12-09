@@ -1,0 +1,11 @@
+{
+  "text": "AR INFOTEKSOLUTIONS.COM of Georgetown holds 1 certified filing, and its address, its phone number and its point of contact are each shared with two other employers, three in total in every case. The Texas registry returned usable evidence, and that evidence was no search result for the name as filed, with entity status left blank. The filing shows one job title, one occupation code and one worksite state, with an average wage of $119,642 against an average prevailing wage of $119,642. These figures are consistent with an employer whose filed name does not match any registry record and whose contact details overlap with other filers. The first thing to verify is the Texas Secretary of State business search, run on the name without \".com\" and on close spelling variants such as \"AR Infotek Solutions\". The most plausible innocent explanation is that the company is registered under a slightly different legal name than the one on the filing, and that the shared address, phone and contact reflect a common office or filing preparer.\n\nPut it simply: The Texas registry search found no result for this exact company name, and the address, phone and contact person on its one certified filing are each also listed by two other employers.",
+  "model": "claude-sonnet-5-5",
+  "key": "AR INFOTEKSOLUTIONSCOM:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1541,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

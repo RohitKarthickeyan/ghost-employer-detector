@@ -1,0 +1,11 @@
+{
+  "text": "Taurus Industrial Group, LLC. of Port Lavaca holds 66 certified filings and falls in a group of three employers that share one address, one phone number and one point-of-contact person. That group is marked reviewable. Its filings cover 20 job titles and 13 occupation codes, all in a single worksite state, and the averages are an offered wage of $88,689 against a prevailing wage of $78,745. The pattern is consistent with commonly administered filers, since the overlap appears in three separate contact fields rather than one. The wage rule also fired, but the fields given do not show what triggered it, and the Texas registry did not return usable evidence, so neither adds anything here. The first thing to verify is the shared phone number: call it and ask which businesses it answers for and who the named contact is. The most plausible innocent explanation is that the three are affiliated entities under one industrial group, or use the same outside payroll or immigration-paperwork contact, which would need ruling out.\n\nPut it simply: State records show this employer sharing an address, a phone number and a contact person with two other employers, and a single phone call should show whether that is ordinary common administration.",
+  "model": "claude-sonnet-5-5",
+  "key": "TAURUS INDUSTRIAL GROUP:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 450,
+    "output_tokens": 1599,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

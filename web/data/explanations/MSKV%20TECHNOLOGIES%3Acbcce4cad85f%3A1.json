@@ -1,0 +1,11 @@
+{
+  "text": "MSKV Technologies Inc holds 15 certified filings that cover one occupation code and two job titles across seven worksite states, and it sits in a connected group of three employers that share a point of contact, with three employers sharing a phone number and five sharing an address. These figures are consistent with commonly administered filers whose paperwork runs through the same contact details while a single role is certified in many states. The first thing to verify is the shared phone number on the filings: call it and ask which companies it answers for. The most plausible innocent explanation is that one outside immigration preparer or administrative service handles several firms, or that this is a staffing firm placing one role at client sites in several states, and either would need ruling out. For context, the average wage is $107,534 against an average prevailing wage of $104,639, and the Texas registry did not return usable evidence, so it adds nothing either way.\n\nPut it simply: three employers' records list the same point of contact, and this employer's 15 certified filings cover one occupation code across seven states, which is a reason for a person to look and not a finding about the employer.",
+  "model": "claude-sonnet-5-5",
+  "key": "MSKV TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 451,
+    "output_tokens": 2001,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

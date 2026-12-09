@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for mPowerTech, Inc. returned no result and the evidence was usable, and the employer sits in a representation grouping of 12 employers and an address grouping of 3. Its 8 certified filings span 6 job titles, 3 occupation codes and 4 worksite states. Those figures are consistent with an employer whose filed name cannot be matched to a Texas registry entry and who has shared-address and shared-representation links to other employers. The average offered wage is 103,031.75 a year against an average prevailing wage of 100,604.275, so the two figures are close. The first check is to search the Texas Secretary of State business name database for \"mPowerTech\" and close variants, then compare any hit to the legal name on the filings. The most plausible innocent explanation is that the entity is registered under a different legal or assumed name than the one filed, or that the shared representation reflects one law firm serving many small employers.\n\nPut it simply: The state business registry search found no entry under this employer's name, and the employer appears in groups of employers sharing an address and a representation link, so a quick name check is worth doing.",
+  "model": "claude-sonnet-5-5",
+  "key": "MPOWERTECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1747,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

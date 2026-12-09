@@ -1,0 +1,11 @@
+{
+  "text": "The employer's representation grouping covers 20 employers, the largest shared attribute in its record, and its address is shared with 3 employers and its phone with 2. TRANSCEND GLOBAL CAPITAL LLC holds 1 certified filing, with one job title, one occupation code and one worksite state. The average wage and the average prevailing wage are both $58,261. The Texas registry returned usable evidence: the FEIN is confirmed, the entity and its right to transact are ACTIVE, and 0 officers are on record. The rules that fired are formation within 18 months of the first filing, no officers on record, and the address and representation groupings. These figures are consistent with a recently formed entity whose registry footprint is thin and whose filing arrangements overlap with other employers. The first thing to verify is the entity's most recent Texas Secretary of State filing, to see whether any managers or members are named there. The most plausible innocent explanation is a small, owner-run real estate or finance LLC in Sugar Land that names no officers in its registry filings and uses a common filing representative and a shared office suite.\n\nPut it simply: This Sugar Land company has one certified filing, no officers on record, and shares its filing representative with 20 employers and its address with 3, which warrants a human check and does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "TRANSCEND GLOBAL CAPITAL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 460,
+    "output_tokens": 1550,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

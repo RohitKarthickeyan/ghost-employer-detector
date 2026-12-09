@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for TEKHAWKS LLC returned no result and the evidence was usable, while 11 employers appear in the same representation grouping and 5 share its address. The employer holds 6 certified filings that span 6 job titles, 5 occupation codes and 5 worksite states. Its average annual wage and average prevailing wage are both about $93,125. Taken together, this is consistent with an employer that is hard to match to a registry record, shares filing arrangements with other employers, and has certified positions in several states. First, search the Texas Secretary of State business records for TEKHAWKS LLC and spelling variants such as \"Tek Hawks\" to see whether any entity appears. The most plausible innocent explanation is that the company is registered under a slightly different legal name or in another state, and that the shared representation is simply one law firm filing for many clients.\n\nPut it simply: A registry name search found no match for this employer, which holds 6 certified filings, and a person should check that gap before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEKHAWKS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 446,
+    "output_tokens": 1723,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

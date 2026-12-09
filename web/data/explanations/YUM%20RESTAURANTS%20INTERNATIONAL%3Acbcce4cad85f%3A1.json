@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, but it lists the entity status as NOT REGISTERED while the right to transact reads ACTIVE, and it shows 0 officers on record. Four employers share this employer's point of contact, with the same person and the same email, and four share its address and three its phone, inside a connected group of 8 employers. That combination is consistent with registry fields that disagree about the entity's standing, alongside contact details that overlap across several employers. The first thing to verify is the entity's listing in the Texas Secretary of State business records, searched by name and FEIN, to see how its status and right to transact are displayed. The most plausible innocent explanation is that this is a company organized elsewhere and registered to transact in Texas, which could produce a \"not registered\" status label, with the shared contacts reflecting related entities that use one corporate office and one immigration contact. That would need ruling out.\n\nPut it simply: The state's records for this employer disagree about whether it is registered, and four employers share one contact person and email address on their filings.",
+  "model": "claude-sonnet-5-5",
+  "key": "YUM RESTAURANTS INTERNATIONAL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1808,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

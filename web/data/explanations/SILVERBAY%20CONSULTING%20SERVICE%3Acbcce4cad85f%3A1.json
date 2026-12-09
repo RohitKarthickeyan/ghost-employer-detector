@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for Silverbay Consulting Service LLC returned no result for the name. The employer holds one certified filing, for one job title in one state, listing an average wage of $91,291 against a prevailing wage of $91,291. Its records fall in an address group of 5, a phone group of 3, a point-of-contact group of 3 and a representation group of 4, within one linked component of 4 employers. What stands out is that the same small group is linked through address, phone, contact person and representation, not that the group is large. That combination is consistent with a name that does not match any registry record and contact details that overlap with other employers' records. First, search the Texas Secretary of State business records by the exact name and common variants, such as without \"LLC\" or \"Service\". The most plausible innocent explanation is that the entity is registered under a slightly different legal or assumed name, and that the shared address and contacts reflect a common office suite or filing preparer.\n\nPut it simply: the Texas registry search did not find this company under the name filed, and its address, phone and contact details overlap with a few other employers, which is a reason to check the records and not a conclusion about the employer.",
+  "model": "claude-sonnet-5-5",
+  "key": "SILVERBAY CONSULTING SERVICE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 427,
+    "output_tokens": 2137,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The score rests on an extreme burst of certified filings (the rule carries no figure in these fields), and the employer holds 52 certified filings in total with no record in the USCIS employer hub. Its average offered wage and average prevailing wage are identical at $85,921.63, and its filings span 19 worksite states, 37 distinct job titles and 9 occupation codes. These records are consistent with a large volume of certifications sought in a short window, wages set exactly at the required floor, and positions spread widely, with no matching hub record to corroborate any of it. Nine employers share its address and three share a point of contact, which adds to the picture only because it appears together with the other signals. The first thing to verify is whether this employer appears in the USCIS H-1B Employer Data Hub when searched by name, including spelling variants. A plausible innocent explanation is an IT consulting or staffing firm placing consultants at client sites in many states, which would explain the spread of titles and states and the uniform wage figures, while a name variant or a shared office suite could explain the missing hub match and the shared address.\n\nPut it simply: This employer's certified filings show pay exactly equal to the required wage and worksites in 19 states, and it does not appear in the federal hub data we hold, so a person should check why.",
+  "model": "claude-sonnet-5-5",
+  "key": "AI TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 493,
+    "output_tokens": 1368,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

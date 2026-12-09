@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence and confirmed the FEIN, yet it lists the entity as ACTIVE with a right to transact of FRANCHISE TAX ENDED and zero officers on record. The employer sits in an address cluster of 3 employers and a representation cluster of 6. Its one certified filing shows one job title, one occupation code, one worksite state, and an average wage of 189,030 dollars against a prevailing wage of 189,030 dollars. These figures are consistent with a registry record that is out of step with the entity's active status, alongside shared address and representation links to other employers. The first thing to verify is the entity's current franchise tax account status on the Texas Comptroller's public lookup, which shows whether the ended status still stands. The most plausible innocent explanation is that a small construction-sector LLC missed an annual report or franchise tax filing and has since cured it, so the registry data is stale, with the missing officers being a reporting omission and the shared address and representation reflecting a common office or filing agent.\n\nPut it simply: State records show this company as active but with its franchise tax status ended and no officers listed, and other records link it to other employers through a shared address and shared representation.",
+  "model": "claude-sonnet-5-5",
+  "key": "APEX SERVICE PARTNERS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 451,
+    "output_tokens": 1632,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

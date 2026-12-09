@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 40 certified filings but is not listed in the USCIS hub data, and it sits in a representation grouping with 14 employers, larger than its address group of 3 or phone group of 2. Its adjudicated counts are 0, so the conversion ratio is undefined rather than zero. These figures are consistent with certified filings that cannot be matched to any petition record in the hub, alongside 18 job titles across 4 occupation codes in 6 worksite states. The Texas registry did return usable evidence: the FEIN is confirmed, and both entity status and right to transact are ACTIVE. The first thing to verify is whether the employer appears in the USCIS H-1B Employer Data Hub when searched by name in Houston and by close spelling variants. The most plausible innocent explanation is that the hub lists this employer under a different legal or trade name, so the absence would reflect a naming mismatch rather than a gap in the records.\n\nPut it simply: The state registry shows this company as active, but the federal petition data does not list it despite 40 certified filings, so someone should check whether it appears under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "SANS SOLUTION ENTERPRISE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1704,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

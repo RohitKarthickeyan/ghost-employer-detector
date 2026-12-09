@@ -1,0 +1,11 @@
+{
+  "text": "TEK DEEDS LLC in Frisco holds 12 certified filings, and the extreme filing burst rule fired on them, though no burst figure is among the fields I was given. It has no entry in the USCIS employer hub and zero adjudicated petitions. Its average offered wage and average prevailing wage are both 99,094.83. The Texas registry did not return usable evidence, and that is not a finding either way. This is consistent with certifications filed in a concentrated window at exactly the prevailing wage, with no petition-side records matching them. The first thing to verify is the USCIS H-1B Employer Data Hub: search the company name and likely variants to see whether petitions exist under a different legal name. The most plausible innocent explanation is a firm that certified several positions in one round and has not yet filed petitions, or files under another name. The 13 employers at its address, with no shared phone or point of contact, may simply be tenants of a multi-tenant building.\n\nPut it simply: this employer holds 12 certified filings but has no matching record in the USCIS hub, so a reviewer should first check whether its records sit under a different name.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEK DEEDS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 2207,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

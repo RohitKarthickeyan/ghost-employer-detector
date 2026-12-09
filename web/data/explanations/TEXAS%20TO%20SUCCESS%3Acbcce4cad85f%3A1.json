@@ -1,0 +1,11 @@
+{
+  "text": "Texas To Success Inc in Irving holds 13 certified filings, and the records link it to one other employer through a shared point of contact (a component of 2 marked reviewable), while its address sits in a cluster of 7 employers. It has one matched adjudicated petition and a conversion ratio of about 0.077, and its average wage is $101,357 against an average prevailing wage of $100,822. The shared contact alongside the shared address, with a low conversion ratio and wages at the prevailing level, is consistent with records that overlap with another employer and show little follow-through to adjudicated petitions. Its 6 job titles across 3 occupation codes and 3 worksite states read as one dispersion observation. The Texas registry did not return usable evidence, so nothing is inferred from that. The first thing to verify is the point of contact named on the filings: search that name and the shared address in a browser to see whether the contact is an outside preparer and the address a multi-tenant or shared-office building. The most plausible innocent explanation is that a law firm or filing consultant acts as point of contact for both linked employers and that the address is a shared office suite, with the low ratio reflecting petitions not yet adjudicated.\n\nPut it simply: Records show this employer shares an address cluster of 7 employers and a point of contact with one other employer, and only one matched adjudicated petition against its 13 certified filings, which is a reason to check and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEXAS TO SUCCESS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 1689,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

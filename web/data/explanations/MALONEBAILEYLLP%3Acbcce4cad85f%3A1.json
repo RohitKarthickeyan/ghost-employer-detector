@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for MaloneBaileyLLP, a Houston employer holding 6 certified filings, returned usable evidence but no matching result. Its address sits in a cluster of 4 employers, its phone in a cluster of 3, and its point of contact, by both email and person, in a cluster of 3, all within one linked group of 6. The filings show 2 job titles, 1 occupation code and 1 worksite state, with an average offered wage of $62,549 against an average prevailing wage of $59,609. The conversion ratio is undefined because there were no aligned positions to divide by. Taken together, this is consistent with several records sharing the same contact details while the registry shows no entity under the name as filed. The first thing to verify is the Texas Secretary of State business search, trying \"Malone Bailey\" with a space and with LLP spelled out. The most plausible innocent explanation is that the legal entity is registered under a spaced or otherwise different name, so the one-word filed name did not match, and the shared contact details come from a common outside preparer.\n\nPut it simply: the state business registry had no match for this employer's name as filed, and its address, phone and contact details also appear on other employers' records, so a person should first check whether the name is simply recorded differently.",
+  "model": "claude-sonnet-5-5",
+  "key": "MALONEBAILEYLLP:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 434,
+    "output_tokens": 1904,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

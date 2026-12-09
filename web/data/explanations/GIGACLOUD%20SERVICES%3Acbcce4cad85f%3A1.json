@@ -1,0 +1,11 @@
+{
+  "text": "This employer's records link it to other employers through three separate contact details: an address group of 8, a phone group of 4, and a point-of-contact group of 5. It also sits in a connected group of 24 employers that is marked reviewable. Its 29 certified filings span 16 job titles, 7 occupation codes and 10 worksite states, and the average offered wage of $97,952 sits beside an average prevailing wage of $97,144. Together these are consistent with one set of contact details recurring across several linked employers while work is certified in many places at close to the wage floor. The first thing to verify is the shared phone number: call it and ask which of the grouped employers it answers for. The most plausible innocent explanation is that a staffing or IT consulting firm uses a shared office or a common outside filing contact, and certifies placements at client sites in many states. That would need to be ruled out.\n\nPut it simply: This Houston employer shares an address, a phone number and a contact person with other employers in the records, and a person should check whether there is an ordinary reason for that.",
+  "model": "claude-sonnet-5-5",
+  "key": "GIGACLOUD SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1271,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

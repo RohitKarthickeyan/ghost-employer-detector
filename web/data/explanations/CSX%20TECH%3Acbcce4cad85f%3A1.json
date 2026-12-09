@@ -1,0 +1,11 @@
+{
+  "text": "CSX Tech Inc of Plano holds 16 certified filings, and 4 employers share one point of contact with it, while the address is shared by 6 employers and the linked group totals 4. Its average offered wage and average prevailing wage are identical at $106,271.19, and the filings span 9 worksite states, 10 job titles and 4 occupation codes. The employer does not appear in the USCIS hub data, and the Texas registry did not return usable evidence, so neither source adds anything either way. These figures are consistent with a shared filing contact that links otherwise separate employers, alongside wage entries that match the benchmark exactly across widely scattered worksites. The first thing to verify is whether the point of contact on these filings is the employer's own staff or an outside representative, which one call to the listed contact can settle. The most plausible innocent explanation is that a single outside law firm or HR service prepares filings for several clients, and that this employer places consultants at client sites in many states with wages set at the prevailing level.\n\nPut it simply: this employer shares a filing contact with three other employers and reports average pay equal to the benchmark wage, which is unusual enough to warrant a check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CSX TECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1248,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

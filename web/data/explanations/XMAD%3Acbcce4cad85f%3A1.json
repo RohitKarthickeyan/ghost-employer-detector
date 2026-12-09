@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence matched by FEIN showing entity status NOT REGISTERED, right to transact NOT ESTABLISHED, and zero officers on record, for an employer that holds one certified filing. Its address is grouped with 7 employers, but its phone, representation, point-of-contact and component groupings each contain only this employer, so the address is the only shared link. These figures are consistent with a registry record that shows no current standing to transact business in Texas and no named officers, while federal records show one adjudicated petition. The filing has one job title, one occupation code and one worksite state, with an average wage of 103,210 against an average prevailing wage of 103,210. The first thing to verify is the entity's status on the Texas Secretary of State or Comptroller lookup, searching by FEIN and by name, to confirm what it shows today. The most plausible innocent explanation is that XMAD CORP operates under a different registered legal name or a re-registered entity, or that a lapsed registration has since been cured, and that the shared address is an ordinary multi-tenant office.\n\nPut it simply: Texas registry records list this employer as not registered, with no right to transact and no officers on file, while federal records show it holds one certified filing with one adjudicated petition.",
+  "model": "claude-sonnet-5-5",
+  "key": "XMAD:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 436,
+    "output_tokens": 1330,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Hyperwater Inc of Dallas holds 4 certified filings, and the Texas registry search returned no matching record even though the evidence was usable. It also appears in an address cluster of 4 employers, a representation cluster of 5, and a phone cluster of 2, with 4 filings spread across 4 worksite states. Those figures are consistent with an employer whose registry identity is hard to confirm and whose address and representation overlap with other employers' records. The filings carry 2 job titles and 2 occupation codes, and the average wage of $112,474 sits almost level with the average prevailing wage of $112,132.75. Verify first by searching the Texas Secretary of State business lookup in a browser for \"Hyperwater\" and close name variants, to see whether any entity appears under a different legal name. The most plausible innocent explanation is that the company is registered under a different legal or assumed name, or as an out-of-state entity, so the exact-name search missed it, while the shared address and representation reflect a multi-tenant building and a common immigration law firm.\n\nPut it simply: the Texas registry search returned no record under this employer's name, and its address and legal representation also appear in other employers' filings, which is a reason to check the records and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "HYPERWATER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1259,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

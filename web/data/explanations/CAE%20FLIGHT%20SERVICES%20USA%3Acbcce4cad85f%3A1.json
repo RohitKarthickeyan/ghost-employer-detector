@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence with the FEIN confirmed, yet it lists entity status as NOT REGISTERED while the right to transact shows ACTIVE, and it records 0 officers for an employer holding 7 certified filings. The same record sits in a representation cluster of 5, with smaller shared-address (3), shared-phone (2) and shared-contact (2) groupings. Certified wages average $143,255 against an average prevailing wage of $113,360. These figures are consistent with the filings and the registry describing the entity differently, so the registry entry may not be the same one the filings refer to. Verify first by searching the Texas registry for the confirmed FEIN and comparing the registered legal name and status with the employer name on the filings. The most plausible innocent explanation is that this is a U.S. subsidiary of a larger group, registered or filing under a related name variant, with officers listed under a parent entity or a stale status label.\n\nPut it simply: the Texas registry shows this employer as not registered but with an active right to transact and no officers listed, so the records point in different directions and a person should check which entity is which.",
+  "model": "claude-sonnet-5-5",
+  "key": "CAE FLIGHT SERVICES USA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 465,
+    "output_tokens": 1987,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

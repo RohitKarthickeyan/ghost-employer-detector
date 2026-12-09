@@ -1,0 +1,11 @@
+{
+  "text": "The point of contact on this employer's filings is shared across a group of 8 employers, with 8 sharing the contact email and 3 sharing the named contact person. Separately, the Texas registry returned usable evidence, and its search returned no result for this name. iStay Wireless LLC holds 3 certified filings and sits in a connected component of 5 employers, where the address, phone and representation groupings each count 4. These figures are consistent with an employer whose contact details overlap heavily with others' records while the registry shows no matching entity. The certified filings show one job title, one occupation code and one worksite state, with an average wage of $90,293 against an average prevailing wage of $90,293. The first thing to verify is the exact legal name in the Texas Secretary of State business search, including likely variants, to see whether a registered entity appears. The most plausible innocent explanation is that the company is registered under a different legal or assumed name, and that one outside filing preparer or office suite supplies the shared contact, address and phone details.\n\nPut it simply: the state business registry search returned no match for this employer's name, and its contact details appear on other employers' filings, so a person should check the name before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "ISTAY WIRELESS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 424,
+    "output_tokens": 1375,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

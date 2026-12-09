@@ -1,0 +1,11 @@
+{
+  "text": "This employer's point of contact is shared across a group of 10 employers, and 13 employers sit at its address, while its 12 certified filings span 10 job titles, 4 occupation codes and 7 worksite states. The average certified wage and the average prevailing wage are the same figure, $85,943.78, and the conversion ratio is 0.22, with 2 matched adjudications among 4 adjudicated overall. These figures are consistent with one contact and one location handling paperwork for positions certified in widely separated places, though the address grouping on its own proves nothing. The first thing to verify is the Texas registry record. It returned usable evidence and confirmed the FEIN, but its entity status field reads \"NOT REGISTERED\" while right to transact reads \"ACTIVE\", so look the entity up and see which is current. The most plausible innocent explanation is that the shared contact is an outside filing agent or law firm preparing paperwork for many clients, and that the status wording is a registry labeling quirk for how this entity is registered.\n\nPut it simply: Government records show this employer sharing a contact with 10 employers and a registry status that reads differently across two fields, which warrants a human check and does not by itself show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "BLOCKCHAIN TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 509,
+    "output_tokens": 1610,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

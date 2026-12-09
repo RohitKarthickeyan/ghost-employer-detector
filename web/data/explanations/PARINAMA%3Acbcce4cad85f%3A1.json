@@ -1,0 +1,11 @@
+{
+  "text": "Parinama LLC of Leander holds 16 certified filings but does not appear in the USCIS H-1B Employer Data Hub, and the records show 0 adjudicated petitions, so its conversion ratio is undefined rather than zero. The pattern is consistent with certified applications that have no matching petition activity in the records compared, and the filing-burst rule also fired (no figure was supplied for it). The address is shared with 9 employers, but no phone, representative or point of contact is shared, so that adds little on its own. The first thing to verify is a name and city search for Parinama LLC in the USCIS Employer Data Hub, including variant spellings or a parent name. The most plausible innocent explanation is that certified filings were never followed by petitions, or that petitions were filed under a different legal name. The Texas registry confirmed the FEIN and shows the entity active. The average offered wage is $157,687 against an average prevailing wage of $96,516.88, across 6 job titles, 3 occupation codes and 2 states.\n\nPut it simply: Texas records show this employer as active, but it does not appear in the federal employer hub despite 16 certified filings, which is a mismatch for a person to check.",
+  "model": "claude-sonnet-5-5",
+  "key": "PARINAMA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 427,
+    "output_tokens": 1709,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

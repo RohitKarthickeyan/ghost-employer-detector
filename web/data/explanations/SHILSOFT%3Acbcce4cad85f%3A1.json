@@ -1,0 +1,11 @@
+{
+  "text": "Shilsoft Inc of Dallas holds 12 certified filings, and the rarest flag on them is the extreme filing-burst rule (+20). No figure for that rule is among the fields provided. Its average annual wage and average prevailing wage are both 97,243.67. It sits in a representation grouping of 5, and 2 employers share a point-of-contact person. The template-filings rule also fired.\n\nThese figures are consistent with filings prepared in one batch from a common template and contact, with wages set at the required level. The filings span 7 job titles, 2 occupation codes and 2 worksite states.\n\nThe first thing to verify is the point-of-contact phone number on the filings. Call it and ask whether the other employer sharing that contact is related to Shilsoft.\n\nThe most plausible innocent explanation is that one outside preparer or law firm files for several unrelated clients, and the burst reflects a single batch for one project. The Texas registry did not return usable evidence, so it supports neither reading.\n\nPut it simply: Shilsoft's 12 certified filings show identical average wage and prevailing-wage figures and share a contact and a representation grouping with other employers, which warrants a human look but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SHILSOFT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 2111,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

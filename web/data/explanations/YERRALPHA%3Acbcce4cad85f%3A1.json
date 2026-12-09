@@ -1,0 +1,11 @@
+{
+  "text": "Yerralpha LLC in Frisco holds 146 certified filings that span 33 distinct job titles, 9 occupation codes and 11 worksite states, and its representation is shared with 19 other employers (a cluster of 20). Its address is shared with 6 other employers (a cluster of 7), and it sits in a connected group of 8 employers. The employer does not appear in the USCIS hub, and the records show no adjudicated count, so the conversion ratio is undefined rather than zero. The average wage on its filings is $86,411 against an average prevailing wage of $84,314. The Texas registry returned usable evidence: the FEIN is confirmed, the entity status and right to transact are both ACTIVE, and 2 officers are listed.\n\nThese figures are consistent with an employer whose paperwork overlaps with others on address and representation while its certified positions are scattered across many states and job types. That combination is what raised the score, and the cluster sizes alone would not.\n\nThe first check is to search the USCIS Employer Data Hub by the employer's name and FEIN, to confirm the absence is real and not a name mismatch.\n\nThe most plausible innocent explanation is that this is a consulting or staffing business in a multi-tenant Frisco office building. Its client sites would explain the 11 states and 33 titles, and a shared immigration law firm would explain the representation overlap. The hub absence could also come from a name variant or the hub's coverage, and each of these would need to be ruled out.\n\nPut it simply: this Frisco company holds 146 certified filings across 11 states, shares its address with 6 other employers and its legal representation with 19, and does not appear in the USCIS hub, which is a reason for a person to look and not a conclusion about the company.",
+  "model": "claude-sonnet-5-5",
+  "key": "YERRALPHA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1772,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

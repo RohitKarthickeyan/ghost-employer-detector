@@ -1,0 +1,11 @@
+{
+  "text": "Sensia LLC of Katy holds 12 certified filings, and its conversion ratio is 0 because adjudicatedMatched is 0, while a separate, broader adjudicated count is 7. It also falls in a shared point-of-contact group of 9 employers, with the same group size for contact email and contact person. Its representation group has 25 employers, its phone group 7 and its address group 6. These figures are consistent with contact and representation details that overlap with other employers, alongside certified positions that could not be matched to adjudicated records. The remaining fields are unremarkable by themselves: the Texas registry returned usable evidence with a confirmed FEIN and active status, the filings span 11 job titles, 4 occupation codes and 2 worksite states, and average wage is 132,059 against an average prevailing wage of 110,372. The first thing to verify is the shared contact: call the phone number on the filings and ask who the contact represents and whether Sensia is a client. The most plausible innocent explanation is that the contact is an outside law firm or filing agent serving many unrelated clients, with the matching gap coming from how the records were linked.\n\nPut it simply: Sensia has 12 certified filings, none of its certified positions matched to an adjudicated record, and contact details shared with other employers, which is a reason for a person to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SENSIA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 2055,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

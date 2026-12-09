@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for GPI.com Inc. of Missouri City, and its name search produced no matching result, while the employer holds 2 certified filings. Its address, phone and point of contact are each shared within a group of 3 employers, and the 2 filings show one job title, one occupation code and one worksite state, with average offered and prevailing wages both at $104,322.50. The records show no adjudicated petitions, so the conversion ratio is undefined and says nothing either way. These figures are consistent with an employer whose name cannot be matched to a Texas registration while its contact details overlap with other employers' records. The first thing to verify is a name search of Texas Secretary of State business records for \"GPI.com\" and close variants, to see whether a registered entity appears under another spelling. The most plausible innocent explanation is that the business is registered under a different legal or assumed name, and that the shared phone and contact come from a common filing preparer or office arrangement.\n\nPut it simply: The state business registry search found no match under this employer's name, and its address, phone and contact person are shared within a group of three employers, so someone should check whether it is registered under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "GPICOM:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 428,
+    "output_tokens": 1639,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

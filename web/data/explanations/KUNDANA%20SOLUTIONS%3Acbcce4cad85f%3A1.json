@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming the FEIN, and it lists KUNDANA SOLUTIONS LLC. as INACTIVE with the right to transact shown as \"franchise tax involuntarily ended\", while the employer holds 1 certified filing and the federal hub shows 3 adjudicated petitions, all 3 matched. The scoring also flagged that the entity was formed within 18 months of its first filing, though no dates are among the fields given here. Together these are consistent with a registry status that does not line up with ongoing federal filing activity. Other flagged links are that 3 employers share its address, 2 share its phone, and it sits in a reviewable component of 4. The first thing to verify is the entity's current standing on the Texas Comptroller franchise tax account status lookup, including whether and when the status changed. The most plausible innocent explanation is an administrative franchise tax lapse at a small Allen firm with one title, one occupation code, one worksite state and a wage equal to the prevailing wage ($70,075 each), which may have been reinstated or simply wound down after one engagement. The shared address and phone could also reflect a shared office suite, which would need ruling out.\n\nPut it simply: State records list this company as inactive with its franchise tax status ended, while federal records show one certified filing and three adjudicated petitions, so a person should check whether those records can be reconciled.",
+  "model": "claude-sonnet-5-5",
+  "key": "KUNDANA SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1421,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

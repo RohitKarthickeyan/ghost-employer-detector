@@ -1,0 +1,11 @@
+{
+  "text": "The rule for an extreme burst of filings fired on this employer, which holds 19 certified filings, and its point of contact appears in a cluster of 6 employers, with the same email in a cluster of 6 and the same named person in a cluster of 4. It also sits in an address cluster of 6 and a phone cluster of 4. Those 19 filings cover 13 worksite states, 11 job titles and 6 occupation codes, and the average wage is 120,143.90 against an average prevailing wage of 107,375.11. This is consistent with a concentrated run of filings that reuse contact details seen on other employers' filings, with worksites spread across many states. The first thing to check is the point-of-contact email domain on these filings, to see whether it belongs to a law firm or filing service rather than to the employer. The most plausible innocent explanation is that an outside immigration firm or filing agent prepared these filings, which would account for the shared contact, phone and address details and for filings submitted close together. The Texas registry did not return usable evidence for this employer, so nothing is inferred from that.\n\nPut it simply: this employer's certified filings share contact details with a small group of other employers and were flagged as arriving in an unusually concentrated burst, which may reflect a common filing agent but is worth a quick check.",
+  "model": "claude-sonnet-5-5",
+  "key": "FORGED FIBER 37:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1647,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

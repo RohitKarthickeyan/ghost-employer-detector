@@ -1,0 +1,11 @@
+{
+  "text": "Zilpin Tech LLC holds 59 certified filings, and its records fall into a representation group of 13 employers and an address group of 8 employers. Its phone and point-of-contact details are not shared with any other employer. The average offered wage is $92,178 against an average prevailing wage of $92,035, and the filings span 5 worksite states with only 4 job titles and 3 occupation codes. These figures, together with the template-filings rule that also fired, are consistent with filings prepared from a common source and priced at the wage floor across several states. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way. First, look up the street address and suite on the filings in a browser map to see whether it is a multi-tenant office building. The most plausible innocent explanation is that the 13 employers simply use the same immigration counsel and the 8 share a commercial building, with wages near the floor reflecting an ordinary pay scale.\n\nPut it simply: This employer's paperwork shares an address and legal representation with other employers, and its average pay sits almost exactly at the required minimum, which is worth a human check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "ZILPIN TECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 465,
+    "output_tokens": 1867,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

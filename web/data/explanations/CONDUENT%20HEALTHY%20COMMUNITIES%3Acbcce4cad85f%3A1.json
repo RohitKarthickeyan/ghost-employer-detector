@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet its entity status reads NOT REGISTERED while its right to transact reads ACTIVE, and it lists 0 officers. The employer holds 2 certified filings, with 2 job titles, 2 occupation codes and 2 worksite states, and an average wage of $84,915 against an average prevailing wage of $80,828.5. The conflicting registry status fields and the empty officer record are consistent with a registry entry that does not match the entity named on the filings. The wage and dispersion figures show nothing further. Of the 2 adjudicated petitions, 0 are matched to aligned certified positions, so the conversion ratio is undefined rather than zero. First, search the employer's name and FEIN on the Texas Secretary of State public lookup and read the current status and officer listing. The most plausible innocent explanation is a corporate restructuring, such as a merger, conversion or re-registration of a subsidiary, so the filings are under a name whose registry record now sits under another entity or parent.\n\nPut it simply: The state registry shows two statuses for this employer that disagree with each other and lists no officers, so a person should check the registry directly before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "CONDUENT HEALTHY COMMUNITIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1226,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

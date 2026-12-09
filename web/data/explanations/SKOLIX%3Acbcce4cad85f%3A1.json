@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for Skolix, LLC returned no result, and the registry evidence was marked usable. The employer holds 4 certified filings, and its address is shared with 13 employers and its representation with 16. A point of contact is shared by 3 employers, and a linked group contains 6 employers. Those 4 filings carry 4 distinct job titles and 4 occupation codes across worksites in 3 states, with average offered wages of $85,225 against an average prevailing wage of $75,888.75. This is consistent with a registry name that does not match the filings, together with address, contact and representation overlaps that are not explained by size alone. The first thing to verify is whether a search of the Texas Secretary of State business records, by the exact name and by close variants of Skolix, LLC, finds any entity at the Plano address. The most plausible innocent explanation is that the company is registered under a different legal or assumed name, or that it uses a shared office address and the same outside filing representative and contact as other employers.\n\nPut it simply: the state registry search returned no result for this company's name, and its address, contact person and filing representation are each shared with other employers, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "SKOLIX:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 440,
+    "output_tokens": 1782,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

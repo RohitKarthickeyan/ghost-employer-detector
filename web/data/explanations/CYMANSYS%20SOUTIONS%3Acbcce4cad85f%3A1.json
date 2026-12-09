@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for CYMANSYS SOUTIONS, LLC returned no result and the evidence was usable, and this employer holds 6 certified filings that are grouped with other employers by address (4), point of contact (3), phone (2) and representation (20). The six filings show one job title, one occupation code and one worksite state, with an average wage of 72,612.83 against an average prevailing wage of 66,373. These figures are consistent with an employer whose registry record does not line up with its filings, while its address and contact details tie it to other employers. The first check is to search the Texas Secretary of State registry for \"Cymansys Solutions\" with the name spelled correctly, since the filed name appears to contain a typo. The most plausible innocent explanation is that the misspelling in the filed name caused the registry search to miss an entity that is registered under the correct name, with the shared address and contact reflecting a common office building or filing preparer. No adjudicated petitions appear in these records, so the conversion ratio is undefined rather than zero.\n\nPut it simply: A state business registry search found no entry under the employer's name as filed, and its address and point of contact are shared with a few other employers, which may be explained by a spelling error.",
+  "model": "claude-sonnet-5-5",
+  "key": "CYMANSYS SOUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 442,
+    "output_tokens": 1318,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

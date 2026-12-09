@@ -1,0 +1,11 @@
+{
+  "text": "The rule for an extreme burst of filings fired for CS Sunshine Holdings Inc. of Mesquite, which is rare, though no burst figure was supplied to me, and its conversion ratio is about 0.09 with one matched adjudicated petition. It holds 11 certified filings that list 11 distinct job titles and 10 distinct occupation codes, all in a single worksite state. The average offered wage is $89,379 against an average prevailing wage of $81,186. These figures are consistent with a concentrated batch of certifications spread across many unrelated occupations, with little matching petition activity in the records. The Texas registry did not return usable evidence for this employer, so nothing is inferred from that. The first thing to check is the certification dates on the employer's filings in the public Department of Labor disclosure data, to see whether they fall in one short window. The most plausible innocent explanation is that this is a management-sector holding entity (sector 55) that filed one batch for affiliated businesses or a planned expansion, with petitions filed under a related name or still pending.\n\nPut it simply: this employer holds 11 certified filings, apparently filed in a short span, but the records match only one adjudicated petition to them, which is a gap for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CS SUNSHINE HOLDINGS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 443,
+    "output_tokens": 1428,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

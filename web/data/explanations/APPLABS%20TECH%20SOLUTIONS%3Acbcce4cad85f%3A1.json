@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry evidence was usable for Applabs Tech Solutions Inc, and the outcome was recorded as a FEIN mismatch, against a record of 45 certified filings. The employer sits in a linked group of 34 employers, and the flags for shared address, phone, legal representation, point-of-contact name and point-of-contact email are all set. The extreme filing burst rule also fired, though no burst figure is among the fields provided. Across the filings, average annual wage is 119,490 against an average prevailing wage of 99,086, and the floor and below-market wage rules both fired on figures not shown here. These figures are consistent with records that point to the same contacts and location across several employers while the registry identifier does not match. First, look up the employer's Texas Secretary of State record by name and compare the FEIN there with the FEIN on its filings. The most plausible innocent explanation is a keying error in the FEIN or a registration under a related legal name, with the shared contacts reflecting a common filing agent or office suite.\n\nPut it simply: the state registry's tax ID for this employer was recorded as not matching its filings, and it is linked to a group of 34 employers through shared contact and representation flags, which warrants a human look but proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "APPLABS TECH SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 2202,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

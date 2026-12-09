@@ -1,0 +1,11 @@
+{
+  "text": "Across 14 certified filings, the records list worksites in six states, seven job titles and four occupation codes, and the employer's address is one that five employers share in the records. The conversion ratio is about 0.14, with 2 adjudicated petitions matched and 2 adjudicated in total. The wage rule is listed, but the average offered wage of $89,795 sits almost level with the average prevailing wage of $89,663, and these fields do not show what triggered it. These figures are consistent with a filing footprint that is geographically spread and only thinly matched to later petition records. The shared address is not backed by any shared phone, point of contact or representation, and the Texas registry did not return usable evidence either way. First, look up the filed address in a browser and confirm whether it is a multi-tenant office building where this employer holds a suite. The most plausible innocent explanation is a professional-services firm placing staff at client sites in several states from a shared or serviced office, with the low ratio reflecting incomplete matching rather than anything about the employer.\n\nPut it simply: this employer's certified filings span six states and use an address that five employers share in the records, and about one in seven of its certified positions lines up with an adjudicated petition, while its stated pay is close to the benchmark.",
+  "model": "claude-sonnet-5-5",
+  "key": "BLUE DIAMOND TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 460,
+    "output_tokens": 1856,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

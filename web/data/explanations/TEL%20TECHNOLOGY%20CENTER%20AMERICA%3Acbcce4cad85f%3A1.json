@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence with a confirmed FEIN, and it lists the entity status as NOT REGISTERED while showing right to transact as ACTIVE, with zero officers on record. Separately, this employer shares its address, its phone number and its point of contact (by name and by email) with a group of three employers each time. It holds 3 certified filings across 2 job titles, 2 occupation codes and 1 worksite state, with an average wage of $150,000 against an average prevailing wage of $137,501.67.\n\nThese figures are consistent with registry records that contradict each other on the entity's standing, alongside contact details that recur across a small set of employers. That warrants a human look. First, search the Texas Secretary of State's public business lookup by name and FEIN and confirm which status and right-to-transact entries it shows today.\n\nThe most plausible innocent explanation is a labeling or naming mismatch in the registry, such as an entity registered under a slightly different name or as a foreign LLC. The shared address, phone and contact could then reflect related entities or a common administrative contact.\n\nPut it simply: the state registry shows this employer as \"not registered\" yet \"active\" to transact business, and it shares an address, phone number and contact with groups of three employers, which a person should check against the registry.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEL TECHNOLOGY CENTER AMERICA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 476,
+    "output_tokens": 1570,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

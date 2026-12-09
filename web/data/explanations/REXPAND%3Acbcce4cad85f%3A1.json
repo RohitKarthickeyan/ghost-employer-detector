@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for REXPAND CO and confirmed its FEIN, yet it lists the entity status as NOT REGISTERED, right to transact as NOT ESTABLISHED, and zero officers on record, while the employer holds 2 certified filings. Separately, 16 employers share its representation contact and 3 share its address, within a connected group of 4; this matters here only because it sits beside the registry status. Its average offered wage and average prevailing wage are both 61,162.50. Together these are consistent with a filing entity whose state registration status does not match its federal filing activity. The first thing to check is the Texas Secretary of State or Comptroller business search by name and FEIN, to see the current status and whether any renamed or successor entity appears. The most plausible innocent explanation is that the registration lapsed administratively or the business re-registered under another name after filing, with the shared representation reflecting a common law firm or filing agent.\n\nPut it simply: The Texas registry shows this company as not registered and lists no officers, even though it holds two certified filings, so a person should check whether that reflects a lapse or a name change.",
+  "model": "claude-sonnet-5-5",
+  "key": "REXPAND:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 446,
+    "output_tokens": 1761,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

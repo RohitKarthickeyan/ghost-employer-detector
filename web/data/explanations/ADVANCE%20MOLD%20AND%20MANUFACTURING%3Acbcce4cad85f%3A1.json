@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records for this employer give two statuses that do not match: the registry confirmed the FEIN and returned usable evidence, but lists the entity status as NOT REGISTERED while showing right to transact as ACTIVE. Separately, the phone number and the point-of-contact details each appear in a group of 4 employers, and the employer holds 4 certified filings. The records are consistent with a registration status that has not been reconciled, plus contact details that overlap with other employers. The filings themselves are narrow, with 2 job titles, 2 occupation codes and 1 worksite state. The average offered wage is $115,328 against an average prevailing wage of $106,215, and neither figure stands out. The first thing to verify is the entity's current status on the Texas Secretary of State public search, to see whether the NOT REGISTERED label matches what is shown today. The most plausible innocent explanation is that the label comes from an older or differently named registration record for the same business, such as after a name change or re-registration, while the active right to transact reflects current standing. The shared phone and contact details could then simply belong to a common outside preparer, accountant or law firm handling paperwork for several clients.\n\nPut it simply: Texas records list this employer as not registered and as active to do business at the same time, and its phone and contact details are shared with other employers, so a person should check which is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "ADVANCE MOLD AND MANUFACTURING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1454,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

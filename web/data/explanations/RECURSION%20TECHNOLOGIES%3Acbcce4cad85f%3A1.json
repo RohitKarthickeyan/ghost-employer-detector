@@ -1,0 +1,11 @@
+{
+  "text": "Recursion Technologies INC. in Richardson holds 42 certified filings that name worksites in 11 states but only 4 distinct job titles and 2 occupation codes, and it sits in a representation cluster of 21 employers. Its average certified wage is $88,728 against an average prevailing wage of $88,716, and it shares an address with a group of 4 employers. These figures are consistent with filings prepared from a common template, with wages set essentially at the required level, across a wide geography and a narrow set of roles. The scoring also flags template filings, though no figure was provided for that rule. The first thing to verify is the shared Richardson address: search it in a browser and see whether it is a multi-tenant office or coworking building or a single-occupant site. The most plausible innocent explanation is an IT consulting firm that places consultants at client sites in many states and uses the same immigration representative as other employers, which would account for the shared representation, the repeated templates, and the narrow job categories. The Texas registry did not return usable evidence for this employer, so that source adds nothing either way.\n\nPut it simply: the filings for this employer show wages almost identical to the required wage, worksites in 11 states, and a shared representation link with a group of 21 employers, which warrants a human look but establishes nothing on its own.",
+  "model": "claude-sonnet-5-5",
+  "key": "RECURSION TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1440,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

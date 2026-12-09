@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for Ams Tec Solutions LLC of Austin, and the comparison outcome is recorded as a FEIN mismatch. The employer holds 11 certified filings flagged as an extreme burst, covering 3 job titles and 2 occupation codes across 8 worksite states. It does not appear in the USCIS hub, and the template-filings rule also fired. Average annual wage is 78,286 against an average prevailing wage of 78,284, which are near equal. Together these are consistent with filings whose identifying details do not line up with registry records, in a pattern concentrated in time and repeated in form, with no hub record to corroborate them. The first thing to verify is whether the FEIN on the certified filings matches the FEIN on the Texas registry record for this entity name. The most plausible innocent explanation is a typing error, or use of the FEIN of a related or renamed entity, which would produce the mismatch and could also explain the absence from the hub. That would need ruling out.\n\nPut it simply: a comparison of this employer's tax ID against Texas registry records came back as a mismatch, and a person should check whether it is a simple data error.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMS TEC SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1780,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

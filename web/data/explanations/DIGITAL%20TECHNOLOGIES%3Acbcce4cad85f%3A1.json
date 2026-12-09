@@ -1,0 +1,11 @@
+{
+  "text": "Ten employers share this employer's point-of-contact person, 17 are grouped at its address and 3 share its phone, while its 17 certified filings span 16 job titles, 7 occupation codes and 9 worksite states. Its average annual wage is 86,555 against an average prevailing wage of 86,555, and its one adjudicated petition matched none of its certified positions, giving a conversion ratio of 0. Taken together, these figures are consistent with one administrative contact and location sitting behind several separate filers, with wide geographic dispersion and no matched adjudication on record. The first thing to verify is the shared point of contact: search the contact details on the filings in a browser and see whether they belong to an outside preparer or to the company itself. The most plausible innocent explanation is that a single outside immigration or staffing-services provider handles paperwork for many clients and appears as the contact and address, and that the unmatched petition was filed under different details. The registry returned usable evidence and lists the entity as active, so no registration concern is raised here.\n\nPut it simply: Ten employers list the same contact person as this company, and its certified wage equals the government's prevailing wage figure, so the records warrant a human check, not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "DIGITAL TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 505,
+    "output_tokens": 1736,
+    "cache_creation_input_tokens": 2008,
+    "cache_read_input_tokens": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet it lists the entity status as NOT REGISTERED while the right to transact reads ACTIVE, and it shows zero officers on record. The employer holds six certified filings and sits in a group of 18 employers sharing the same representation and a group of three sharing an address. Its filings show 3 job titles, 2 occupation codes and 1 worksite state, with an average wage of $102,152.67 against an average prevailing wage of $98,023.33. These figures are consistent with registry fields that disagree about the employer's standing, alongside shared address and representation links. The first thing to verify is the employer's entry in the Texas Secretary of State business search, reading both the entity status and the right-to-transact status as displayed. One plausible innocent explanation is that the entity is registered under a slightly different legal name or as an out-of-state entity, or that the registry status lags, and that its officers are simply not listed for that filing type.\n\nPut it simply: one state record field lists this employer as not registered while another lists its right to transact as active, and a person should check which is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "DEWOLFF BOBERG AND ASSOCIATES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1873,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

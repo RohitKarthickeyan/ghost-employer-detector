@@ -1,0 +1,11 @@
+{
+  "text": "The extreme filing-burst rule fired, and the federal petition hub (USCIS) has no record of this employer (adjudicated count 0, conversion ratio undefined because there were no aligned positions). Augmented Reality Technologies LLC of Duncanville holds 55 certified filings, and the average wage on them is $83,537.62, identical to the average prevailing wage of $83,537.62. Those filings carry 20 distinct job titles, 5 occupation codes and 4 worksite states, which reads as one broad spread rather than three separate signals. The address cluster is 17 employers and the phone cluster is 3, with the wider linked group at 31. That is consistent with certified filings that have no visible follow-through in federal petition records, alongside contact details shared with other employers. The first thing to verify is the shared street address: search it in a browser and see whether it is a multi-tenant suite, coworking space or registered-agent address. The most plausible innocent explanation is a young technology firm that certified many positions ahead of a planned hiring round, using shared office space. Certification does not require a petition, and paying exactly the prevailing wage is common, so the hub absence could simply mean no petitions have been filed yet.\n\nPut it simply: This employer holds 55 certified filings with no record in the federal petition hub, and it shares an address with a group of 17 employers, which is worth a human check but proves nothing alone.",
+  "model": "claude-sonnet-5-5",
+  "key": "AUGMENTED REALITY TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 503,
+    "output_tokens": 1378,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

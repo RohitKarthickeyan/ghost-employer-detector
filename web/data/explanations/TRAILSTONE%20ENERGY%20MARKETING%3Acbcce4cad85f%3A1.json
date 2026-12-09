@@ -1,0 +1,11 @@
+{
+  "text": "Trailstone Energy Marketing, LLC of Houston holds 3 certified filings, and its filings share a point of contact with a group of 4 employers (4 by contact email, 2 by named contact person), a phone number with a group of 3, and an address with a group of 6. The Texas registry search returned no matching record under the employer's name, and the registry evidence was marked usable. These figures are consistent with overlapping contact details across several employers, together with a name that could not be matched in the state registry. The first thing to verify is the Texas Secretary of State public search: look up \"Trailstone Energy Marketing\" and plausible name variants to see whether an entity appears under a different legal or assumed name. The most plausible innocent explanation is that the company is registered under a slightly different legal name than the one on its filings, and that the shared contact details belong to a common outside representative or preparer (2 employers also share a representation grouping). For reference, the 3 filings show an average wage of about $103,667 against an average prevailing wage of about $85,322, with 3 job titles, 3 occupation codes and 1 worksite state.\n\nPut it simply: A state registry search did not find a record under this company's name, and its filings share a contact person, phone number or address with a few other employers, so someone should check whether the name was simply recorded differently.",
+  "model": "claude-sonnet-5-5",
+  "key": "TRAILSTONE ENERGY MARKETING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1580,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

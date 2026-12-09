@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer with a FEIN mismatch, and its address, phone number and point of contact are each shared within a group of 3 employers, inside a reviewable linked group of 8. The employer holds 63 certified filings, and only 2 petitions were adjudicated and matched, for a conversion ratio of 0.11. Those filings span 31 distinct job titles, 7 occupation codes and 15 worksite states, with an average offered wage of 88,210 against an average prevailing wage of 77,070. Together these figures are consistent with records that do not line up cleanly on entity identity, and with contact details that overlap across separate employer records. The first thing to verify is the FEIN on this employer's filings against the FEIN on the Texas registry record under the same name. If EVIDEN USA, INC. belongs to a larger corporate group with related legal entities, a different entity's FEIN, shared offices, and a common phone line and contact person would be a plausible innocent explanation to rule out.\n\nPut it simply: the Texas registry returned a FEIN that did not match this employer's records, and it shares an address, a phone number and a point of contact with a few other employers, so a person should check the two sets of records against each other.",
+  "model": "claude-sonnet-5-5",
+  "key": "EVIDEN USA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1363,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

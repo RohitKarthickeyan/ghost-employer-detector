@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records, which returned usable evidence and confirmed the FEIN, list Alpha Creek Services, LLC as NOT REGISTERED with right to transact NOT ESTABLISHED and zero officers on record. The employer still holds 2 certified filings, and both have adjudicated petitions matched to them (conversion ratio 1). Its address appears in a group of 3 employers, and 2 employers share a point of contact by name and email, within a connected group of 6 that is flagged reviewable. These figures are consistent with an entity whose state registration status does not match its active federal filing history, with shared contact details linking it to other employers. The filings show 1 job title, 1 occupation code and 1 worksite state, and the average wage is $62,961.50 against an average prevailing wage of $61,848.50. The first thing to verify is the entity's current status on the Texas Secretary of State or Comptroller lookup, searching by name and FEIN. The most plausible innocent explanation is that the registration lapsed or was forfeited administratively, or that the company re-registered under a new filing number, while it kept operating. In that case the shared address and contact could simply be a multi-tenant real estate office and a common outside preparer.\n\nPut it simply: The state registry lists this company as not registered with no officers on record, even though federal records show it holds 2 certified filings with 2 adjudicated petitions.",
+  "model": "claude-sonnet-5-5",
+  "key": "ALPHA CREEK SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 443,
+    "output_tokens": 1438,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

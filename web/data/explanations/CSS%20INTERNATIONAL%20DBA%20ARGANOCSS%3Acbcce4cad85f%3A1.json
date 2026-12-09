@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, but the record reads NOT REGISTERED with right to transact FORFEITED and zero officers, while the employer holds 15 certified filings. Its point of contact is shared across 7 employers, its address cluster has 4 employers and its phone cluster has 4, and it does not appear in the USCIS hub. Those filings list 9 job titles across 5 occupation codes and 8 worksite states, and the average offered wage is $165,872 against an average prevailing wage of $127,834. Together these are consistent with certified filings that sit beside a registry record showing lapsed standing, plus contact details that recur across several employers' paperwork. A reviewer should first look up this entity on the Texas Secretary of State or Comptroller search to confirm its current status and whether it is listed under a different legal name. The most plausible innocent explanation is that \"ArganoCSS\" operates under a d.b.a. or a related entity with good standing, and that a forfeiture over a tax lapse was cured, with a shared immigration contact serving affiliated companies.\n\nPut it simply: the state registry shows this employer as not registered with its right to transact forfeited, and its filings share a contact person with other employers, which is a records mismatch for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CSS INTERNATIONAL DBA ARGANOCSS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 491,
+    "output_tokens": 2058,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

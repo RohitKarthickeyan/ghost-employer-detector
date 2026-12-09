@@ -1,0 +1,11 @@
+{
+  "text": "Ilantus Services Private Limited of Plano holds 13 certified filings. The records place it in a group of 16 employers that share filing representation, and it is absent from the USCIS employer hub, with no adjudicated petitions counted. Its average wage and average prevailing wage are identical at $121,108.85, and the filings span 9 job titles, 5 occupation codes and 2 worksite states. Together these are consistent with a filing history that cannot be matched to any adjudicated outcome, where the stated wage sits exactly at the required floor. The conversion ratio is undefined because there were no aligned positions to divide by, so it should not be read as zero. First, search the employer's name in the USCIS H-1B Employer Data Hub and check whether it appears under a variant or former legal name. The most plausible innocent explanation is that the hub lists this company under a different name, and that the shared representation is simply an outside filing agent serving many clients. The Texas registry returned usable evidence confirming the FEIN, an active entity and an active right to transact, so nothing there points the other way.\n\nPut it simply: This employer holds 13 certified filings, does not appear in the federal hub, and lists an average wage equal to the required wage, so someone should first check whether the hub carries it under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "ILANTUS SERVICES PRIVATE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1766,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

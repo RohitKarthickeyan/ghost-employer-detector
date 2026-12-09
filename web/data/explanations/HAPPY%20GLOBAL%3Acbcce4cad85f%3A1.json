@@ -1,0 +1,11 @@
+{
+  "text": "Happy Global Inc. of Richardson holds 4 certified filings, and its address, phone number and point-of-contact name each match a group of 4 employers, while the contact email address is not shared. The score also lists the rule formed_within_18m_of_first_filing, though no dates are among the figures supplied here, and the registry shows a confirmed FEIN, ACTIVE status and one listed officer. The shared contact details are consistent with one set of contact information being used across several employers' paperwork, and the 4 filings span 4 job titles, 4 occupation codes and 2 worksite states. The first thing to verify is the registered address: search it in the Texas registry and see which entities list it, and whether they share a suite or only a building. The most plausible innocent explanation is that these employers use the same outside preparer, accountant or office-services provider whose address, phone and contact name appear on each filing, which would also fit the email not being shared.\n\nPut it simply: this employer's address, phone number and contact name each match a group of four employers in the records, which a person should check against the registry, and the records alone do not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "HAPPY GLOBAL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 2035,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

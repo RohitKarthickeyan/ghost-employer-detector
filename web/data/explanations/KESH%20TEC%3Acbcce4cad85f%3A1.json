@@ -1,0 +1,11 @@
+{
+  "text": "Kesh Tec Inc of Houston holds 35 certified filings, and its point of contact is shared across a group of 14 employers, a rarer link than its address cluster of 4 or its linked group of 11 employers. Its certified filings span 7 worksite states and 8 job titles but only 1 occupational code, with an average offered wage of $97,877.69 against an average prevailing wage of $96,191.09. The pattern is consistent with one contact person handling paperwork for several employers, with filings that were also flagged for tight timing and repeated templates. The first thing to verify is the named point of contact on the filings: search that name in a browser and see whether it belongs to a law firm or filing agent. A plausible innocent explanation is that the contact is an outside immigration attorney or consultant who files for many clients, and that the 7 states reflect professional-services placements at client sites under one occupational code. That would also account for the near-equal wage figures.\n\nPut it simply: The records show 35 certified filings for this employer, and the same point of contact is shared across 14 employers, which is a link for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "KESH TEC:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 455,
+    "output_tokens": 1380,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

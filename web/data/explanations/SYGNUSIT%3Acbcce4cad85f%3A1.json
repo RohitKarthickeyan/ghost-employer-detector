@@ -1,0 +1,11 @@
+{
+  "text": "SygnusIT Inc of Dallas holds 11 certified filings spread across 10 distinct job titles, 3 occupation codes and 4 worksite states, and its address is shared by 3 employers in the records. Its conversion ratio is 0.25, with 2 matched adjudicated petitions among 4 adjudicated in total, and its average wage of about $97,695 sits next to an average prevailing wage of about $96,425. Taken together, this is consistent with certified positions being placed at scattered locations while a shared address stays the employer's only fixed point, and with few certifications lining up to adjudicated petitions. The Texas registry did not return usable evidence, so that source adds nothing either way. The first thing to check is the shared Dallas address: look it up on a map and in public listings to see whether it is a multi-tenant office, coworking space or mail-handling location. The most plausible innocent explanation is an IT consulting firm that rents a shared suite and places staff at client sites in several states, where near-prevailing wages are routine and a low match ratio reflects petitions filed later or under another name.\n\nPut it simply: this employer holds 11 certified filings with wages close to the government benchmark, a 0.25 match ratio between certified positions and adjudicated petitions, and an address shared by 3 employers, which makes the records worth a human check and shows no wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SYGNUSIT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1536,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for this employer returned no matching result, and that evidence was marked usable. Its single certified filing also sits in an address group of 6 employers, a phone group of 3, and a point-of-contact group of 4. Those groups share an email address, while one named contact person appears in a group of 1. Together these are consistent with an entity whose public registration cannot be matched to the name on file while its contact details overlap with other employers' filings. The filing is one certified position with one job title, one occupation code and one worksite state, at an average wage of $139,152 against an average prevailing wage of $139,152. First, search the Texas Secretary of State business lookup for the employer's name and close variants, and confirm whether any entity is registered under a different legal name. The most plausible innocent explanation is that the employer is registered under a different legal or assumed name, and that it shares an address, phone and contact with other employers through a common filing preparer or office-services provider.\n\nPut it simply: the state registry search found no listing under this name, and the employer's address, phone and contact are each shared with a small number of other employers, so a person should check the registration.",
+  "model": "claude-sonnet-5-5",
+  "key": "ENGELHART CPT MANAGEMENT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 428,
+    "output_tokens": 1392,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

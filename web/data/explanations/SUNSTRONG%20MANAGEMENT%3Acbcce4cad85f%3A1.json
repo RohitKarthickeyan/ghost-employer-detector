@@ -1,0 +1,11 @@
+{
+  "text": "SunStrong Management LLC is listed as ACTIVE in the Texas registry, which confirmed its FEIN, yet its right to transact is recorded as FORFEITED and the registry shows 0 officers on record. The employer holds 7 certified filings, and its records also show a shared address grouping of 4 employers and a representation grouping of 22. Those 7 filings span 5 job titles, 5 occupation codes and 4 worksite states, which reads as one observation of broad dispersion. The average wage on the filings is about $94,646 against an average prevailing wage of $91,047. These figures are consistent with an entity whose registry standing does not match its recent use in certified filings. The first thing to verify is the entity's current status on the Texas Comptroller or Secretary of State lookup, to see whether the forfeiture is still in effect or has been reinstated. The most plausible innocent explanation is a lapse such as a missed franchise tax report that was later cured, with the registry lagging, or officers simply not listed in public filings.\n\nPut it simply: Texas records show this company as active but with its right to do business forfeited and no officers listed, which a person should check against the current registry.",
+  "model": "claude-sonnet-5-5",
+  "key": "SUNSTRONG MANAGEMENT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1337,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

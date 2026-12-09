@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence with a confirmed FEIN, yet it lists this employer's entity status as NOT REGISTERED while its right to transact is ACTIVE. Separately, the employer is linked to 10 employers by address, 7 by phone and 16 by representation, and shares an officer link (3 officers on record). Its 3 certified filings cover 3 job titles, 3 occupation codes and 3 worksite states, with an average wage of $97,051 against an average prevailing wage of $94,593. One adjudicated record exists in total, none of them matched, so the conversion ratio is undefined and should not be read as zero. These figures are consistent with registration records that do not agree with each other, alongside overlapping contact, representation and officer links that go beyond a shared building. The first thing to verify is the entity's listing on the Texas Secretary of State's public search, to see whether \"not registered\" and \"active right to transact\" appear that way on the live record. The most plausible innocent explanation is that this is an out-of-state LLC authorized to transact in Texas, which the registry may label differently, with shared contact and officer links reflecting common corporate management or a common law firm.\n\nPut it simply: the Texas registry shows this employer as \"not registered\" and also as having an active right to transact, and it shares an address, phone number, representation and an officer link with other employers, so a person should check which listing is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "CONDUENT HUMAN RESOURCE SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 482,
+    "output_tokens": 1580,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

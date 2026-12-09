@@ -1,0 +1,11 @@
+{
+  "text": "The rarest fact is the match result: this employer holds 54 certified filings, yet its conversion ratio is 0, with adjudicatedMatched at 0 against a broader adjudicatedAll count of 2. Its 54 filings also cover 5 job titles under 1 occupation code across 7 worksite states, and its address is shared within a group of 5 employers. Average annual wage is 95,895 against an average prevailing wage of 95,432, so the two figures sit almost level.\n\nTogether these are consistent with certified filings that the comparison could not tie to matched adjudicated petitions, with worksites spread widely while the address is shared. The shared address is notable here mainly because the 7 states sit alongside it. No phone, representation or point-of-contact sharing was found, and the registry did not return usable evidence, so that source adds nothing either way.\n\nThe first thing to verify is the employer's entry in the USCIS H-1B Employer Data Hub, comparing its listed petition counts with the 54 certified filings.\n\nThe most plausible innocent explanation is that this is a consulting firm placing staff at client sites in several states, with petitions recorded under a different name or address variant that prevented matching. The shared address could also be a multi-tenant office building.\n\nPut it simply: this employer holds 54 certified filings, but the comparison found zero matched adjudicated petitions for them, so a person should check whether the records line up.",
+  "model": "claude-sonnet-5-5",
+  "key": "EMINENCE TECHNOLOGY SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 456,
+    "output_tokens": 1585,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

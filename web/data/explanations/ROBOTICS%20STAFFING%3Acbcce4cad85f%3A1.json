@@ -1,0 +1,11 @@
+{
+  "text": "Robotics Staffing LLC of Duncanville holds 51 certified filings, is absent from the USCIS employer hub, and has 0 adjudicated petitions in this data, so its conversion ratio is undefined. The pattern is consistent with certifications that cannot be matched to petition records, an extreme burst of filings, and average wage and prevailing wage both recorded at 88,898.37. The address grouping of 13 matters only because the same employer lists worksites in 17 states, with 37 distinct job titles but just 6 occupation codes. The first thing to verify is whether the USCIS H-1B Employer Data Hub returns any entry for this name, since the Texas registry did not return usable evidence and cannot settle this either way. The most plausible innocent explanation is a newer staffing firm placing workers at client sites across many states, whose petitions are filed or listed under a different legal name or FEIN variant, which would explain both the hub absence and the wide dispersion.\n\nPut it simply: this employer has 51 certified filings but does not appear in the federal petition hub, and that mismatch is worth a person checking.",
+  "model": "claude-sonnet-5-5",
+  "key": "ROBOTICS STAFFING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 484,
+    "output_tokens": 1859,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

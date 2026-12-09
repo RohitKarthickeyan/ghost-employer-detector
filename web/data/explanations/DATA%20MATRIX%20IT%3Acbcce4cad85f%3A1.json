@@ -1,0 +1,11 @@
+{
+  "text": "Data Matrix IT LLC holds 8 certified filings and sits in an address grouping of 13 employers and a representation grouping of 21 employers, and the formation-timing rule also fired, meaning its formation falls within 18 months of its first filing. These three signals together are consistent with a recently formed entity whose filings overlap with other employers in shared locations and shared representation. The address grouping stands alone, since the phone, point-of-contact and component groupings each contain only this employer. The rest of the record looks ordinary: the Texas registry confirmed the FEIN and shows the entity ACTIVE with 3 officers, and the average wage of $61,748.75 sits beside an average prevailing wage of $61,404.125. First, look up the entity on the Texas Secretary of State site and confirm its formation date against the date of its first certified filing. The most plausible innocent explanation is a newly started small IT consultancy that legitimately began filing soon after forming, working from a multi-tenant office building and using a common immigration law firm.\n\nPut it simply: this company's records show it was formed within 18 months of its first filing and shares an address grouping with 12 other employers, which is a reason for a human to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "DATA MATRIX IT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 449,
+    "output_tokens": 1589,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

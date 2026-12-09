@@ -1,0 +1,11 @@
+{
+  "text": "Nia Power LLC holds 3 certified filings, and the Texas registry confirmed its FEIN with an active status and an active right to transact, yet it returned 0 officers on record. The same employer sits in an address group of 4, a phone group of 3, a point-of-contact group of 3 and a representation group of 16, all within a connected component of 6. Its average wage is $68,922.67 against an average prevailing wage of $68,917.33, which are near equal. The overlap of shared address, phone, contact person and representation, together with no officers listed, is consistent with a set of employers whose paperwork runs through common contact details and a common filer. The first thing to verify is the registry record itself: look up the entity on the Texas Secretary of State site and see whether any governing persons or a registered agent are listed. The most plausible innocent explanation is that this is a small construction-sector LLC that rents a shared suite and uses the same filing representative and contact person as its neighbors, with the registry simply listing no officers because none were reported on its formation paperwork.\n\nPut it simply: Nia Power LLC's records show an address, phone number, contact person and filing representative that other employers also use, and the state registry lists no officers for it, which is worth a human check but does not by itself show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "NIA POWER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 1659,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

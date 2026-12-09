@@ -1,0 +1,11 @@
+{
+  "text": "KNSOFT TECHNOLOGIES LLC in Houston holds 10 certified filings, and the filing-timing rule flagged them as an extreme burst, though no burst figure is among the fields given. The average wage offered and the average prevailing wage are the same figure, $88,714.08, and four employers appear in the address cluster. Those facts are consistent with a batch of filings submitted close together at the minimum required wage from an address that is not used by this employer alone. The 10 filings span 5 job titles and 4 occupation codes in a single worksite state, which I read as one observation and not as separate signals. The first thing to verify is the address on the filings: search it in a browser to see whether it is a multi-tenant office building with separate suites. The most plausible innocent explanation is a small technology firm in a shared Houston office building that planned one hiring cohort for a client project and set pay at the prevailing level, which is common. The registry did not return usable evidence for this employer, so that source adds nothing either way.\n\nPut it simply: this Houston employer's records show 10 certified filings flagged for unusually tight timing, pay identical to the required wage, and an address shared with other employers, which warrants a human check but does not by itself show anything improper.",
+  "model": "claude-sonnet-5-5",
+  "key": "KNSOFT TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1303,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

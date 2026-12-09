@@ -1,0 +1,11 @@
+{
+  "text": "The employer's conversion ratio is 0.11, with 5 adjudicated matched petitions among 14 adjudicated overall, and it sits in an address cluster of 6 employers. Its 33 certified filings span 8 worksite states, 12 job titles and 4 occupation codes, and the average offered wage is $115,784 against an average prevailing wage of $115,627. Read together, these figures are consistent with widely dispersed certifications at a shared address, wages at the prevailing floor, and a low share of aligned positions matching adjudicated petitions. The Texas registry confirmed the FEIN and lists the entity and its right to transact as active, with one officer, and no phone, representation or point-of-contact sharing appears. The first thing to check is the Irving address in a browser or the registry, to see whether it is a multi-tenant office building or a serviced-office suite. The most plausible innocent explanation is that this is a technology consulting firm in a shared building that places staff at client sites in several states, which would account for the dispersion and the shared address, and for matching gaps if petitions were filed under other records.\n\nPut it simply: this employer's certified filings line up weakly with its matched petition records, it shares an address with other employers, and a person should check whether that address is an ordinary multi-tenant building.",
+  "model": "claude-sonnet-5-5",
+  "key": "EPACE TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 476,
+    "output_tokens": 1715,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "TechSemble Inc of Dallas shares its address with a cluster of three employers and sits in a linked group of eight, and its 16 certified filings span 8 job titles, 4 occupation codes and 3 worksite states. The employer is absent from the USCIS hub, with no adjudicated petitions and an undefined conversion ratio. Its average wage is $89,173 against an average prevailing wage of $88,275. Together these are consistent with certified positions spread across several states from an address other employers also use, with no petition record in the USCIS data to match them. The first thing to verify is the Texas Secretary of State business lookup for \"TechSemble Inc\", since the registry search returned no result for that name, and to check for any similarly named entity at the Dallas address. The most plausible innocent explanation is that the business is registered under a different legal name or a recent rename, and that the shared address is a multi-tenant or coworking suite where unrelated employers sit side by side.\n\nPut it simply: TechSemble Inc holds 16 certified filings, but the USCIS data shows no matching petition records for it and its address is shared with other employers, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "TECHSEMBLE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 2099,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

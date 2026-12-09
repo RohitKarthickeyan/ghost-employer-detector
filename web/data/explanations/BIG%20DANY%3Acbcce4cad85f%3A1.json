@@ -1,0 +1,11 @@
+{
+  "text": "Big Dany LLC in Plano holds 13 certified filings, and 14 employers share the same representation as this one while 6 share its address. Those 13 filings cover 3 job titles and 2 occupation codes but 5 worksite states. The average offered wage is $95,891.20 against an average prevailing wage of $95,804.80. These figures are consistent with templated filings made from a shared address and shared representation, with worksites spread more widely than the narrow set of roles would suggest. The records also show 5 adjudicated petitions, 4 of them matched, and a conversion ratio of 0.33. The Texas registry did not return usable evidence, so it adds nothing either way. The first thing to verify is the Plano address: look it up on a map and a business directory to see whether it is a multi-tenant office building or a single suite. The most plausible innocent explanation is a small consulting firm that uses a shared office and a common immigration law firm for all its filings, with staff placed at client sites in several states. That would explain the shared address, the shared representation and the spread of worksites.\n\nPut it simply: Records show 6 employers at one address and 14 using the same representation, with 13 certified filings across five states and offered wages almost identical to the government benchmark, which warrants a human look but has ordinary possible explanations.",
+  "model": "claude-sonnet-5-5",
+  "key": "BIG DANY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1632,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

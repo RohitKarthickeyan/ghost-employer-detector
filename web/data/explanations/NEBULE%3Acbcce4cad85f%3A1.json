@@ -1,0 +1,11 @@
+{
+  "text": "Three employers share a point of contact, and four employers share the Round Rock address, forming one linked group of four. A Texas registry search for the name returned no result, and that result was usable. The four certified filings carry four distinct job titles, two occupation codes and three worksite states, with an average offered wage of $92,638 against an average prevailing wage of $90,984.40. These figures are consistent with a small group of employers tied together by address and contact, whose registry record cannot be matched to this name, and whose filings are spread across several states. The first thing to check is the Texas Secretary of State online search, looking up this name and likely variants such as a trade name or a slightly different legal name. The most plausible innocent explanation is that Nebule Inc. is registered under a different legal name than the one on its filings, or that the shared address and contact belong to an outside preparer or office suite serving unrelated firms.\n\nPut it simply: a Texas business registry search found no record under this name, and four employers share its address and three share a point of contact, so a person should confirm how it is registered.",
+  "model": "claude-sonnet-5-5",
+  "key": "NEBULE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1639,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

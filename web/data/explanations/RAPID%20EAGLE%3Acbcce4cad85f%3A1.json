@@ -1,0 +1,11 @@
+{
+  "text": "Rapid Eagle Inc. in Irving holds 5 certified filings, and the Texas registry search under its name returned no result, with the evidence marked usable. Its address is shared by 15 employers and its representation by 6, while its phone and point of contact are shared with none. Those filings span 5 job titles, 4 occupation codes and 3 worksite states, which I read as one dispersion observation, and the average wage of 73,074.60 equals the average prevailing wage of 73,074.60. This combination is consistent with an employer whose registry presence cannot be matched to the filed name, at an address and under representation that other employers also use, with worksites spread across states. The first check is to search the Texas Secretary of State site by hand for this name and likely variants, such as a trade name or different spelling. The most plausible innocent explanation is that the filings use a trade name or variant of a legally registered entity, and that the shared Irving address is a multi-tenant office building where one representative files for several clients.\n\nPut it simply: A Texas registry search under this employer's filed name returned no result, and its address and representation are shared with other employers, so a quick name check is warranted, which is not a conclusion about the company.",
+  "model": "claude-sonnet-5-5",
+  "key": "RAPID EAGLE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1820,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

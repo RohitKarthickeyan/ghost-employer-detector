@@ -1,0 +1,11 @@
+{
+  "text": "Aster Inc in Irving holds 13 certified filings, and its records share an address with a cluster of 6 employers, a phone number with a cluster of 3, and a point of contact with a cluster of 3. These overlaps sit within a linked group of 10 employers, and the average offered wage is $103,561.54 against an average prevailing wage of $103,561.54. The same employer overlapping on location, phone and contact, rather than on any one of them, is what makes this grouping notable beyond its size, and the identical wage figures are consistent with pay set exactly at the benchmark. The 13 filings carry 13 distinct job titles across 4 occupation codes and 2 worksite states, and the registry did not return usable evidence, so nothing is inferred from that. First, call the shared phone number and ask which business it answers for and whether Aster Inc is one of them. The most plausible innocent explanation is that Aster Inc, a professional services firm, uses a shared office suite or an outside filing agent whose address, phone and contact details appear on many unrelated clients' paperwork.\n\nPut it simply: Aster Inc's filings list an address, phone number and point of contact that also appear on other employers' filings, and its average offered pay equals the government benchmark pay, which warrants a human check but proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "ASTER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 436,
+    "output_tokens": 1438,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

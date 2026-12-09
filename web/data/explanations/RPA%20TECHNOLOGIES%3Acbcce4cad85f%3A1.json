@@ -1,0 +1,11 @@
+{
+  "text": "RPA Technologies LLC holds 56 certified filings whose average offered wage and average prevailing wage are identical at 78,466.125, and it has no record in the USCIS hub data (adjudicated count 0). Its filings also list 22 worksite states, 43 distinct job titles and 10 occupation codes, read together as one observation of wide dispersion. Its point of contact is shared across a group of 4 employers, and it sits in an address cluster of 17. Taken together, these figures are consistent with wage levels set exactly at the required minimum, filings spread across many locations, and contact details overlapping with other employers, alongside no corresponding record in the hub. The first thing to verify is a name search for this employer, and for variant spellings, in the public USCIS H-1B Employer Data Hub, to confirm whether any record exists. The most plausible innocent explanation is a consulting or staffing business that places workers at client sites in many states and uses a shared filing agent or office address, with its hub records filed under a different legal name. The Texas registry did not return usable evidence for this employer, so it offers nothing either way.\n\nPut it simply: this employer's certified wages exactly match the required wage, the federal hub shows no record for it, and its contact details overlap with other employers, which is a reason for a person to check, not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "RPA TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 486,
+    "output_tokens": 1329,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

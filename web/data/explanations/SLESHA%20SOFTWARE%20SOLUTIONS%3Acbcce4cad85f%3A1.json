@@ -1,0 +1,11 @@
+{
+  "text": "Slesha Software Solutions Inc appears in a group of 8 employers that share a phone number and a group of 4 that share a point of contact, and the registry linked group it belongs to (8 employers) is marked reviewable. Its 30 certified filings show an average annual wage of 94,106.03 against an average prevailing wage of 94,106.03, with 15 distinct job titles, 3 occupation codes and 10 worksite states. These figures are consistent with shared contact details across employers that are otherwise unrelated on paper, combined with wages recorded at the benchmark and positions spread across many states. The first thing to verify is the shared phone number: call it and ask which of the employers it answers for and who handles filings. The most plausible innocent explanation is that these employers use the same outside immigration or HR service for filings and contact details, and that a software consultancy placing staff at client sites in many states would also show dispersed worksites and wages recorded at the prevailing level. The Texas registry did not return usable evidence for this employer, which is not a finding either way.\n\nPut it simply: This employer's records share a phone number with a group of 8 employers and a point of contact with a group of 4, and its certified wages match the government benchmark, which is a reason for a person to check and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "SLESHA SOFTWARE SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 473,
+    "output_tokens": 1367,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

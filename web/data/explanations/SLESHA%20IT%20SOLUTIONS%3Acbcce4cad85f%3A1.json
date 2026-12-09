@@ -1,0 +1,11 @@
+{
+  "text": "Slesha IT Solutions Inc holds 29 certified filings, and the point-of-contact records place it in a group of 9 employers sharing one contact person, with a separate phone group of 8 and a reviewable linked component of 8. Its average offered wage is $89,032.48 and its average prevailing wage is also $89,032.48. The filings span 12 worksite states, 13 job titles and 4 occupation codes.\n\nTaken together, these figures are consistent with one contact channel serving several employers whose filings list wages at the benchmark level across widely spread locations. That would be a pattern worth a closer look, though the records do not show who is behind it. The Texas registry did not return usable evidence for this employer because no FEIN is published, so it adds nothing either way.\n\nThe first check is to search the shared contact phone number from the filings in a browser, then call it and ask which employers it handles filings for.\n\nThe most plausible innocent explanation is that an outside immigration law firm, HR vendor or staffing administrator files for several clients using its own contact details. An IT consulting firm placing consultants at client sites in many states could also explain the geographic spread and wages at the benchmark level.\n\nPut it simply: government records list the same point of contact for 9 employers including this one, and this employer's average offered wage matches its benchmark wage at $89,032.48, so a person should check whether an ordinary shared filing contact explains it.",
+  "model": "claude-sonnet-5-5",
+  "key": "SLESHA IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 473,
+    "output_tokens": 1316,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

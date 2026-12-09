@@ -1,0 +1,11 @@
+{
+  "text": "American Technology Group LLC of Duncanville holds 23 certified filings spread across 20 distinct job titles, 6 occupation codes and 11 worksite states, and it falls in a group of 10 employers sharing a point of contact, an address cluster of 9 and a phone cluster of 4. Its conversion ratio is about 0.09, with 2 adjudicated petitions matched, and its average annual wage of 85,289.04 is identical to its average prevailing wage of 85,289.04. Taken together, these figures are consistent with filings made through a common contact and shared contact details, with few certified positions traced to adjudicated petitions, and with wages sitting exactly at the required floor. The first thing to check is who the shared point of contact is on these filings, which a person can see by pulling up the filing contact details and searching the name. The most plausible innocent explanation is that the contact is an outside immigration law firm or filing agent who lists its own address and phone for many unrelated clients, and that the low conversion reflects positions at client sites not yet petitioned. The Texas registry returned usable evidence: the FEIN was confirmed and the entity shows as active.\n\nPut it simply: this employer's certified filings are matched to few adjudicated petitions, and it shares a point of contact with others in a group of 10, so a person should check who that contact is.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMERICAN TECHNOLOGY GROUP:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 517,
+    "output_tokens": 1447,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

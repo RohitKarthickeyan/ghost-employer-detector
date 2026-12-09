@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for HROC, LLC. in Irving returned usable evidence but no matching record. The employer holds 5 certified filings and sits in groupings of 5 employers by address, 3 by phone and 23 by representation. Its filings are narrow, with 3 job titles, 3 occupation codes and one worksite state, and the average wage is $132,937.50 against an average prevailing wage of $98,363.20. Together these figures are consistent with an employer whose registry identity cannot be matched while several of its contact details overlap with other employers' records. A reviewer should first search the Texas Secretary of State and Comptroller listings for \"HROC\" and its spelling variants, to see whether a registration exists under a slightly different legal name. The most plausible innocent explanation is a naming mismatch, such as a different punctuation, a trade name, or a parent entity registered elsewhere, with the shared address, phone and representation reflecting a common office suite or preparer.\n\nPut it simply: The state business registry search found no record under this employer's exact name, and its address, phone and representation details each overlap with other employers' filings, so the name should be checked before anything else is concluded.",
+  "model": "claude-sonnet-5-5",
+  "key": "HROC:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 430,
+    "output_tokens": 1944,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "TPG RE, LLC is listed in the Texas registry as NOT REGISTERED with its right to transact FORFEITED and zero officers on record, and the registry returned usable evidence with a confirmed FEIN. The employer holds 2 certified filings, and its point of contact is shared by 3 employers. Its address is shared by 9 employers and its legal representation by 5. These figures are consistent with an entity whose Texas registry standing does not match its federal filings, with contact and representation links that overlap other employers' records. The wage record does not add to this, with an average offered wage of 118,000 against an average prevailing wage of 113,630.5. The first thing to check is the Texas Secretary of State business search for TPG RE, LLC, to confirm whether the forfeited status is current or has since been reinstated. The most plausible innocent explanation is an administrative lapse, such as a missed franchise tax report, that was later cured, combined with a shared office building and a common immigration law firm that would explain the overlapping address and representation.\n\nPut it simply: The Texas registry lists TPG RE, LLC as not registered with its right to transact forfeited, while federal records show 2 certified filings, and its address, contact person and representation are each shared with other employers' records.",
+  "model": "claude-sonnet-5-5",
+  "key": "TPG RE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1528,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

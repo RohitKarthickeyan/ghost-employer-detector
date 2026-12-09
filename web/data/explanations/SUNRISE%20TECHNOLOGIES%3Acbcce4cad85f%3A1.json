@@ -1,0 +1,11 @@
+{
+  "text": "The rarest fact is that 10 employers share one point of contact with Sunrise Technologies LLC, and 17 share its address. Its 13 certified filings span 9 worksite states, 11 distinct job titles and 5 occupation codes, and only 1 matched adjudicated petition is recorded, a conversion ratio of about 0.077. Average annual wage and average prevailing wage are both 86,467.08.\n\nThese figures are consistent with one contact point serving several employers, certified positions spread widely across states, and little matching downstream petition activity. The shared contact and the shared address are separate counts, and the address count alone would not be notable.\n\nThe first thing to verify is who the listed point of contact is, which a phone call or a web search of the contact details on the filings can answer, and whether that person or firm acts for the other employers.\n\nThe most plausible innocent explanation is that the contact is an outside immigration preparer or consultant who handles filings for several unrelated clients, which would also explain the multi-state spread. The Texas registry returned usable evidence for this employer, showing an active entity with 3 officers.\n\nPut it simply: this employer shares a filing contact with 10 employers and an address with 17, holds 13 certified filings across 9 states, and has one matched adjudicated petition on record, which is worth a call to the contact.",
+  "model": "claude-sonnet-5-5",
+  "key": "SUNRISE TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 502,
+    "output_tokens": 1158,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

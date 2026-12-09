@@ -1,0 +1,11 @@
+{
+  "text": "Revoint LLC, a Dallas professional-services employer (NAICS 54) holding 10 certified filings, falls in a representation grouping of 8 employers, which is the rarest fact here. Its address, phone and point-of-contact groupings each contain only 1 employer. Its conversion ratio is 0.25, with 1 matched adjudicated petition among 3 adjudicated overall. Average annual wage is $93,975.80 against an average prevailing wage of $92,849.10, so the two figures are nearly equal. Together these are consistent with an employer whose filings are tied to a shared representative and whose certified positions show limited matching to adjudicated petitions. Its 5 job titles, 2 occupation codes and 3 worksite states read as one dispersion observation. The Texas registry did not return usable evidence, so no inference is drawn from it. The first thing to verify is who the named representative is on Revoint's filings, using public filing records, and whether that is one law firm. The most plausible innocent explanation is that a single Dallas immigration firm files for many unrelated clients, and that some of Revoint's certified positions have not yet reached adjudication or were petitioned under another entity name.\n\nPut it simply: Revoint's records show a 0.25 ratio of matched petition records to aligned certified positions and a link to a group of 8 employers sharing representation, which warrants a human look but does not show wrongdoing on its own.",
+  "model": "claude-sonnet-5-5",
+  "key": "REVOINT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 1403,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

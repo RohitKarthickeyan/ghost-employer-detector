@@ -1,0 +1,11 @@
+{
+  "text": "AppWorks Inc of Arlington holds 7 certified filings, and the rule for first filing within 18 months of formation fired, though no dates are among the fields given. It also shares a representation grouping with 20 employers and sits in an address cluster of 3. The 7 filings span 6 job titles, 5 occupation codes and 5 worksite states, with an average wage of 97,030 against an average prevailing wage of 91,606.29. These figures are consistent with a recently formed entity whose certifications are spread across several states and routed through a representative common to 20 employers. The first thing to verify is the formation date on the Texas registry record, which is reliable for this entity, against the date of its earliest certified filing. The registry confirmed the FEIN and shows the entity as active with the right to transact active. The most plausible innocent explanation is a newly founded professional-services firm that placed staff at client sites in several states and used an immigration law firm or agent serving many unrelated clients. That would need ruling out. The phone and point-of-contact groupings each contain only 1 employer, so no other contact detail is shared.\n\nPut it simply: the state registry shows AppWorks Inc as active, but its first filing came within 18 months of its formation and it shares a representation grouping with 20 employers, which is worth a quick check.",
+  "model": "claude-sonnet-5-5",
+  "key": "APPWORKS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 1623,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

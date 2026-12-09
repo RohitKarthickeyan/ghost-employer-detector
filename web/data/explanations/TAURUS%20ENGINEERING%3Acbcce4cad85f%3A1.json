@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence and confirmed the FEIN, and it lists Taurus Engineering, Inc. as INACTIVE with right to transact shown as FRANCHISE TAX ENDED, while the employer holds 18 certified filings. It is also absent from the USCIS hub and shows zero adjudicated petitions, so its conversion ratio is undefined. It shares an address, a phone number, and a named point of contact with two other employers, and those three form one reviewable group. The average offered wage is $83,232 against an average prevailing wage of $74,242, across 12 job titles, 5 occupation codes, and a single worksite state. Together these records are consistent with a registry status and a filing history that do not line up, and with a contact set that overlaps across address, phone, and contact person, not only one shared building. The first thing to verify is the entity's current status on the Texas Comptroller's franchise tax account lookup, to see whether it matches the registry's inactive listing. The most plausible innocent explanation is a small Port Lavaca engineering firm that shares office space and an administrator with two related businesses, with its franchise tax status lapsing administratively or its work continuing under a successor entity.\n\nPut it simply: Texas records list this company as inactive for franchise tax purposes while it holds 18 certified filings, and two other employers share its address, phone, and contact person, which is a reason to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "TAURUS ENGINEERING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 480,
+    "output_tokens": 2431,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

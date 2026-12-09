@@ -1,0 +1,11 @@
+{
+  "text": "Cybyte, Inc. of Keller holds 8 certified filings, and its records fall in a representation grouping of 6 employers and an address grouping of 5, inside a linked component of 10 marked reviewable. The Texas registry search returned no result for the name, and that outcome counts as usable evidence. The phone and point-of-contact groupings contain only this employer. Taken together, this is consistent with an employer whose registry record cannot be matched while it shares both an address and representation with others. The 8 filings span 3 job titles, 3 occupation codes and 3 worksite states, and average wages of $103,168.25 sit beside average prevailing wages of $102,910.50. The first check is to search the Texas Secretary of State business records for \"Cybyte\" and for the Keller address, to see whether an entity appears under a variant name. The most plausible innocent explanation is that the company is registered under a different legal name or in another state, and that the shared address and representation reflect a common office suite and a common filing representative.\n\nPut it simply: the Texas registry search did not find a record under this employer's name, and its filings share an address grouping and a representation grouping with other employers, which a person should check.",
+  "model": "claude-sonnet-5-5",
+  "key": "CYBYTE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 439,
+    "output_tokens": 2171,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

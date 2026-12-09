@@ -1,0 +1,11 @@
+{
+  "text": "VIRTUAL REALITY TECHNOLOGIES LLC of Duncanville holds 55 certified filings, yet it does not appear in the USCIS employer hub and shows 0 adjudicated petitions in the matched records. Those filings span 42 distinct job titles, 12 occupation codes and 19 worksite states, which together form a single picture of widely spread certifications. The average offered wage and the average prevailing wage are both $87,886.45, and the rule for Level 1 wages on senior titles also fired, though no figure is available for it. Nine employers share this employer's address, and the records show one shared phone and two employers sharing a point of contact. These figures are consistent with certified filings that are not matched by any visible petition activity in federal records. The first thing to verify is whether the USCIS hub lists this employer under a variant of its name or a different legal name, by searching the hub for \"Virtual Reality Technologies\" and the Duncanville address. The most plausible innocent explanation is that the employer files petitions under another registered name, or places staff at client sites in many states, which would explain both the hub absence and the 19 states. The Texas registry did not return usable evidence, so nothing is inferred from it.\n\nPut it simply: This employer holds 55 certified filings across 19 states but does not appear in the federal USCIS employer hub, so a person should check whether its records are filed under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "VIRTUAL REALITY TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 505,
+    "output_tokens": 1328,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

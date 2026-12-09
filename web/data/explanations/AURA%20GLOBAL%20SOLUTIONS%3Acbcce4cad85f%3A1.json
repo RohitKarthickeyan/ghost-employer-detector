@@ -1,0 +1,11 @@
+{
+  "text": "Aura Global Solutions Inc holds 44 certified filings and sits in a point-of-contact cluster of 9, a phone cluster of 8 and an address cluster of 5, inside a connected group of 8 employers. Its certified positions span 9 worksite states, 10 job titles and only 3 occupation codes, and its average wage of $96,855 sits beside an average prevailing wage of $95,614. The Texas registry did not return usable evidence for this employer, so it adds nothing in either direction. These figures are consistent with several employers' filings drawing on the same contact, phone and location details, an overlap that justifies checking whether those employers operate independently. First, search the public Department of Labor disclosure data for the shared point-of-contact and confirm which employers list it. The most plausible innocent explanation is that the contact is an outside HR or immigration-services provider serving several clients, or that these are affiliated companies sharing administrative staff, with the nine states reflecting client-site consulting work.\n\nPut it simply: this employer's filings share a contact, a phone number and an address with other employers' filings, which is worth a person checking, but the records alone do not show why.",
+  "model": "claude-sonnet-5-5",
+  "key": "AURA GLOBAL SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 475,
+    "output_tokens": 2270,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

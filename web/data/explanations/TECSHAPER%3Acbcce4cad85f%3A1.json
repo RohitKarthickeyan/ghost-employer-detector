@@ -1,0 +1,11 @@
+{
+  "text": "Six employers, this one included, share the same point of contact on their certified filings, which is the rarest fact here. The employer holds 20 certified filings with average annual wages of 94,106.55 against an average prevailing wage of 94,106.55, and its filings show a burst-extreme pattern. Those 20 filings span 8 job titles, 4 occupation codes and 5 worksite states, and 7 adjudicated petitions are matched, giving a conversion ratio of 0.24. This is consistent with a filing pattern run through a common intermediary, and with certifications that do not line up closely with petitions that went on to adjudication. The first check is to call the point of contact listed on the filings and ask whether they act for this employer and which other employers they represent. The most plausible innocent explanation is that the contact is an outside immigration attorney or filing agent who handles many clients, and the Texas registry did return usable evidence (FEIN confirmed, status ACTIVE, right to transact ACTIVE).\n\nPut it simply: this employer shares a point of contact with five other employers, and its certified wages equal the prevailing wage figure exactly, so someone should confirm who is filing on its behalf.",
+  "model": "claude-sonnet-5-5",
+  "key": "TECSHAPER:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 1222,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

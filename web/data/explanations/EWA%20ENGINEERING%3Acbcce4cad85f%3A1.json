@@ -1,0 +1,11 @@
+{
+  "text": "EWA Engineering LLC holds one certified filing and sits in a linked group of 3 employers in which the records show zero adjudicated petitions, alongside an address cluster of 10 employers and a phone cluster of 2. The score also lists a rule for registration falling within 18 months of its first filing, but I have no date or month figure for it. The paired wage figures are equal, an average of $46,197 offered against $46,197 prevailing, and the registry shows an active entity with a confirmed FEIN and one officer. These figures are consistent with a recently registered business whose records overlap with other employers at a shared address and phone, with no petition outcome yet on file in this group. The first thing to verify is the street address on the filing: look it up in a browser to see whether it is a multi-tenant office building or shared-office suite. The most plausible innocent explanation is that this is a new small construction-sector engineering firm renting space in such a building, where many unrelated tenants share an address, and that its single filing is simply too recent to have reached adjudication. The conversion ratio is undefined here because there were no aligned positions to divide by, so it should not be read as zero.\n\nPut it simply: this Dallas company has one certified filing, its address is shared with other employers in the records, and no petition decisions appear for the group it is linked to, which is worth a quick check but proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "EWA ENGINEERING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1352,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

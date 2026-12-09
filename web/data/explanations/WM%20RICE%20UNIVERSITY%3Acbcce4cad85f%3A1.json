@@ -1,0 +1,11 @@
+{
+  "text": "W.M. Rice University holds 262 certified filings, yet it does not appear in the USCIS hub data, and the records show 0 adjudicated petitions and an undefined conversion ratio because no aligned positions were available to divide by. It also shares its address with 2 other employers, its phone number with 2 others, and its point of contact with 2 others, in a reviewable group of 3. Those figures are consistent with filings that are certified on paper but cannot be matched to downstream petition records, alongside contact details held in common. The certified filings span 94 job titles, 77 occupation codes and 3 worksite states, and average wages are $129,185 against an average prevailing wage of $74,199. The first thing to verify is whether the USCIS Employer Data Hub returns any record when searched under this university's name and common name variants. The most plausible innocent explanation is that the university files under a different legal or campus-office name, or that its central immigration office and main switchboard are used by more than one registered name, which would explain both the hub absence and the shared contact details. The Texas registry did not return usable evidence, so it adds nothing either way.\n\nPut it simply: Government records list 262 certified filings for this employer but no matching USCIS hub entry, and its address, phone and contact are shared with two other employers, so a person should check whether the records simply use different names.",
+  "model": "claude-sonnet-5-5",
+  "key": "WM RICE UNIVERSITY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 449,
+    "output_tokens": 1208,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

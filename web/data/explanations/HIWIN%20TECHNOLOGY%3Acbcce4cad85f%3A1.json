@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records for HIWIN TECHNOLOGY INC. (Sealy, manufacturing sector) show an entity status of NOT REGISTERED alongside a right to transact of ACTIVE, with a confirmed FEIN, and the employer holds one certified filing. The same record also shares an address with 3 employers, a phone with 3, representation with 5, and a point of contact (person and email) with 3, within a linked group of 6. These figures are consistent with an employer whose registry status conflicts internally and who overlaps with others on several contact attributes at once, which is what makes the grouping notable beyond its size. The filing lists one job title, one occupation code and one worksite state, with an average wage of 73,000 against a prevailing wage of 70,013. The conversion ratio is undefined because no aligned positions exist to divide by. First, search the employer's name and FEIN on the Texas Secretary of State and Comptroller lookups to see which status the live record shows. The most plausible innocent explanation is a name or registration-type mismatch, such as a registration under a related legal name, combined with related entities sharing an office, phone, representative and contact person.\n\nPut it simply: the state registry lists this employer as not registered while also showing it as active to transact business, and it shares an address, phone, representation and contact with other employers, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "HIWIN TECHNOLOGY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 455,
+    "output_tokens": 1342,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

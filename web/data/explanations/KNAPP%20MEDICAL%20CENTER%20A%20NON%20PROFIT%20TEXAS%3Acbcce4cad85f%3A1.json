@@ -1,0 +1,11 @@
+{
+  "text": "Knapp Medical Center holds one certified filing, and its point of contact is shared within a group of 10 employers, with a representation cluster of 8, while the Texas registry returns an active entity with zero officers on record. The employer's connected component of 4 employers has no adjudicated petitions, and this employer's own adjudicated count is 0, so its conversion ratio is undefined. That combination is consistent with filings handled through a common outside channel, with no visible follow-through in petition records and no named officers in the registry. The filing lists one job title, one occupation code and one worksite state, with an average offered wage of $70,720 against an average prevailing wage of $50,024. The first thing to verify is who the shared point of contact on the filing is, by searching the contact's name and email domain to see whether it belongs to a law firm, consultant or the hospital itself. The most plausible innocent explanation is that this small nonprofit hospital in Weslaco uses an outside immigration counsel or filing agent that serves several employers, and that the registry lists no officers because of how the nonprofit's directors were reported.\n\nPut it simply: this hospital's single certified filing lists a contact also tied to a group of 10 employers, and the state registry shows no officers for it, which is worth one phone call to explain.",
+  "model": "claude-sonnet-5-5",
+  "key": "KNAPP MEDICAL CENTER A NON PROFIT TEXAS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1418,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

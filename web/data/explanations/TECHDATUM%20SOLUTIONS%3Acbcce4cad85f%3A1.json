@@ -1,0 +1,11 @@
+{
+  "text": "Techdatum Solutions Inc holds 23 certified filings, and the rule for an extreme burst of filings fired, though no burst figure is among the fields provided. The average annual wage on those filings is $97,080.09 and the average prevailing wage is also $97,080.09. The filings span 4 job titles, 3 occupation codes and 1 worksite state, and a separate rule flagged them as template-like. Together these figures are consistent with filings submitted in concentrated batches, with similar wording, at the prevailing wage and within a narrow set of roles. The first thing to verify is the received dates of the 23 filings in the Department of Labor public disclosure data, to see whether they fall in one short window. The most plausible innocent explanation is a single client project in one state that needed several related roles staffed at once, filed together at the required prevailing wage. That would produce this same pattern, and the Texas registry did not return usable evidence to help test it.\n\nPut it simply: an automated check flagged this employer's 23 certified filings as unusually bunched in time and similar in form, with average pay equal to the required wage, and a person should check the filing dates.",
+  "model": "claude-sonnet-5-5",
+  "key": "TECHDATUM SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 449,
+    "output_tokens": 2346,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

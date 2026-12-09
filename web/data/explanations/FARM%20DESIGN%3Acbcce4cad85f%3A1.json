@@ -1,0 +1,11 @@
+{
+  "text": "Farm Design, Inc. is listed as ACTIVE by the Texas registry, which returned usable evidence and confirmed the FEIN, but its right to transact is recorded as \"FRANCHISE TAX ENDED\". Its phone number is shared by a cluster of four employers, a point-of-contact cluster of four also appears in the records, and the rules also flag a shared officer among its three listed officers. These figures are consistent with an entity whose standing with the state has lapsed while its contact details overlap with other employers' records. Its one certified filing shows an average wage of $87,006 against a prevailing wage of $87,006, with one job title, one occupation code and one worksite state, so the wage and dispersion fields add nothing unusual. First, look up the entity's franchise tax account status on the Texas Comptroller's public search to confirm whether it currently shows as ended and why. The most plausible innocent explanation is an administrative lapse, such as a missed franchise tax report, on an otherwise operating business that shares a phone number and contact with other employers through a common accountant, law firm or filing agent, which would need ruling out.\n\nPut it simply: Texas records list this company as active but show its franchise tax status as ended, and its phone number and point of contact also appear on records for other employers, so a person should check those records.",
+  "model": "claude-sonnet-5-5",
+  "key": "FARM DESIGN:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 1291,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

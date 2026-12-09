@@ -1,0 +1,11 @@
+{
+  "text": "FAH PLLC in Houston holds 1 certified filing and sits in a shared point-of-contact group of 4 employers (same contact person and email), plus a shared-representation group of 6. The score also records a shared-officer match and the rule for formation within 18 months of its first filing, though no figures for those two rules were supplied. These records are consistent with several entities being administered through common people or a common filer, which is the kind of overlap this system exists to surface. The first step is to look up FAH PLLC's 2 listed officers on the Texas Secretary of State site and see which other entities list the same names. The wages in the filing do not add to the concern: the average offered wage is $135,000 against an average prevailing wage of $131,248, which is why the score carries a deduction. The most plausible innocent explanation is that FAH PLLC is a newly formed professional practice that uses the same outside preparer or management service as related practices, which would explain shared contacts, officers and representation.\n\nPut it simply: This employer has one certified filing, and its contact person appears in a group of 4 employers, so a person should check whether that overlap has an ordinary explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "FAH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 449,
+    "output_tokens": 1448,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

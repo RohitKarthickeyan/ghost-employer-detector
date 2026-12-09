@@ -1,0 +1,11 @@
+{
+  "text": "HS Technologies LLC of Plano holds 53 certified filings, and none of its adjudicated petitions were matched to them, giving a conversion ratio of 0 against a broader adjudicated count of 3. Five employers, including this one, share its filing address, and its filings list worksites in 14 states across only 9 job titles and 4 occupation codes. Its average wage is $108,201 against an average prevailing wage of $107,755, and 19 employers share its representation. Together these figures are consistent with filings that are spread across many locations but are hard to tie to petition records, at an address used by several other filers. The first thing to verify is the shared filing address: look it up in a browser and see whether it is a multi-tenant office, coworking suite, or mail-handling address. The most plausible innocent explanation is a consulting firm certified for client sites in many states, using a shared office and a common law firm, whose petitions were filed under other names or have not yet been adjudicated.\n\nPut it simply: the records show 53 certified filings for this employer but no adjudicated petition matched to them, and five employers share its filing address, so the records warrant a human look.",
+  "model": "claude-sonnet-5-5",
+  "key": "HS TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 2092,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

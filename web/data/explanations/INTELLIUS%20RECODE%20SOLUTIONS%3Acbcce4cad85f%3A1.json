@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 2 certified filings, both for one job title in one occupation code, with worksites in 2 states. Its records fall into a representation cluster of 16, an address cluster of 5, and a reviewable component of 5. The registry shows it as ACTIVE with an active right to transact and 0 officers on record. Phone and point-of-contact groupings each number 2, and the rule for formation within 18 months of the first filing also fired. The average wage on the filings is $135,218 against an average prevailing wage of $109,002.50, which is why the wage rule lowered the score. One of its adjudicated petitions is matched, giving a conversion ratio of 0.5.\n\nThe address, contact and representation links, together with no listed officers, are consistent with this employer's records being connected to several others through shared infrastructure rather than standing apart. First, look up the employer's filed address in a browser map or street view and note whether it is a multi-tenant suite or shared-office building. The most plausible innocent explanation is a newly formed small firm that rents a shared office and uses the same filing representative as many other employers, with an officer listing that is simply missing from the registry.\n\nPut it simply: this small employer holds 2 certified filings, its records are linked by address to a group of 5 employers and by filing representation to a group of 16, and the registry shows no officers on record, which is a reason for a person to look and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "INTELLIUS RECODE SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1896,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

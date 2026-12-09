@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence with a confirmed FEIN, and it lists TEKNOMITE LLC as NOT REGISTERED with right to transact FORFEITED and 0 officers on record, while the employer holds 5 certified filings. Thirteen employers share its address and 20 share its representation, and its worksites span 3 states across 3 job titles and 4 occupation codes. The average wage on the filings is $83,447.40 against an average prevailing wage of $83,179.20, so those two figures are near equal. These figures are consistent with an entity whose Texas registration standing and federal filing activity do not line up, with a shared address and shared representation alongside. First, look up the entity's current status in the Texas Secretary of State and Comptroller public search and note whether it shows as forfeited today. The most plausible innocent explanation is a lapsed or forfeited registration from a missed state report that was later cured, or a business operating under a differently named registration, and the single-employer phone and contact records fit a shared office address with no further link.\n\nPut it simply: Texas records list this company as not registered, with its right to transact forfeited and no officers on file, even though it holds five certified H-1B filings, so someone should check its current status.",
+  "model": "claude-sonnet-5-5",
+  "key": "TEKNOMITE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 465,
+    "output_tokens": 1446,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

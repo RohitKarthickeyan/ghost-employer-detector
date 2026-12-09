@@ -1,0 +1,11 @@
+{
+  "text": "The foundation holds one certified filing, yet its filing representation is shared with 10 employers, its address and its phone number each appear in a cluster of 4, and the registry shows 0 officers on record despite a confirmed FEIN and ACTIVE status. That one filing shows 1 job title, 1 occupation code and 1 worksite state, with an average annual wage of 52,000 against a prevailing wage of 39,832. These figures are consistent with a small group of records linked by common contact details and a common filing representative, with no named officers in the registry connecting the entity to individuals. The first thing to verify is whether the foundation's filed address and phone number match the public contact details for Clay County Memorial Hospital, which a browser search and one call can settle. The most plausible innocent explanation is that the foundation is a hospital-affiliated nonprofit sharing the hospital's building and phone line with related entities, and using the same immigration attorney or agent as others, while the registry simply does not list its directors.\n\nPut it simply: This hospital foundation's address, phone number and filing representative also appear on other employers' records, and the state registry lists no officers for it, which warrants a quick check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLAY COUNTY MEMORIAL HOSPITAL FOUNDATION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1925,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

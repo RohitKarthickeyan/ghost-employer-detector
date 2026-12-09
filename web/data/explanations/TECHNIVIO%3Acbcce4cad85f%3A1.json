@@ -1,0 +1,11 @@
+{
+  "text": "Technivio LLC of Irving holds 12 certified filings, and its address is shared by 12 employers in the records, while its phone, point of contact and representation each appear on no other employer and it links to no wider group. The filings span 8 job titles, 4 occupation codes and 5 worksite states, the average wage of $84,812 sits almost on the average prevailing wage of $84,545, and the conversion ratio is 0.083 with one matched adjudicated petition. This is consistent with a small set of certified positions spread across several states from a shared address, with little matching petition activity visible in the records. The Texas registry did not return usable evidence, so nothing is inferred from it. The first thing to verify is the street address: check online whether it is a multi-tenant or shared-office suite and whether Technivio appears in the building directory. The most plausible innocent explanation is a professional-services firm (sector 54) that places consultants at client sites in several states and uses a shared or serviced office as its mailing address, with most certified positions not yet pursued.\n\nPut it simply: this employer holds 12 certified filings at an address shared with other employers, only one matched petition record appears in the data, and a quick check of the address is warranted before drawing any conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "TECHNIVIO:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 466,
+    "output_tokens": 1400,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

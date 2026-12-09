@@ -1,0 +1,11 @@
+{
+  "text": "Cloud Odyssey IT Solutions Inc in Frisco shares one address, one phone number and one point of contact (the same named person and the same email) with two other employers, making a connected group of three. It holds 1 certified filing, listing one job title, one occupation code and one worksite state, with an average wage and an average prevailing wage both shown as 345,550. Federal records show 2 adjudicated petitions matched to it, and the Texas registry search returned no result for the name. Together these figures are consistent with three employer records being managed through a single contact point rather than three independent ones. The first check is to search the Texas Secretary of State site by the employer's name and likely variants, to confirm that the no-result holds. The most plausible innocent explanation is that the three employers use the same outside filing agent or immigration preparer, or share one office suite, and that this employer is registered under a slightly different legal name than the one on its filing.\n\nPut it simply: Three employers list the same address, phone number and contact person, and the Texas registry search returned no result under this employer's name, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "CLOUD ODYSSEY IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 433,
+    "output_tokens": 1814,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 1 certified filing, yet four rules fired: its Texas registry search returned no result (the registry did return usable evidence), its address and phone each appear in a group of 3 employers, and its representation appears in a group of 19. The address group, the phone group and the linked component are all the same size, 3, which is consistent with the same small set of employers being tied together by more than one shared attribute. The filing shows one job title, one occupation code and one worksite state, with an average wage of 58,677 and a prevailing wage of 58,677. The record shows no adjudicated petitions, and the conversion ratio is undefined because there were no aligned positions. First, search the Texas Secretary of State public lookup for this name and the Euless address, trying name variants, and see whether a registration appears. The most plausible innocent explanation is that the name \"Carolinas\" points to registration under another state or a slightly different legal name, which a name search in Texas would miss, with shared addresses and phones reflecting a common office or filing agent.\n\nPut it simply: the Texas registry search returned no match for this company's name, and its address and phone number each appear on records for 3 employers, so a person should check those records.",
+  "model": "claude-sonnet-5-5",
+  "key": "LOCAL SHOPPE CAROLINAS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 436,
+    "output_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

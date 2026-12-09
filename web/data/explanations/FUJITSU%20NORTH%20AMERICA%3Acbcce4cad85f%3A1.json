@@ -1,0 +1,11 @@
+{
+  "text": "Fujitsu North America, Inc. of Dallas holds 296 certified filings, yet it is absent from the USCIS hub (inUscisHub 0), and its adjudicated count is 0, so the conversion ratio is undefined rather than zero. Its average annual wage and average prevailing wage are the same figure, 114,865.73, and the filings span 25 worksite states, 18 job titles and 7 occupation codes. An address cluster of 3 was also flagged, and that count alone says little. Together these are consistent with a large body of certified filings that cannot be matched to the hub, with wages recorded exactly at the prevailing level across a wide geographic spread. The first thing to verify is whether the hub lists this employer under another name: search the USCIS H-1B Employer Data Hub for \"Fujitsu\" and check for variant legal names. The most plausible innocent explanation is that a multinational IT services firm files under a differently named related entity, which would explain the hub gap, and that its client-site work in many states explains the spread. The Texas registry did return usable evidence, with the FEIN confirmed, status ACTIVE and right to transact ACTIVE.\n\nPut it simply: Fujitsu North America holds 296 certified filings but does not appear in the USCIS hub dataset we compared against, and a person should check whether it is listed under another name.",
+  "model": "claude-sonnet-5-5",
+  "key": "FUJITSU NORTH AMERICA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 470,
+    "output_tokens": 1802,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

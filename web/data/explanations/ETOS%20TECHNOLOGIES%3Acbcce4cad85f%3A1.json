@@ -1,0 +1,11 @@
+{
+  "text": "The extreme-burst timing rule fired for Etos Technologies Inc, which holds 31 certified filings, and the template-filings rule also fired; the fields I have give no figure for either rule. Its average annual wage is 96,842.97 against an average prevailing wage of 96,842.97, so the two figures are identical. Those 31 filings span 6 job titles, 2 occupation codes and 1 worksite state, and the pattern is consistent with many similar filings submitted close together at exactly the wage floor. The first thing to verify is the filing dates: pull this employer's certified filings from the Department of Labor public disclosure data and sort by received date to see how many fall in one short window. The most plausible innocent explanation is a single Dallas professional-services hiring round for one project or contract, which would produce similar filings at one time in one state, and the 10 employers sharing its address, with no shared phone, representative or contact, would fit an ordinary multi-tenant building.\n\nPut it simply: this employer's certified filings appear to be bunched in time and list wages exactly equal to the prevailing wage, which is worth a human check and is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "ETOS TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 447,
+    "output_tokens": 1481,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

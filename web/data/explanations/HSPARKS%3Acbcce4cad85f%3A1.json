@@ -1,0 +1,11 @@
+{
+  "text": "HSparks LLC of Houston holds 2 certified filings and sits in a representation cluster of 16 employers and an address cluster of 7, while the registry shows 0 officers on record. The registry confirmed its FEIN, and the entity and its right to transact both show ACTIVE. Those figures are consistent with a recently formed entity, in the weeks before its first filing, whose public record is thin and whose address and filing representation overlap with other employers' records. The filings are narrow: 1 job title, 1 occupation code and 1 worksite state, with average wage and prevailing wage both at 41,725. First, look up HSparks LLC on the Texas Secretary of State site and check whether the filings list any manager, member or officer. The most plausible innocent explanation is a small new Houston professional-services firm that rents space in a multi-tenant building and uses a common filing representative, with members or managers who are simply not recorded as officers.\n\nPut it simply: HSparks LLC is an active Texas company whose records list no officers and show address and filing-representative overlap with other employers, which merits a quick check but proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "HSPARKS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 443,
+    "output_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

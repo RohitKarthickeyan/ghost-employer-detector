@@ -1,0 +1,11 @@
+{
+  "text": "Vistra Retail Operations Company, LLC holds 22 certified filings, and its records fall into a group of 5 employers sharing one point of contact (the same named person and the same email) and a separate group of 5 sharing a street address. It also sits in a representation cluster of 24. The Texas registry did not return usable evidence for this employer, so nothing is inferred from the registry. The average wage on its filings is $107,273 against an average prevailing wage of $106,462, and its 18 job titles, 6 occupation codes and single worksite state fit together as one ordinary spread.\n\nThese figures are consistent with several separately named employers filing through a common contact and address, which is the kind of overlap the records alone cannot explain. The first thing to verify is whether the employers sharing that Irving address and contact are listed as Vistra affiliates on Vistra's public website or in its published subsidiary list.\n\nThe most plausible innocent explanation is that this is a large utility-sector company (NAICS 22) whose related legal entities file through one in-house immigration contact at the corporate address, or through the same outside counsel, which would account for the shared contact and the representation cluster of 24.\n\nPut it simply: this employer's filings share a contact person and an address with other employers in groups of 5, which is worth one phone call to explain and does not by itself show anything improper.",
+  "model": "claude-sonnet-5-5",
+  "key": "VISTRA RETAIL OPERATIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1724,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

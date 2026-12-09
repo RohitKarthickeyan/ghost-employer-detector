@@ -1,0 +1,11 @@
+{
+  "text": "Hollerith IT Solutions LLC holds 47 certified filings covering 12 job titles, 4 occupation codes and worksites in 7 states, and it falls in a group of 6 employers sharing an address and a group of 12 sharing representation. Its average certified wage is $93,543.85 against an average prevailing wage of $93,359.30, and a template-filings rule also fired, for which no figure is available. Taken together, these are consistent with filings that share an address and representation with other employers while spreading positions across many states at wages set almost exactly at the required level. The first thing to verify is the filed Houston address: look it up in a browser map and building directory to see whether it is a multi-tenant office or shared suite. A plausible innocent explanation is an IT consulting firm placing staff at client sites in several states, with wages tracking the market rate, a shared office building, and a common law firm that uses standard templates. The Texas registry did not return usable evidence for this employer, so it adds nothing either way.\n\nPut it simply: this employer's certified wages sit almost exactly at the required wage, and its address and legal representation are shared with other employers, which is worth a human look but is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "HOLLERITH IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 471,
+    "output_tokens": 1949,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

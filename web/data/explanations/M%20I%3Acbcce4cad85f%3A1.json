@@ -1,0 +1,11 @@
+{
+  "text": "M-I LLC holds 3 certified filings, and its contact person and contact email each appear in a group of 9 employers. Its phone number appears in a group of 7, and its representation arrangement in a group of 22. The Texas registry returned usable evidence, with an outcome of FEIN mismatch.\n\nThese figures are consistent with one set of contact details being reused across several employer records, alongside an identifier that does not line up between the filings and the registry. The three filings are narrow: 3 job titles, 3 occupation codes and 1 worksite state, with an average offered wage of 90,632.71 against an average prevailing wage of 71,267.67.\n\nThe first thing to check is the Texas Secretary of State business search for M-I LLC, comparing the FEIN it shows with the FEIN on the filings.\n\nThe most plausible innocent explanation is that the filings were prepared by a common agent or law firm using its own phone and contact person, and that the FEIN was mistyped or matched to a similarly named entity.\n\nPut it simply: the registry check returned a tax ID that did not match this employer's filings, and its contact person is shared with a group of 9 employers, so the records are worth a human look and nothing more.",
+  "model": "claude-sonnet-5-5",
+  "key": "M I:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 455,
+    "output_tokens": 1851,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

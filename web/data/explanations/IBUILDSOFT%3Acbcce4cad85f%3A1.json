@@ -1,0 +1,11 @@
+{
+  "text": "IBUILDSOFT LLC in Plano holds 3 certified filings, and the rule for registration within 18 months of its first filing fired, as did rules for an address group of 4 employers and a representation group of 14 employers. The Texas registry returned usable evidence: the FEIN is confirmed, the entity status and right to transact are both ACTIVE, and 1 officer is listed. These records are consistent with a recently registered entity whose address and filing representative are shared with other employers, while its phone, point of contact and linked-component counts are each 1. The first thing to verify is whether the street address and suite on the filings match a location where IBUILDSOFT is listed as a tenant, which a phone call or a web search can settle. The most plausible innocent explanation is a new small software firm renting space in a shared office suite and using a common filing representative, which would account for both groupings without any problem. The wage pair is near equal at an average of $91,433 offered against $91,395 prevailing, and the 3 job titles, 3 occupation codes and 1 worksite state are modest.\n\nPut it simply: this Plano company is in an address group of 4 employers and a representation group of 14, and a person should confirm that its listed address is a real location where it operates.",
+  "model": "claude-sonnet-5-5",
+  "key": "IBUILDSOFT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1465,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

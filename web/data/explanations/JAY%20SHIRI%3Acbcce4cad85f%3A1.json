@@ -1,0 +1,11 @@
+{
+  "text": "Jay Shiri Inc. of Houston shares a point of contact (the same person and the same email), a phone number, and an address with three other employers, so four employers in all sit in one connected group. The Texas registry search for the name also returned no result, and the registry did return usable evidence for this search. Because several independent identifiers coincide, the grouping is not just a shared building. This is consistent with one party controlling or preparing the filings for several employer names, while the registry shows no matching record for this one. The employer holds one certified filing, with one job title, one occupation code, and one worksite state. The average wage and the prevailing wage are both $102,482, and no adjudicated petitions are recorded, so the conversion ratio is undefined. The first check is to search the Texas Secretary of State site by hand for Jay Shiri and close spelling variants, since an exact-name search can miss entries. The most plausible innocent explanation is that the business is registered under a different legal name or assumed name, and that the shared contact is one owner or one outside preparer handling several related filings.\n\nPut it simply: The state registry search returned no match for this employer's name, and its address, phone number, and contact person are each shared with three other employers.",
+  "model": "claude-sonnet-5-5",
+  "key": "JAY SHIRI:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 424,
+    "output_tokens": 1401,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

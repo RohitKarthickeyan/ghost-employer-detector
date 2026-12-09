@@ -1,0 +1,11 @@
+{
+  "text": "SharpLink Software LLC. holds 22 certified filings and shows a conversion ratio of 2.35, with 40 matched petitions among 44 adjudicated, and it appears in an address cluster of 4 employers and a phone cluster of 3. The 6 job titles fall under 1 occupation code across 5 worksite states, and the average wage is $102,564 against an average prevailing wage of $102,435. These figures are consistent with an employer whose contact details overlap with other employers' records, whose wages sit at the prevailing floor, and whose matched petition count is larger than the certified positions it is divided by. The registry confirmed the FEIN and lists the entity and its right to transact as active, so the registry evidence is usable and raises no conflict. First, look up the Leander address and see whether the other employers listed there occupy a shared multi-tenant building or the same suite. The most plausible innocent explanation is a software firm that rents space in a shared office and places staff in one occupation across five states, which would produce similar paperwork, near-prevailing wages and a shared address or phone line.\n\nPut it simply: this employer's records share an address and a phone number with a few other employers, and its wages match the required wage almost exactly, which is a reason for a person to check and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "SHARPLINK SOFTWARE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 486,
+    "output_tokens": 1668,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

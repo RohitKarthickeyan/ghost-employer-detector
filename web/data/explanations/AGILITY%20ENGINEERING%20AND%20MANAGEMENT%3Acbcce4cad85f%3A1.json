@@ -1,0 +1,11 @@
+{
+  "text": "The score includes a rule for formation within 18 months of the first certified filing, which is the least common item here, and the Texas registry returned usable evidence: FEIN confirmed, status ACTIVE, one officer listed. Alongside it, the employer sits in a representation grouping of 22 employers and an address grouping of 4, and holds 5 certified filings. Those filings cover 3 job titles, 1 occupation code and 1 worksite state, with an average offered wage of 96,792 against an average prevailing wage of 87,842.6. These figures are consistent with a recently registered entity whose filings run through a representation arrangement shared with many other employers, concentrated in a single occupation and state. The address grouping is small, and the phone and point-of-contact groupings contain only this employer, so the address adds little beyond the representation overlap. The first thing to verify is the Texas registry record's formation date against the date of the earliest certified filing, which one lookup can settle. The most plausible innocent explanation is that a newly started engineering firm hired a common immigration law firm or filing agent, and that its address is a shared suite or office building, both of which would need ruling out.\n\nPut it simply: this Houston engineering firm's registry status is active, but its records show its formation within 18 months of its first certified filing, and it shares filing representation with a group of 22 employers, which warrants a quick check and does not by itself show anything wrong.",
+  "model": "claude-sonnet-5-5",
+  "key": "AGILITY ENGINEERING AND MANAGEMENT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 443,
+    "output_tokens": 1638,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

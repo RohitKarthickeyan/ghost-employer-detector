@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer, and the recorded outcome is a FEIN mismatch. The employer holds 11 certified filings, is absent from the USCIS hub, and has 0 adjudicated petitions, so its conversion ratio is undefined. The score also reflects an extreme filing burst, for which no figure is among my fields. It sits in an address cluster of 3 and a point-of-contact cluster of 3, with 2 sharing a contact email. These facts are consistent with filing records whose identifying details do not line up across the registry and USCIS sources, and with contact details shared across more than one employer record. The average certified wage is $61,776 against an average prevailing wage of $45,022.51, which lowered the score. The first thing to verify is whether the FEIN on these filings matches the FEIN the registry lists for this entity name. One plausible innocent explanation is that this is a component of a public university system that files under a system-level or differently named entity, so the FEIN and name would not match across sources. A single institutional contact could also account for the shared contact details.\n\nPut it simply: the Texas registry returned a FEIN that does not match for this employer and the USCIS hub does not list it, so a person should check whether those records refer to the same entity.",
+  "model": "claude-sonnet-5-5",
+  "key": "UNIVERSITY OF NORTH TEXAS HEALTH SCIENCE CENTER FORT WORTH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 455,
+    "output_tokens": 1815,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

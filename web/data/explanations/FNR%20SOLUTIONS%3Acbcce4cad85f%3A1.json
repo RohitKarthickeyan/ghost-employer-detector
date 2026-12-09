@@ -1,0 +1,11 @@
+{
+  "text": "The employer's records place it in a point-of-contact group of 4 employers, an address group of 4, a phone group of 3 and a representation group of 6. Its 16 certified filings span 13 job titles, 6 occupation codes and 5 worksite states. The average offered wage is $107,735.86 against an average prevailing wage of $107,399.49. The conversion ratio is 0.45, and 9 petitions were adjudicated, all 9 matched. These figures are consistent with one contact, address and phone appearing across a small set of employers' filings, with offered pay sitting almost exactly at the benchmark. First, call the contact number on the certified filings and ask which employers that contact handles and in what role. The most plausible innocent explanation is that the contact is an outside immigration law firm, payroll agent or HR consultancy that lists its own details for several clients, which would also fit the representation group of 6. Pay at the prevailing level is also common when an employer simply offers the legal minimum for a role.\n\nPut it simply: this employer's filings share a contact person, address and phone number with small groups of other employers, and its average pay is almost identical to the government benchmark, so a person should check for an ordinary explanation.",
+  "model": "claude-sonnet-5-5",
+  "key": "FNR SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 467,
+    "output_tokens": 1353,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

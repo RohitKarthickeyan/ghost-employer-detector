@@ -1,0 +1,11 @@
+{
+  "text": "RedShift Technologies LLC holds 21 certified filings across six worksite states, all under a single occupation code with six distinct job titles, and it shares an address with two other employers in a reviewable group of three. The group is small, so its size is not the point; the pairing of that shared address with the spread across six states is what the rule flagged. Only 4 petitions are adjudicated and matched, a conversion ratio of about 0.17, against a broader adjudicated count of 14, and the average wage of $89,657.86 sits near the average prevailing wage of $88,810.90. These figures are consistent with one narrow occupation being certified across many states from an address held in common with other employers, with few matched petitions behind the certified positions. The first thing to verify is the street address: look it up in a browser to see whether it is a multi-tenant office building or a shared-office suite. The most plausible innocent explanation is a technology consulting firm placing staff at client sites in six states while using a shared or serviced office as its base, with the low ratio reflecting petitions still pending; the Texas registry did not return usable evidence, so nothing can be inferred from it.\n\nPut it simply: RedShift Technologies holds 21 certified filings across six states and shares an address with two other employers, which is worth a human check, and the records alone do not show that anything is wrong.",
+  "model": "claude-sonnet-5-5",
+  "key": "REDSHIFT TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1950,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

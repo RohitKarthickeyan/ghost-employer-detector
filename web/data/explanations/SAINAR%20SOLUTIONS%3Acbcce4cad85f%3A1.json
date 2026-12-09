@@ -1,0 +1,11 @@
+{
+  "text": "Sainar Solutions Inc of Frisco holds 64 certified filings with an average annual wage of $108,961.33 against an average prevailing wage of $108,957.19, which are nearly identical. Those filings list worksites in 11 states but only 5 distinct job titles and 2 occupation codes, and the record also shows 17 employers sharing its representation and 5 employers in its address cluster. The scoring rules also flagged template filings, though no figure for that rule is among the fields provided. This combination is consistent with a set of standardized filings placed across many states, with wages recorded at the prevailing level and filing arrangements shared with other employers. The first thing to verify is the shared Frisco address: look it up on a map or business listing and see whether it is a multi-tenant office or suite. A plausible innocent explanation is an IT consulting firm placing staff at client sites in several states, using a common immigration law firm and a shared office building, with wages set at the prevailing level as a routine practice. The Texas registry did not return usable evidence for this employer, so it adds nothing either way.\n\nPut it simply: Sainar Solutions' 64 certified filings list wages almost exactly equal to the government's prevailing wage figure, span 11 states, and share an address cluster of 5 employers and a representation cluster of 17, which is worth a human look.",
+  "model": "claude-sonnet-5-5",
+  "key": "SAINAR SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1677,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Records for IOTICS CORPORATION LLC in Plano show a shared point-of-contact cluster of 3 employers, an address cluster of 4, and a representation cluster of 18, within a linked group of 5 employers that the system marked reviewable. Its 24 certified filings use one occupation code across 7 job titles and 6 worksite states, and the template-filings rule also fired, though no figure for it is among the fields given. Taken together, this is consistent with filings prepared through a common arrangement and applied across several locations. The average offered wage is $110,292 against an average prevailing wage of $108,970, and the registry returned a confirmed FEIN with active status. First, look up the shared point-of-contact name on the public labor condition application disclosure data and check whether that person appears as an attorney or filing agent. The most plausible innocent explanation is that the shared contact and representation reflect a single outside immigration law firm or filing service handling several unrelated clients, with the six states reflecting client-site or remote roles in one technical occupation.\n\nPut it simply: this company's certified filings share an address grouping, a filing representative group, and a contact person with other employers, which is a reason for a person to check the records and not a conclusion about the company.",
+  "model": "claude-sonnet-5-5",
+  "key": "IOTICS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 462,
+    "output_tokens": 1694,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Capital Soft Tech INC sits in a group of 14 employers that share one point-of-contact person, and in a separate group of 7 employers that share an address. Its 22 certified filings use a single occupation code, 4 job titles and 5 worksite states, with average wage and average prevailing wage both at 97,605. These figures are consistent with templated filings prepared centrally and spread across several locations, with the same contact person appearing on other employers' filings. The first thing to verify is who the shared contact person is, by looking up the name on the filings and calling to confirm whether they are an outside preparer or a person at this company. The most plausible innocent explanation is that the contact is a third-party filing, payroll or HR service acting for many clients, and the shared address is a multi-tenant building. That would also fit the registry showing an active entity with a confirmed FEIN.\n\nPut it simply: the records tie this employer to one contact person shared with a group of 14 employers and to an address shared with 7, which is worth a phone call to explain.",
+  "model": "claude-sonnet-5-5",
+  "key": "CAPITAL SOFT TECH:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 465,
+    "output_tokens": 2048,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

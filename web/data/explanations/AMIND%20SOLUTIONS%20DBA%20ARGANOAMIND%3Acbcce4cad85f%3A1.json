@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, but it lists the entity status as NOT REGISTERED, right to transact as NOT ESTABLISHED, and zero officers on record. The employer holds 1 certified filing, and its point of contact appears in a cluster of 7 employers (6 by email), with 4 sharing its address. These figures are consistent with a registry status that does not match the employer's filing activity, alongside contact details reused across several filers. The filing's average wage and prevailing wage are both $165,547, and the conversion ratio is undefined because no aligned positions exist. First, search the Texas Secretary of State business records by the FEIN and by both the \"aMind Solutions\" and \"ArganoaMind\" names, and confirm the current status and any listed officers. The most plausible innocent explanation is that the registration sits under a different legal name or a successor entity after a conversion, merger or re-registration, and that the shared contact is an outside filing agent or law firm serving several clients.\n\nPut it simply: the state registry's record for this company shows it as not registered with no officers listed, and the contact person on its filing also appears on filings tied to a group of 7 employers.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMIND SOLUTIONS DBA ARGANOAMIND:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 456,
+    "output_tokens": 1242,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

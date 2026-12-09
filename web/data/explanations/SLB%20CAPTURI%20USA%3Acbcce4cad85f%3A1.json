@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence for SLB Capturi USA LLC: the entity is listed as ACTIVE with a confirmed FEIN, yet its right to transact is recorded as NOT ESTABLISHED. Separately, its filings share a point of contact (name and email) with a group of 9 employers, a phone number with a group of 7, and an address with a group of 6. The employer holds 5 certified filings with 3 distinct job titles, 3 occupation codes and one worksite state, at an average wage of $128,726 against an average prevailing wage of $116,375.80. Those figures are consistent with a registry record that does not match the filing history and with contact details reused across several employers, though the wage figures show nothing out of line. The first thing to verify is the entity's current standing on the Texas Secretary of State or Comptroller lookup, to confirm whether \"right to transact\" still reads as not established. The most plausible innocent explanation is that a common outside law firm or corporate service is listed as the contact and representative on filings for several employers, and the registry status may reflect a lapse or a delayed update.\n\nPut it simply: the Texas registry lists this company as active but does not establish its right to transact business, and its filings share a contact person with a group of 9 employers.",
+  "model": "claude-sonnet-5-5",
+  "key": "SLB CAPTURI USA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 472,
+    "output_tokens": 1369,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

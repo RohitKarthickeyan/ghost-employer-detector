@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence for this employer, and its outcome was recorded as a FEIN mismatch, while the employer holds 22 certified filings and does not appear in the USCIS hub data. Those records are consistent with identifying details that do not reconcile across government sources, alongside an address cluster of 3, a phone cluster of 5, and 16 job titles across 6 occupation codes in 3 worksite states. The reported average wage is $149,903 against an average prevailing wage of $122,975, and no adjudicated petitions are recorded, so the conversion ratio is undefined because there were no aligned positions. The first thing to verify is whether the FEIN on the certified filings matches the FEIN the registry holds for the entity name, which a person can check with a registry lookup. The most plausible innocent explanation is that the filings were made under a related or parent entity with a different FEIN than the registry record, and that shared addresses and phone lines reflect affiliated offices of one corporate group.\n\nPut it simply: the registry's result for this employer was recorded as a tax ID mismatch and the employer does not appear in the USCIS hub data, so a person should confirm which legal entity the 22 certified filings name.",
+  "model": "claude-sonnet-5-5",
+  "key": "TOYOTA MOTOR NORTH AMERICA TMNA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 2047,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry search for SOAP Engineering LLC returned no result and was marked usable, with no entity status or officer count on record. The employer also sits in a reviewable group of 4, with 5 employers at its address and clusters of 2 on phone, contact person and contact email. Its representation cluster is 3. Its 11 certified filings cover 6 job titles and 7 occupation codes in a single state, and the average offered wage and average prevailing wage are both $95,046. This is consistent with an employer whose filed name does not match a registry record, and whose contact details overlap with other employers' filings. The first check is to search the Texas Secretary of State business database by the filed name and obvious variants, and see whether any entity appears. The most plausible innocent explanation is that the company is registered under a slightly different legal name, or that a shared office suite and a common filing agent or consultant account for the overlapping address and contact details.\n\nPut it simply: the state registry search found no record under the name this employer filed, and a few other employers share its address and contact details, so someone should confirm what name it is registered under.",
+  "model": "claude-sonnet-5-5",
+  "key": "SOAP ENGINEERING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1752,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

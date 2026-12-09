@@ -1,0 +1,11 @@
+{
+  "text": "Five employers share this employer's address, five share its phone number, and five share its point of contact by both person and email, with the linked group also totaling five. The Texas registry returned usable evidence confirming the FEIN, but lists the entity status as NOT REGISTERED while the right to transact reads ACTIVE. Xcenda LLC holds 1 certified filing, with one job title, one occupation code and one worksite state, at an average wage of $125,660 against a prevailing wage of $75,026. These figures are consistent with an employer whose contact details overlap with other employers on three separate attributes and whose registry fields disagree with each other. A reviewer should first look up Xcenda LLC in the Texas Secretary of State or Comptroller records and confirm which status is current. The most plausible innocent explanation is a group of related entities that share offices, a phone line and an administrative or outside contact, with the registry label reflecting a name or entity-type difference rather than a gap in registration.\n\nPut it simply: Texas records show Xcenda LLC's status as \"not registered\" while also showing an active right to transact, and five employers share its address, phone number and contact, so a person should check which record is correct.",
+  "model": "claude-sonnet-5-5",
+  "key": "XCENDA:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "The point of contact on this employer's filing is shared across a group of 9 employers, and the Texas registry returned usable evidence listing the entity as NOT REGISTERED with its right to transact FORFEITED, against a confirmed FEIN. The employer holds 1 certified filing, with one job title, one occupation code and one worksite state, so the dispersion fields add nothing unusual. The wage pair is also level, with an average of $86,965 against a prevailing figure of $86,965. The registry standing and the widely shared contact are consistent with records that disagree about whether this entity is in good standing while its contact appears across several other employers. The first thing to verify is the entity's current status on the Texas Comptroller or Secretary of State website, to see whether the forfeiture is still in effect or has been cured since the filing. The most plausible innocent explanation is that the shared contact is an outside law firm or filing agent serving several clients, and the forfeiture is a separate, curable lapse such as missed franchise tax reporting.\n\nPut it simply: Texas records list this company as not registered with its right to transact forfeited, and the contact named on its filing is shared by a group of 9 employers, so a person should check why.",
+  "model": "claude-sonnet-5-5",
+  "key": "ZODIAC SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 2023,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

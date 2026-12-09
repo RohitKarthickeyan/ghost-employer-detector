@@ -1,0 +1,11 @@
+{
+  "text": "Triumph IT Inc of Irving holds 41 certified filings and sits in groups sharing a point of contact (9), a phone number (8) and an address (5), all inside one linked component of 8 employers. Its average wage is 103,410 against an average prevailing wage of 100,091, which are near equal, and the Texas registry did not return usable evidence. Three separate contact attributes overlapping, alongside 16 distinct job titles under one occupation code across 10 worksite states, is consistent with several employers' filings routing through the same contact details. First, call the shared phone number listed on the filings and ask which businesses it answers for and in what role. The most plausible innocent explanation is a common filing agent, law firm or IT consulting back-office that lists its own contact details for multiple clients, with the 10 states reflecting ordinary client-site placements.\n\nPut it simply: this employer's filings share contact details with other employers, in groups of up to nine, and a person should check why.",
+  "model": "claude-sonnet-5-5",
+  "key": "TRIUMPH IT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 458,
+    "output_tokens": 2060,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

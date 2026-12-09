@@ -1,0 +1,11 @@
+{
+  "text": "CIS Technologies Inc of Plano shares a point of contact with 6 employers and a phone number with 5, and it sits in an address cluster of 11 that forms one reviewable component. Its 52 certified filings cover 12 worksite states, 4 occupation codes and 14 job titles, and the average certified wage is about $102,878 against an average prevailing wage of about $102,490. That combination of overlapping contact details, wide geographic spread and wages at the prevailing level, together with a template-filings flag, is consistent with filings being administered from common contact details across a linked group. A person should first look up the shared point of contact on the filings and see whether it belongs to a law firm or filing agent, or to an individual tied to the employers. The most plausible innocent explanation is that this contact is an outside immigration firm or HR vendor serving many clients, and that the shared address is a multi-tenant office building. The Texas registry did not return usable evidence for this employer, so nothing is inferred from that.\n\nPut it simply: this employer's filings list the same contact details as several other employers and show certified wages nearly equal to the prevailing wage, which is a reason for a person to check the records and not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "CIS TECHNOLOGIES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 471,
+    "output_tokens": 1974,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

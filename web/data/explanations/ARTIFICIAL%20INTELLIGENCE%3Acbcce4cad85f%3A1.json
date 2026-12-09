@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 56 certified filings spread across 46 distinct job titles, 9 occupation codes and 18 worksite states, and it appears in an address cluster of 13 and a phone cluster of 3. That combination is consistent with a wide filing footprint tied to contact details that also appear on other employers' records, with average wage and average prevailing wage both at 84,062.04. The employer does not appear in the USCIS hub data, so its conversion ratio is undefined, and the Texas registry did not return usable evidence, so neither point supports an inference. The first check is to look up the Duncanville address in a browser and see whether it is a multi-tenant office or business center. The most plausible innocent explanation is a consulting or staffing arrangement placing workers at client sites in many states, using a shared office address and phone line, which would account for the title and state spread and the shared contact details.\n\nPut it simply: this employer's certified filings list 46 job titles across 18 states, its address and phone number also appear on other employers' records, and it does not appear in the USCIS hub data, so a person should check the address.",
+  "model": "claude-sonnet-5-5",
+  "key": "ARTIFICIAL INTELLIGENCE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 498,
+    "output_tokens": 1807,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

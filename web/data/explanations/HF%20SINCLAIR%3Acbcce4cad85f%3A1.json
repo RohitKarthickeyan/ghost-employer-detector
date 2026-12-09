@@ -1,0 +1,11 @@
+{
+  "text": "The strongest link is the point of contact: 6 employers share one point of contact, with the same named person and the same email, and the linked component also holds 6 employers. Separately, 5 employers share this address and 5 share this phone number, and 17 share the same representation. The filings carry an average annual wage of about $140,828 against an average prevailing wage of about $138,625, which are near equal. The pattern is consistent with one person or office handling filings for a linked group of employers, joined by contact, address and phone together rather than by a shared building alone. The first check is to look up the shared address and phone in the Texas registry or a web search and see whether the other employers in the group are named as affiliates or subsidiaries of HF Sinclair. The most plausible innocent explanation is a large corporate family, where related entities use one headquarters address, one switchboard and one in-house or outside immigration contact. That would be consistent with the Texas registry returning a confirmed FEIN, an ACTIVE status and an ACTIVE right to transact. The 12 adjudicated petitions and the 0.8 conversion ratio are separate counts and are not tied to each other.\n\nPut it simply: state and federal records link this employer to a small group of others through a shared contact person, address and phone number, and a person should check whether those are related corporate entities.",
+  "model": "claude-sonnet-5-5",
+  "key": "HF SINCLAIR:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 470,
+    "output_tokens": 1366,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

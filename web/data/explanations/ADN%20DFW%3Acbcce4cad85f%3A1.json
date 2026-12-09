@@ -1,0 +1,11 @@
+{
+  "text": "ADN DFW LLC, a Houston employer in NAICS sector 51, holds 3 certified filings, and the registry confirmed its FEIN with an ACTIVE entity status, an ACTIVE right to transact and one listed officer. The record also triggers a rule for formation within 18 months of its first filing, and it sits in an address cluster of 3 employers and a representation cluster of 11. Those 11 also form one connected component that is flagged reviewable and contains adjudicated activity. The three filings carry 3 distinct job titles and 3 occupation codes across 2 worksite states, and the average annual wage of $51,431.67 equals the average prevailing wage of $51,431.67. Of the 2 adjudicated petitions, both matched, giving a conversion ratio of 0.67. This is consistent with a recently registered entity linked to other employers through a shared address and shared representation. To check first, look up the entity on the Texas Secretary of State site and compare its registered address and formation date with the address on the filings. The simplest innocent explanation is that this is a young information-sector business that filed soon after forming, at a multi-tenant office address, using a representative who also serves many small clients.\n\nPut it simply: this employer's Texas registration is recent relative to its first filing and it is grouped with 2 other employers by address and 10 others by representation, which warrants a check but is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "ADN DFW:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 450,
+    "output_tokens": 1584,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

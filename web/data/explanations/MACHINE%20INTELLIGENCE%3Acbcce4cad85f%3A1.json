@@ -1,0 +1,11 @@
+{
+  "text": "This employer holds 51 certified filings but does not appear in the USCIS hub data, with 0 adjudicated petitions and an undefined conversion ratio because there were no aligned positions to divide by. The extreme-burst filing rule also fired, though no figure for it is among the fields I was given. The records show 17 employers grouped at one address, 3 sharing a phone, and 3 sharing a point of contact, so the address overlap coincides with shared contact details. The filings span 26 job titles, 8 occupation codes and 4 worksite states, and the average wage and average prevailing wage are identical at $85,756.71. Together these are consistent with filings that overlap on address and contact details without a matching record in the USCIS hub. The Texas registry did not return usable evidence for this employer, so I draw no inference from it. First, search the name on the shared point of contact in a browser to see whether it belongs to a law firm or filing service. A plausible innocent explanation is that one immigration firm or consultancy prepared filings for several clients from a shared office building, which would account for the common contact, phone and address.\n\nPut it simply: Government records show this employer sharing an address, phone and contact person with other employers and no record of it in the federal hub data, which alone does not show wrongdoing but is worth a human look.",
+  "model": "claude-sonnet-5-5",
+  "key": "MACHINE INTELLIGENCE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 505,
+    "output_tokens": 1706,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

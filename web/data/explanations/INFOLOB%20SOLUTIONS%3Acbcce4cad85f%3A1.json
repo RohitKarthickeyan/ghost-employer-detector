@@ -1,0 +1,11 @@
+{
+  "text": "Four separate records link INFOLOB SOLUTIONS INC to other employers: an address cluster of 6, a point-of-contact cluster of 4, a phone cluster of 3, and a reviewable connected group of 5 employers. The Texas registry search also returned no result for the name, and the registry did return usable evidence in this case. These links matter because three different contact details overlap at once, not because of the group size. That is consistent with several employers' filings being routed through the same contact information, and with a registry name that does not match the filing name. The employer holds 6 certified filings, with 6 job titles, 4 occupation codes and 2 worksite states, and the average wage and the average prevailing wage are both 78,617. The first thing to check is the Texas Secretary of State business search, looking up the exact filed name and the Irving address to see whether any entity appears under a different name. The most plausible innocent explanation is that the employer is registered under a different legal or assumed name, and that the shared address, phone and contact reflect a common office suite or a shared immigration preparer.\n\nPut it simply: the state business registry search returned no match for this employer's name, and its address, phone number and point of contact each also appear in records for other employers.",
+  "model": "claude-sonnet-5-5",
+  "key": "INFOLOB SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 438,
+    "output_tokens": 1266,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

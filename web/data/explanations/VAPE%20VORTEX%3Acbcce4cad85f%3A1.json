@@ -1,0 +1,11 @@
+{
+  "text": "Vape Vortex LLC of Texarkana holds one certified filing, and it sits in a phone cluster of three employers and a linked group of three in which no petitions are recorded as adjudicated, with none for this employer. The Texas registry shows no officers on record, and its formation date falls within 18 months of the first filing. The registry did return usable evidence: the FEIN is confirmed, and both entity status and right to transact are ACTIVE. The conversion ratio is undefined because there were no aligned positions to divide by. The filing lists one job title, one occupation code and one worksite state, with an average wage of $56,500 against an average prevailing wage of $56,202. These figures are consistent with a recently formed entity whose paperwork connects it to other employers through a shared phone number but has not produced adjudicated petitions anywhere in that group. The first thing to verify is the shared phone number: call it and ask which businesses it answers for. The most plausible innocent explanation is a new Texarkana retailer using a common bookkeeper, preparer or registered-agent line, with a single recent filing not yet adjudicated and a registry entry that simply lists no officers.\n\nPut it simply: this one-filing Texarkana company has no officers listed in the Texas registry, shares a phone number with two other employers, and no adjudicated petitions appear in its linked group of three, which is a reason to check, not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "VAPE VORTEX:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 454,
+    "output_tokens": 1637,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

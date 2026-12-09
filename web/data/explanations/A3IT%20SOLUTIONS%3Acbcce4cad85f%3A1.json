@@ -1,0 +1,11 @@
+{
+  "text": "A3IT Solutions Inc of Houston holds 10 certified filings, and the extreme filing-burst rule fired on them, though no count or date range for that burst is among the fields I was given. The average offered wage and the average prevailing wage are both $95,913. This is consistent with filings submitted in a concentrated period, at pay set exactly at the government benchmark, using a common template. The first thing to verify is the certification dates of the 10 filings in the Department of Labor public disclosure data, to see whether they fall in one short window. The most plausible innocent explanation is a single hiring cycle or project, since the filings span only 4 job titles, 2 occupational codes and 1 worksite state, and paying exactly the prevailing wage is routine. The Texas registry did not return usable evidence for this employer, and that supports no inference either way.\n\nPut it simply: this employer's 10 certified filings were flagged for bunching together in time and for listing pay equal to the government benchmark of $95,913, which is a reason for a person to look and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "A3IT SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 435,
+    "output_tokens": 1517,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

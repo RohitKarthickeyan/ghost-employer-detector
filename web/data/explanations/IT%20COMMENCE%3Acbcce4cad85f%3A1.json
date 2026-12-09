@@ -1,0 +1,11 @@
+{
+  "text": "This employer's certified filings list a point of contact shared by a group of 4 employers, and the address cluster has 3 employers. It sits in a linked group of 8, and its 25 certified filings span 6 worksite states, 8 distinct job titles and 4 occupation codes. Its conversion ratio is 0.18, with 3 adjudicated matches, and 8 adjudicated petitions appear in the broader count. The average annual wage is $85,084.52 against an average prevailing wage of $84,468.92. Taken together, these figures are consistent with one contact person and a small set of addresses linking several employers whose certified positions are spread across many states. The first thing to verify is the Texas Secretary of State public search: look up this employer's name and see whether a record exists under a variant or different legal name, because the registry search returned no result. One plausible innocent explanation is that this is an IT consulting firm using a common outside filing agent or law firm as its contact, with a shared office address, and placing consultants at client sites in several states, which would also explain the spread of states and job titles. Rule that out first.\n\nPut it simply: The same contact person appears on records for 4 employers and an address is shared within a group of 3, and this employer's 25 certified filings cover 6 states, which is worth a human check but does not show wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "IT COMMENCE:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 461,
+    "output_tokens": 1659,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Rensoft Inc, a Dallas employer in sector 54, holds 29 certified filings, and the extreme filing-burst rule fired on them, though no burst figure was among the fields I was given. Its average offered wage and average prevailing wage are identical at $98,535.45, and the template-filings rule also fired. These figures are consistent with certifications submitted close together in time, using repeated wording, with pay set exactly at the legal wage floor. Dispersion is narrow, with 7 job titles across 2 occupation codes in one worksite state, and the registry did not return usable evidence, so it adds nothing either way. The first thing to verify is the certification dates of the 29 filings in the Department of Labor public disclosure data, to see how tightly they cluster. The most plausible innocent explanation is a single project or annual hiring cycle at a Dallas professional-services firm, where similar roles are filed together with shared wording and pay is set at the prevailing wage.\n\nPut it simply: this employer's 29 certified filings show an extreme burst flag and average offered pay exactly equal to the average required wage, about $98,535, which warrants a human look and is not a finding of wrongdoing.",
+  "model": "claude-sonnet-5-5",
+  "key": "RENSOFT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 1372,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "TechLance Solutions Inc, a Houston employer with 6 certified filings, had a usable Texas registry search that returned no matching record (outcome: no_search_result), and its records also overlap with others on three contact points: an address cluster of 8, a phone cluster of 4, and a point-of-contact cluster of 5 (2 sharing an email, 5 sharing a named person). Those shared attributes sit inside a linked group of 24 employers, which is notable because the address, phone and contact overlaps all appear together rather than the group simply being large. The figures are consistent with an employer whose registry presence cannot be matched and whose contact details are shared with several other filers. The filings span 4 job titles under a single occupation code in 2 worksite states, and the average wage and average prevailing wage are identical at 106,222.17. First, search the Texas Secretary of State public business lookup for this exact name and note whether any entity appears under a similar name or a different address. The most plausible innocent explanation is that the employer is registered under a different legal or assumed name than the one on its filings, while sharing an office suite, phone line, and a filing agent or law firm contact with unrelated clients. That would produce these overlaps without any inconsistency in the underlying records.\n\nPut it simply: the Texas registry search returned no matching record for this employer, and its address, phone number and contact person each also appear on other employers' records, which is a reason for a person to check, not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "TECHLANCE SOLUTIONS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 434,
+    "output_tokens": 1351,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

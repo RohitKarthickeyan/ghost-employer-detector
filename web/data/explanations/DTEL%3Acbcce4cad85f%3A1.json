@@ -1,0 +1,11 @@
+{
+  "text": "DTEL CORP of Richardson holds 16 certified filings and sits in a representation cluster of 14 employers. Its average offered wage and average prevailing wage are the same figure, $107,634.63, and all 16 filings show one job title and one occupation code across two worksite states. These figures are consistent with highly uniform, templated filings handled by a common representative, with wages set exactly at the benchmark and little variation between filings. Also on the record are 13 adjudicated petitions, all matched, giving a conversion ratio of 0.8125, and a high-volume filing burst that carries no figure in the fields provided. The first thing to verify is the public Department of Labor disclosure data for these 16 filings: confirm the job title, the two worksite states, and the representative named on each. The most plausible innocent explanation is a small firm that sponsors one role, such as a single technical position, through an immigration law firm with many clients and standard forms, so identical titles, wages and representation would be routine. The Texas registry did not return usable evidence for this employer, so nothing can be drawn from it either way.\n\nPut it simply: DTEL CORP's 16 certified filings list one job title at an average wage equal to the government benchmark, and it shares a filing representative grouping with other employers, which is worth a human check but proves nothing by itself.",
+  "model": "claude-sonnet-5-5",
+  "key": "DTEL:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 445,
+    "output_tokens": 1680,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

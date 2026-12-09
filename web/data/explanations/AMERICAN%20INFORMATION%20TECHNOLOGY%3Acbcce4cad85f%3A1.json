@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming the FEIN, and it lists this employer as INACTIVE with its right to transact shown as \"franchise tax involuntarily ended,\" while the employer holds 5 certified filings. Its records also fall in a representation grouping of 18 employers, an address grouping of 3, and a point-of-contact grouping of 3.\n\nThose figures are consistent with federal filings being certified for an entity the state lists as inactive, with the same address and contact details recurring across a small set of employers. The filings show one job title and one occupation code across 3 worksite states, and the average wage and average prevailing wage are both 102,764.48. Four petitions were adjudicated, none matched to the certified positions, so the conversion ratio is undefined.\n\nFirst, check the entity's current standing on the Texas Comptroller's franchise tax account lookup to see whether the status is still involuntarily ended. The most plausible innocent explanation is that the franchise tax issue was cured or the entity reinstated after the registry data was captured. The shared contact and address could also reflect a common filing agent or a shared office.\n\nPut it simply: The state registry lists this employer as inactive with its franchise tax involuntarily ended, yet it holds 5 certified filings and appears in groups of employers that share an address, a contact, or representation.",
+  "model": "claude-sonnet-5-5",
+  "key": "AMERICAN INFORMATION TECHNOLOGY:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 479,
+    "output_tokens": 1539,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

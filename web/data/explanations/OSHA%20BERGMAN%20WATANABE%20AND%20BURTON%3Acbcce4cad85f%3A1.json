@@ -1,0 +1,11 @@
+{
+  "text": "The registry returned usable evidence with a confirmed FEIN, but it lists the entity status as NOT REGISTERED while the right to transact shows ACTIVE, and it records 0 officers. The employer holds 2 certified filings, shares a representation grouping with 10 employers and an address with 3, and sits in a 4-employer component where the zero-adjudicated rule fired. Both filings share one job title, one occupation code and one worksite state, with an average offered wage of 90,385 against an average prevailing wage of 67,257. The adjudicated count is 1, none of it matched, so the conversion ratio is undefined rather than zero. These figures are consistent with registry records that contradict each other about the entity's standing, alongside a thin petition history that cannot be lined up with its certified positions. A reviewer should first look up the exact legal name and FEIN in the Texas Secretary of State and Comptroller search and see whether the registered name or entity type differs from the name on the filings. The most plausible innocent explanation is a name or entity-type mismatch, such as a registered LLP listed under a variant name, which would explain the NOT REGISTERED label and the missing officers without any problem with the entity itself.\n\nPut it simply: The state's records for this employer disagree with each other about its registration status, and a person should check which record is right.",
+  "model": "claude-sonnet-5-5",
+  "key": "OSHA BERGMAN WATANABE AND BURTON:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 463,
+    "output_tokens": 1902,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

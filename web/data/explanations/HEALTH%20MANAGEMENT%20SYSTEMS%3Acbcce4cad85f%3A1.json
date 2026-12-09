@@ -1,0 +1,11 @@
+{
+  "text": "The employer sits in a representation cluster of 16 employers, a shared point-of-contact cluster of 3 and an address cluster of 3, and it does not appear in the USCIS hub. Its 89 certified filings span 39 job titles, 11 occupation codes and 13 worksite states, with an average wage of $233,447.50 against an average prevailing wage of $112,792.44. These figures are consistent with an employer whose paperwork is linked to others through shared contacts and representation, while the federal records show no matching petition activity (adjudicated counts are 0 and the conversion ratio is undefined, not zero). The first thing to verify is whether the USCIS H-1B Employer Data Hub lists filings under a variant or parent-company name for Health Management Systems, Inc. A plausible innocent explanation is that this large Irving company files through an outside law firm and a shared contact used for several clients, and that its petitions are filed under a different legal name, which would account for the missing hub match. The Texas registry confirmed its FEIN and shows it ACTIVE with an ACTIVE right to transact.\n\nPut it simply: this employer holds 89 certified filings but does not appear in the USCIS hub records, and it shares contact and representation details with other employers, so a person should check whether the records line up.",
+  "model": "claude-sonnet-5-5",
+  "key": "HEALTH MANAGEMENT SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 468,
+    "output_tokens": 2233,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "Caterpillar Inc. in Irving holds 1,043 certified filings, and its records share one point of contact, with the same named person and email, among 4 employers. Phone is shared by 4 employers, address by 3, and representation by 12.\n\nThose filings carry 329 distinct job titles across 27 occupation codes and 23 worksite states, and the average offered wage of $124,865 sits near the average prevailing wage of $113,763.\n\nTogether these figures are consistent with filings for several employers being routed through the same contact channels, within a linked group of 6 employers that is marked reviewable.\n\nThe first thing to verify is the shared phone number on the filings: call it and ask which employers' immigration filings that line handles.\n\nThe most plausible innocent explanation is that Caterpillar's related entities use one central corporate immigration office and one outside law firm, which would produce shared contacts and representation. The registry returned usable evidence here, with the FEIN confirmed and the entity status active.\n\nPut it simply: several employers' filings list the same contact person, email and phone as this employer, and that overlap alone does not show anything improper.",
+  "model": "claude-sonnet-5-5",
+  "key": "CATERPILLAR:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 485,
+    "output_tokens": 1586,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

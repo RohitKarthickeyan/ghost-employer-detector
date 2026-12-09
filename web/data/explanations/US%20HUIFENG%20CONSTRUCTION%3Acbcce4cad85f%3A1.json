@@ -1,0 +1,11 @@
+{
+  "text": "The most unusual figure is a representation cluster of 24 employers, a grouping this employer falls into alongside an address cluster of 4 and a two-employer connected component marked reviewable. The Texas registry returned usable evidence: the FEIN is confirmed, the entity and its right to transact are both ACTIVE, and it lists 0 officers. The score also records a registration date within 18 months of the first filing, and the employer holds 7 certified filings across 7 job titles and 6 occupation codes in 1 worksite state. Average offered and prevailing annual wages are identical, at about $97,894 each, and all 7 adjudicated petitions are matched. These figures are consistent with an employer whose registry listing is thin and whose address and filing representative overlap with other employers' records. The first thing to verify is the entity's Texas Secretary of State filing, to see whether any officer, director or manager is named anywhere on it. The most plausible innocent explanation is a recently registered small construction business that used a common filing representative and a shared office address in Plano, with a registry record that simply names no individuals. That would need to be ruled out.\n\nPut it simply: this Plano construction employer's Texas registry entry lists no officers, and its address and filing representative are each shared with other employers, so a person should check whether those records fit together.",
+  "model": "claude-sonnet-5-5",
+  "key": "US HUIFENG CONSTRUCTION:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 464,
+    "output_tokens": 1359,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

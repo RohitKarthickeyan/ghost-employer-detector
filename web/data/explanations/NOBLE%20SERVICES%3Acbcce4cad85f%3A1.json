@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence confirming this employer's FEIN, yet lists Noble Services Company, LLC as NOT REGISTERED with right to transact NOT ESTABLISHED, while the employer holds 5 certified filings. Nine employers share its representation, three share its address, and it sits in a connected group of 10 employers that the system marked reviewable. Its average wage is 136,083.80 and its average prevailing wage is 136,052.80, which are nearly equal, across 5 job titles and 5 occupation codes in one worksite state. These figures are consistent with a registry status that does not match the certified filings, alongside shared representation and address links to other employers. The first thing to verify is the entity's current status on the Texas Secretary of State or Comptroller lookup, searching by the confirmed FEIN as well as the name. The most plausible innocent explanation is that the entity re-registered, changed its name, or lapsed administratively and was reinstated, so the registry entry may describe a different or earlier record than the one that filed. Sharing a representative with other employers could also be ordinary.\n\nPut it simply: the state registry shows this employer as not registered and without an established right to transact in Texas, even though it holds 5 certified filings, and that mismatch needs a person to check it.",
+  "model": "claude-sonnet-5-5",
+  "key": "NOBLE SERVICES:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 441,
+    "output_tokens": 1639,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

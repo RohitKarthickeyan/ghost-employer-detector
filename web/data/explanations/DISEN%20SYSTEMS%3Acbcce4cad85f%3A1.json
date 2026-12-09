@@ -1,0 +1,11 @@
+{
+  "text": "DISEN SYSTEMS holds 12 certified filings, and it sits in a group of 11 employers that share the same representation and a group of 6 that share an address. Only 1 adjudicated petition was matched to its certified positions, a conversion ratio of 0.083. Those 12 filings span 10 job titles, 5 occupation codes and 6 worksite states, and the average wage of $102,283 sits close to the average prevailing wage of $101,415. These figures are consistent with certified positions spread across many locations while few were matched to adjudicated petitions, alongside shared address and representation links to other employers. The first thing to verify is the Dallas address on file: a quick map or listing search will show whether it is a multi-tenant suite or serviced office. The most plausible innocent explanation is an IT or professional-services consultancy (NAICS 54) that places consultants at client sites in several states, uses shared office space and a common immigration law firm, and has simply not yet filed petitions for many certified positions. The Texas registry did not return usable evidence for this employer, so it adds nothing either way.\n\nPut it simply: this Dallas employer shares an address and legal representation with other employers, and only 1 adjudicated petition was matched to its certified positions, which is a reason for a person to check the records and not a conclusion.",
+  "model": "claude-sonnet-5-5",
+  "key": "DISEN SYSTEMS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 456,
+    "output_tokens": 1473,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

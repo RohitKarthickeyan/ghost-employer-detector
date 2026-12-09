@@ -1,0 +1,11 @@
+{
+  "text": "Texas registry records show Mach 1 Design Inc. as INACTIVE, with right to transact listed as FRANCHISE TAX ENDED and zero officers on record, while the employer holds 1 certified filing. That filing has one adjudicated petition matched to it, a conversion ratio of 1, one job title, one occupation code and one worksite state. The employer also shares its address with 3 employers, and the same representation with 5 employers, forming a connected group of 5 that is marked reviewable. These figures are consistent with an entity whose state registration lapsed while federal paperwork continued under shared addresses and representation. The wage pair is not itself unusual: average wage and average prevailing wage are both 42,203. First, look up Mach 1 Design Inc. on the Texas Comptroller's franchise tax account status page to see the stated reason and date for the ended status. The most plausible innocent explanation is that a small Dallas design firm simply let its franchise tax account lapse or closed after the certification, and the shared address and representation reflect a common office suite or a common filing agent. The empty officer field may also just reflect how its registry filings were made.\n\nPut it simply: Texas records list this company as inactive with its franchise tax ended and no officers, while federal records show one certified filing for it, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "MACH 1 DESIGN:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 448,
+    "output_tokens": 1319,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

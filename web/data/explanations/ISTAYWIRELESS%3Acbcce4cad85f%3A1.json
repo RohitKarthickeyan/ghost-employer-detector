@@ -1,0 +1,11 @@
+{
+  "text": "IStayWireless, LLC. of Stafford holds 2 certified filings, and 8 employers share its point of contact, with 8 sharing the contact email and 3 sharing the named contact person. The Texas registry returned usable evidence, but its search under this name found no result, and the entity status and right-to-transact fields are blank. The employer also falls in a group of 5 linked employers, with 5 sharing a representation link, 3 sharing an address and 2 sharing a phone. This is consistent with a registration gap alongside contact and representation details that overlap with other employers, though the 2 filings show 2 job titles, 1 occupation code and 1 worksite state. The listed average wage is $71,042.50 against an average prevailing wage of $66,778.50. First, search the Texas registry by this exact name, spelling variants and the Stafford address to see whether a record exists under a different legal name. The most plausible innocent explanation is that the business is registered under a different legal or assumed name, and that the shared contact is a filing agent or law firm handling several unrelated clients.\n\nPut it simply: A search of the Texas business registry under this employer's name returned no result, and its filings list a contact point that 8 employers share, so a person should check whether the records can be reconciled.",
+  "model": "claude-sonnet-5-5",
+  "key": "ISTAYWIRELESS:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 429,
+    "output_tokens": 1511,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

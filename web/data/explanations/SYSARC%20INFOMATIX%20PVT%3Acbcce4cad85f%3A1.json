@@ -1,0 +1,11 @@
+{
+  "text": "The Texas registry returned usable evidence matched on the employer's FEIN, showing entity status NOT REGISTERED and right to transact FORFEITED, while the employer holds 4 certified filings. Its records also show 15 employers sharing the same representation, and 4 sharing its address. Two adjudicated petitions appear, none matched to aligned certified positions, so the conversion ratio is undefined rather than zero. These facts are consistent with a registry standing that does not line up with the employer's ongoing filing activity. The certified filings use 2 job titles, 1 occupational code and 2 worksite states, and average wages are 145,495.50 against a prevailing 112,746.50. The first thing to verify is the current entity status and right-to-transact on the Texas Secretary of State and Comptroller lookups for this FEIN. The most plausible innocent explanation is that the foreign parent's US operation is registered under a different name or affiliate, or that a lapse in a state tax report was later cured and the record is stale.\n\nPut it simply: the Texas registry record tied to this employer's tax ID lists it as not registered with its right to transact forfeited, even though it holds 4 certified filings, and a person should check whether that record is current.",
+  "model": "claude-sonnet-5-5",
+  "key": "SYSARC INFOMATIX PVT:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 468,
+    "output_tokens": 1284,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}

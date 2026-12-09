@@ -1,0 +1,11 @@
+{
+  "text": "Silverbay Consulting LLC appears in a group of 3 employers sharing one point of contact (same person and email), a group of 3 sharing a phone number, and a group of 5 sharing an address, within a linked set of 4 employers. Its 16 certified filings carry an average wage of $91,845 against an average prevailing wage of $91,845, across 13 job titles, 5 occupation codes and 6 worksite states. These figures are consistent with several employers' records tying back to one contact and one set of premises, while certified positions are spread across many states at the stated wage level. The first check is to search the Texas Secretary of State by this exact name, because the registry search returned no result and the status and officer fields are blank. The most plausible innocent explanation is that the shared contact, phone and address belong to an outside immigration law firm or filing agent that lists them for several clients, and that the company is registered under a slightly different legal name.\n\nPut it simply: this employer's filings share a contact person, phone number and address with a few other employers, and its average listed wage matches the average official wage level exactly, so a person should check the records.",
+  "model": "claude-sonnet-5-5",
+  "key": "SILVERBAY CONSULTING:cbcce4cad85f:1",
+  "usage": {
+    "input_tokens": 457,
+    "output_tokens": 1853,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 2008
+  }
+}
