@@ -122,7 +122,8 @@ export async function explain(id: string, o: Opts = {}): Promise<Result> {
   if (!e) return { error: "not_found" };
   if (e.risk_tier === "LOW") return { error: "low_tier" };
   const key = `${id}:${o.dataVersion ?? getMeta().data_version}:${o.promptVersion ?? PROMPT_VERSION}`;
-  const dir = process.env.EXPLAIN_CACHE_DIR ?? path.join(process.cwd(), ".cache", "explanations");
+  // ponytail: Vercel only allows /tmp (per instance, lost on cold start); shared store (Upstash Redis) if cost matters
+  const dir = process.env.EXPLAIN_CACHE_DIR ?? (process.env.VERCEL ? "/tmp/explanations" : path.join(process.cwd(), ".cache", "explanations"));
   const file = path.join(dir, encodeURIComponent(key) + ".json");
   if (!o.regenerate) {
     try {
@@ -142,8 +143,8 @@ export async function explain(id: string, o: Opts = {}): Promise<Result> {
     if (r.stop_reason !== "end_turn" || !text) return { error: "unavailable" };
     const { input_tokens, output_tokens, cache_creation_input_tokens, cache_read_input_tokens } = r.usage;
     const out = { text, model: MODEL, key, usage: { input_tokens, output_tokens, cache_creation_input_tokens, cache_read_input_tokens } };
-    await mkdir(dir, { recursive: true });
-    await writeFile(file, JSON.stringify(out, null, 2));
+    await mkdir(dir, { recursive: true }).then(() => writeFile(file, JSON.stringify(out, null, 2)))
+      .catch((err) => console.error("explain cache write failed", id, err.message));
     return { ...out, cached: false };
   } catch (err) {
     console.error("explain failed", id, (err as Error).message);

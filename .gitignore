@@ -14,7 +14,8 @@ __pycache__/
 .venv/
 node_modules/
 .mcp.json
-web/data/*.sqlite
+web/data/*.sqlite-*
+web/data/*.tmp
 .next/
 next-env.d.ts
 *.tsbuildinfo

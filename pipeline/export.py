@@ -11,6 +11,10 @@ from pipeline import io
 DB = Path(__file__).resolve().parents[1] / "web" / "data" / "ghost.sqlite"
 TABLES = {"employer": "employer_objects", "lca_filing": "lca_filing_objects",
           "employer_edge": "employer_edges", "qa_check": "qa_checks"}
+# Only what web/ reads (keeps the committed artifact under GitHub's 50 MB warning).
+COLUMNS = {"lca_filing": ["employer_id", "case_number", "filing_date", "job_title", "soc_code", "pw_wage_level",
+                          "wage_from_annual", "prevailing_wage_annual", "worksite_city", "worksite_state",
+                          "lawfirm_name", "preparer_business_name"]}
 INDEXES = ["employer(employer_id)", "employer(risk_tier, risk_score)", "lca_filing(employer_id)",
            "employer_edge(src)", "employer_edge(dst)", "employer_edge(component_id)"]
 
@@ -32,8 +36,9 @@ def export(f: dict, db: Path = DB, version: str | None = None) -> None:
     tmp.unlink(missing_ok=True)
     con = sqlite3.connect(tmp)
     for table, frame in TABLES.items():
-        df = f[frame].with_columns(
-            *(pl.col(c).map_elements(lambda v: json.dumps(v.to_list() if isinstance(v, pl.Series) else v), return_dtype=pl.String) for c, t in f[frame].schema.items()
+        src = f[frame].select(COLUMNS[table]) if table in COLUMNS else f[frame]
+        df = src.with_columns(
+            *(pl.col(c).map_elements(lambda v: json.dumps(v.to_list() if isinstance(v, pl.Series) else v), return_dtype=pl.String) for c, t in src.schema.items()
               if isinstance(t, (pl.List, pl.Array, pl.Struct))),
             pl.col(pl.Date, pl.Datetime).cast(pl.String))
         cols = ", ".join(f'"{c}" {_sql_type(t)}' for c, t in df.schema.items())
