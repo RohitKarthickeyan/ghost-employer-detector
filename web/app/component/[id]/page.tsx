@@ -1,11 +1,18 @@
 import { notFound } from "next/navigation";
 import { getComponent } from "../../../lib/data";
 
-const TIER_COLOR: Record<string, string> = { CRITICAL: "#a40000", HIGH: "#b35300", MEDIUM: "#c9a800", LOW: "#888" };
-const S = 560, C = S / 2, R = S / 2 - 50;
+const TIER_COLOR: Record<string, string> = { CRITICAL: "#a40000", HIGH: "#b35300", MEDIUM: "#d4b106", LOW: "#9aa0a8" };
+const S = 880, C = S / 2, R = 240;
+const short = (n: string) => {
+  const t = n.replace(/[,.]/g, "").replace(/\s+(LLC|INC|CORP|CORPORATION|LTD|LP|PLLC|CO)$/i, "");
+  return t.length > 24 ? t.slice(0, 23) + "\u2026" : t;
+};
 
-export default async function ComponentPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function ComponentPage({ params, searchParams }: {
+  params: Promise<{ id: string }>; searchParams: Promise<{ from?: string }>;
+}) {
   const id = decodeURIComponent((await params).id);
+  const from = (await searchParams).from;
   const { members, edges } = getComponent(id);
   if (!members.length) notFound();
   const h = members[0];
@@ -21,22 +28,26 @@ export default async function ComponentPage({ params }: { params: Promise<{ id: 
     );
   }
 
-  // ponytail: circular layout, fine for the 2 to 25 drawable sizes; force layout if larger groups get drawn
+  // ponytail: circular layout with radial labels, readable to about 40 members; force layout if larger groups get drawn
   const pos = new Map(members.map((m, i) => {
-    const a = (2 * Math.PI * i) / members.length;
-    return [m.employer_id, { x: C + R * Math.cos(a), y: C + R * Math.sin(a) }];
+    const a = (2 * Math.PI * i) / members.length - Math.PI / 2;
+    return [m.employer_id, { i, a, x: C + R * Math.cos(a), y: C + R * Math.sin(a) }];
   }));
+  const here = from ? pos.get(from)?.i : undefined;
+  // Hovering node i highlights edges classed e<i>; the origin employer's edges show until something is hovered.
+  const css = members.map((_, i) => `.graph svg:has(#n${i}:hover) line.e${i}{opacity:1;stroke:#2457c5;stroke-width:1.6}`).join("")
+    + (here == null ? "" : `.graph svg:not(:has(a:hover)) line.e${here}{stroke:#2457c5;stroke-width:1.4}`);
   const maxF = Math.max(...members.map((m) => m.filing_count), 1);
 
   return (
     <main>
-      <p><a href="/">Back to queue</a></p>
+      <p className="back"><a href="/">Back to queue</a></p>
       <h1>Linked group {id}</h1>
       <p className="lede">
         These employers share filing attributes after the multi-tenancy allowlist. Shared records are
         a reason to review the group together, not evidence of wrongdoing.
       </p>
-      <table className="kv"><tbody>
+      <table className="kv" style={{ maxWidth: 520 }}><tbody>
         <tr><th scope="row">Employers</th><td>{String(h.component_size ?? members.length)}</td></tr>
         <tr><th scope="row">Linked by</th><td>{String(h.component_edge_types ?? "").replace(/,/g, ", ")}</td></tr>
         <tr><th scope="row">Link type count</th><td>{String(h.component_link_type_count ?? "")}</td></tr>
@@ -46,25 +57,44 @@ export default async function ComponentPage({ params }: { params: Promise<{ id: 
         <p>This group is larger than a workable review set; it is drawn for context only.</p>
       )}
 
-      <svg width={S} height={S} viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Employers linked by shared filing attributes">
-        {edges.map((e) => {
-          const a = pos.get(e.src), b = pos.get(e.dst);
-          return a && b && (
-            <line key={e.edge_id} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="#bbb">
-              <title>{e.link_types_list.join(", ")}</title>
-            </line>
-          );
-        })}
-        {members.map((m) => {
-          const p = pos.get(m.employer_id)!;
-          return (
-            <a key={m.employer_id} href={href(m.employer_id)}>
-              <circle cx={p.x} cy={p.y} r={5 + 15 * Math.sqrt(m.filing_count / maxF)} fill={TIER_COLOR[m.risk_tier]} />
-              <title>{`${m.employer_name} (${m.risk_tier}, ${m.filing_count} filings)`}</title>
-            </a>
-          );
-        })}
-      </svg>
+      <div className="graph">
+        <style>{css}</style>
+        <svg width={S} height={S} viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Employers linked by shared filing attributes">
+          {edges.map((e) => {
+            const a = pos.get(e.src), b = pos.get(e.dst);
+            return a && b && (
+              <line key={e.edge_id} className={`e${a.i} e${b.i}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y}>
+                <title>{e.link_types_list.join(", ")}</title>
+              </line>
+            );
+          })}
+          {members.map((m) => {
+            const p = pos.get(m.employer_id)!;
+            const r = 5 + 13 * Math.sqrt(m.filing_count / maxF);
+            const deg = (p.a * 180) / Math.PI, left = Math.cos(p.a) < 0;
+            const lx = C + (R + r + 6) * Math.cos(p.a), ly = C + (R + r + 6) * Math.sin(p.a);
+            return [
+              <a key={m.employer_id} id={`n${p.i}`} href={href(m.employer_id)}>
+                <circle className={p.i === here ? "here" : undefined} cx={p.x} cy={p.y} r={r} fill={TIER_COLOR[m.risk_tier]} />
+                <title>{`${m.employer_name} (${m.risk_tier}, score ${m.risk_score}, ${m.filing_count} filings)`}</title>
+              </a>,
+              <text key={`t${m.employer_id}`} className={p.i === here ? "here" : undefined} x={lx} y={ly} dy="0.35em"
+                textAnchor={left ? "end" : "start"} transform={`rotate(${left ? deg + 180 : deg} ${lx} ${ly})`}>
+                {short(m.employer_name)}
+              </text>,
+            ];
+          })}
+        </svg>
+        <div className="panel">
+          <h2>Reading the graph</h2>
+          <ul className="legend">
+            {Object.entries(TIER_COLOR).map(([t, c]) => <li key={t}><i style={{ background: c }} />{t}</li>)}
+          </ul>
+          <p className="muted">Node size is filing count. A line means two employers share an address, phone,
+            representation or point of contact. Hover a node to show its links; click to open it.</p>
+          {here != null && <p className="muted">Outlined: the employer you came from.</p>}
+        </div>
+      </div>
 
       <table>
         <thead><tr><th>Employer</th><th>City</th><th>Tier</th><th>Score</th><th>Filings</th><th>USCIS adjudicated</th><th>First filing</th></tr></thead>
@@ -73,7 +103,7 @@ export default async function ComponentPage({ params }: { params: Promise<{ id: 
             <tr key={m.employer_id}>
               <td><a href={href(m.employer_id)}>{m.employer_name}</a></td>
               <td>{m.employer_city}</td>
-              <td className={`tier-${m.risk_tier}`}>{m.risk_tier}</td>
+              <td><span className={`badge tier-${m.risk_tier}`}>{m.risk_tier}</span></td>
               <td>{m.risk_score}</td>
               <td>{m.filing_count}</td>
               <td>{String(m.adjudicated_all ?? "")}</td>

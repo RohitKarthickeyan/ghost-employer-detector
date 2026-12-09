@@ -25,7 +25,7 @@ export default async function Queue({ searchParams }: { searchParams: Promise<SP
       <div className="cards">
         {TIERS.map((t) => (
           <a key={t} href={`/?tier=${t}`} className={`card tier-${t}`}>
-            <b>{counts[t]}</b> {t}
+            <b>{counts[t].toLocaleString("en-US")}</b> {t}
           </a>
         ))}
       </div>
@@ -44,26 +44,26 @@ export default async function Queue({ searchParams }: { searchParams: Promise<SP
           {getSectors().map((s) => <option key={s}>{s}</option>)}
         </select></label>
         <label>City <input name="city" defaultValue={str(sp.city)} /></label>
-        <label>Score <input name="min" type="number" defaultValue={str(sp.min)} placeholder="min" /> to{" "}
-          <input name="max" type="number" defaultValue={str(sp.max)} placeholder="max" /></label>
+        <label>Score <span className="range"><input name="min" type="number" defaultValue={str(sp.min)} placeholder="min" aria-label="Minimum score" /> to{" "}
+          <input name="max" type="number" defaultValue={str(sp.max)} placeholder="max" aria-label="Maximum score" /></span></label>
         <button>Apply</button> <a href="/">Reset</a>
       </form>
-      <p>{rows.length} employers shown. Data version {meta.data_version}.</p>
+      <p className="muted">{rows.length} employers shown. Data version {meta.data_version}.</p>
       <table>
         <thead>
-          <tr><th>Employer</th><th>City</th><th>Tier</th><th>Score</th><th>Track</th><th>Filings</th><th>Signals</th><th>USCIS conversion</th><th>Records that contradict</th></tr>
+          <tr><th>Employer</th><th>City</th><th>Tier</th><th className="num">Score</th><th>Track</th><th className="num">Filings</th><th className="num">Signals</th><th className="num">USCIS conversion</th><th>Records that contradict</th></tr>
         </thead>
         <tbody>
           {rows.map((r) => (
             <tr key={r.employer_id}>
               <td><a href={`/employer/${encodeURIComponent(r.employer_id)}`}>{r.employer_name}</a></td>
               <td>{r.employer_city}</td>
-              <td className={`tier-${r.risk_tier}`}>{r.risk_tier}</td>
-              <td>{r.risk_score}</td>
+              <td><span className={`badge tier-${r.risk_tier}`}>{r.risk_tier}</span></td>
+              <td className="num score">{r.risk_score}</td>
               <td>{r.track}</td>
-              <td>{r.filing_count}</td>
-              <td>{r.signal_count}</td>
-              <td>{r.conversion_ratio == null ? "" : r.conversion_ratio.toFixed(2)}</td>
+              <td className="num">{r.filing_count}</td>
+              <td className="num">{r.signal_count}</td>
+              <td className="num">{r.conversion_ratio == null ? "" : r.conversion_ratio.toFixed(2)}</td>
               <td><ul className="reasons">{reasons(r.score_reasons).map((x) => <li key={x}>{x}</li>)}</ul></td>
             </tr>
           ))}
