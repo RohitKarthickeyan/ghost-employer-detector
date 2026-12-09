@@ -18,3 +18,4 @@ web/data/*.sqlite
 .next/
 next-env.d.ts
 *.tsbuildinfo
+web/.cache/
