@@ -4,10 +4,9 @@ Split from `demo-script.md`.
 
 ## Beat 7. The application, 3 minutes
 
-Workshop module: **Ghost Employer Investigator**,
-`ri.workshop.main.module.93b13a60-9cad-41f0-898b-cc699a7026c8`.
+Web app (`web/`, run per `web/CONTEXT.md`). View requirements: `app-views.md`.
 
-### Tab 1, the Investigator Queue
+### The queue, `/`
 
 > This is the whole thesis in one screen. 12,323 employers reduced to **262**.
 >
@@ -31,7 +30,7 @@ Filter to CRITICAL. **Point at the clustering without having engineered it:**
 > the CRITICAL tier has a threshold set too high to be useful, and the cost of this one is
 > that somebody spends four minutes on Google.
 
-### Tab 2, Employer Detail
+### Employer detail, `/employer/[id]`
 
 Click `DIGITAL TECHNOLOGIES LLC`.
 
@@ -73,16 +72,16 @@ Click `DIGITAL TECHNOLOGIES LLC`.
 > petitions calls into question, and if I blurred it I would be asserting the very thing the
 > system is designed not to assert.
 
-### Tab 3, the Component
+### The linked group, `/component/[id]`
 
-**Gate this tab on `componentDrawable`, NOT on `componentReviewable`.** Corrected 2026-08-18.
+**The page gates on `component_drawable`, NOT on `component_reviewable`.** Corrected 2026-08-18.
 `DIGITAL TECHNOLOGIES LLC` is `componentReviewable = 0` at component size 31, but
 `componentDrawable = 1`. The two flags exist precisely to separate these questions: reviewable
 gates **scoring**, drawable gates **the picture**. An oversized component stays drawable when no
 attorney, law firm or preparer value holds it together and corroborated edges are the majority,
 because the shared-facilitator explanation does not apply to it.
 
-Gate on reviewable and the tab closes on the demo employer for no good reason. This distinction
+Gate on reviewable and the page closes on the demo employer for no good reason. This distinction
 is worth 15 seconds on stage:
 
 > This component is 31 employers, which is over the threshold where I let a component carry
@@ -90,27 +89,22 @@ is worth 15 seconds on stage:
 > here. But it is still safe to *look* at, because nothing shared by an attorney or a preparer is
 > holding it together. Those are two different questions and the system answers them separately.
 
-**The connected-employers table is the strongest single screen in the demo.** From the selected
-employer, traverse `edgesAsSource` and `edgesAsTarget`, union them, filter `linkTypesList` on one
-attribute type, then traverse back to Employer. Filtered to `poc` on the demo employer it returns
-**26 employers**, 25 of them also sharing the address, all 25 `corroborated`.
+**The member table and graph are the strongest single screen in the demo.** 31 employers in
+component `3D TECHNOLOGIES`. `CLOUD BIG DATA TECHNOLOGIES LLC`, the company Bloomberg actually
+named, is a row in that table (re-checked 2026-12-09).
 
-`CLOUD BIG DATA TECHNOLOGIES LLC`, the company Bloomberg actually named, is a row in that table.
-
-**Say 26 and 10 are answering different questions, or do not put them on screen together.**
-`gatedPocPersonCluster` is 10: how many employers name the *same* person. The 26 is how many are
-POC-linked at all, across every point of contact on every filing. `employerPocName` shows only
-the most recent one, and this employer has two. A screen showing 26 beside a panel reading 10
-contradicts itself, and that is exactly what a sharp reviewer catches.
+**The detail page's point-of-contact cluster reads 10**: how many employers name the *same*
+person. The app has no per-link-type filter, so do not quote a POC-linked count beyond that.
+`employer_poc_name` shows only the most recent contact, and this employer has two.
 
 ### The AI explanation
 
-> The narrative on the detail page is written by an **AIP Logic** function, and it is worth
-> saying exactly what it is allowed to do.
+> The narrative on the detail page is written by **Claude**, and it is worth saying exactly
+> what it is allowed to do.
 >
-> It writes prose. That is all. The action it calls can reach **exactly one property**,
-> `risk_explanation`. It structurally cannot touch the score or the tier. A language model
-> writes the summary and never assigns a point.
+> It writes prose. That is all. It reads the already-computed row and returns text that is
+> displayed, never stored back. It structurally cannot touch the score or the tier. A language
+> model writes the summary and never assigns a point.
 >
 > The prompt is mostly guardrails. It is forbidden nine specific words including fraud, scheme
 > and shell. It is told which fields mean "we could not find out" as opposed to "there is

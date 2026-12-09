@@ -1,6 +1,7 @@
 # Risk explanation: the prompt and its tests
 
-Split from `aip-logic-spec.md`.
+Split from `explanation-spec.md`. The system prompt below is `SYSTEM` in `web/lib/explain.ts`;
+the `EMPLOYER:` block is built there from `FIELDS` as `name: value` lines, not these placeholders.
 
 ## The prompt
 
@@ -140,25 +141,8 @@ against the old table would look like a regression that is not there.
 2. Does it use a banned word or assign intent?
 3. Does it mention workers?
 4. Are all four beats present, including the innocent explanation?
-5. Are the quoted numbers actually the object's numbers?
+5. Are the quoted numbers actually the employer row's numbers?
 
 **Include a LOW-tier employer and treat it as the control.** A model handed a scoring prompt
 will find something to worry about. If the LOW output reads like a warning, the prompt is wrong
 and no amount of polish on the CRITICAL cases fixes it.
-
-## The live function, and one way it differs from this spec
-
-Resolved 2026-08-17 by searching the platform rather than trusting these docs:
-
-| Thing | Identifier |
-|---|---|
-| AIP Logic function | **`Generate Risk Explanation`**, `ri.eddie.main.logic.57969be3-baba-4440-bbd6-9c3283331a0f` |
-| Action that runs it | `Generate Risk Explanation (1)`, `ri.actions.main.action-type.4f3c12e4-9344-4fe7-9533-954d3c399687` |
-| Action that writes the property | `Set Risk Explanation`, `ri.actions.main.action-type.dc5760c8-db10-48bd-bd56-d85b22441856` |
-
-**The built note has two parts and this spec only ever described one.** Per the live action
-description it emits a short analytical paragraph **plus a plain-language "Put it simply" line**
-for readers who do not know immigration paperwork. That is a good addition and it was made
-during the build; it is recorded here so nobody deletes it while editing the prompt.
-
----

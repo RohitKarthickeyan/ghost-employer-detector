@@ -63,7 +63,6 @@ def run(read=io.read) -> dict:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
-    ap.add_argument("--old", action="store_true", help="old inputs and FY2024-FY2025 window")
     if ap.parse_args().dry:
         dry()
     else:

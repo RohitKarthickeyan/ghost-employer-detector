@@ -1,6 +1,7 @@
 # Risk explanation: first graded output
 
-Split from `aip-logic-spec.md`.
+Split from `explanation-spec.md`. Graded 2026-08-17 on the prompt before its fixes; the fixes
+below are now in `explanation-prompt.md`.
 
 ## First graded output, DIGITAL TECHNOLOGIES LLC, 2026-08-17
 
@@ -11,16 +12,9 @@ occupational groups, wage pair both 86555, address cluster 17, phone cluster 3, 
 employers on the point of contact. The POC sentence says "point of contact" and not "email",
 which is the decision 015 test.
 
-**THE FUNCTION HAS AN OBJECT QUERY TOOL AND IS USING IT.** The note names real job titles
-(`ADJUNCT LECTURER`, `SAP SUPPLY CHAIN ANALYST`) and real worksite cities (Boston, Seattle,
-San Jose, Irving, Plano) that are **not** passed as inputs and exist only on `LcaFiling`. All
-of them check out against `lca_enriched`, so it is retrieving filings through the
-`Employer` to `LcaFiling` link, not inventing them.
-
-**This changes the answer to "can AIP look up the point of contact".** The tool is already
-bound and already traverses to filings. Route 2 above, POC columns on `LcaFiling`, would be
-reachable by the existing function with no new tool wiring. Route 1 is no longer the cheapest
-route, only the cheapest schema change.
+That run (the superseded first implementation, decision 025) also had a filing-lookup tool and quoted
+job titles and worksite cities not passed as inputs. `web/lib/explain.ts` has no tools: the model
+sees only `FIELDS`.
 
 ### Three accuracy defects, all the same root cause
 
@@ -70,8 +64,7 @@ rare they are. Firing counts from the census above:
 **Two of the three rarest facts about this employer were not available to the model.**
 
 1. **Burst.** 13 of 17 filings inside one 14-day window. `beh_burst_share` is not bound, and is
-   not on `Employer`, `employer_objects` or `employer_scored`. It exists only on
-   `employer_behavior`. Third instance of the ungrounded-rule-name defect, after `shared_poc`
+   not on the sqlite `employer` row. Third instance of the ungrounded-rule-name defect, after `shared_poc`
    and the wage rules, and the only one needing a transform change rather than a binding.
 2. **Wage level.** 17 of 17 filings at `PW_WAGE_LEVEL = I`, which puts this employer in the top
    **1.8 percent** of employers with 10 or more filings. No feature exists for it and nothing is
@@ -94,14 +87,9 @@ the two only mean something together. The model had no way to say so.
   must be checkable in one step by a person with a phone and a browser."
 
 **Pipeline fixes**, which no prompt edit can substitute for: put `beh_burst_share` and a
-`pct_wage_level_1` feature on `Employer`.
+`pct_wage_level_1` feature on the sqlite `employer` row. Not done as of 2026-12-09.
 
 ### Style, not a guardrail failure
 
 Six sentences, but semicolon-chained to roughly 90 words each. The spec asks for prose a
 supervisor reads. Worth a length instruction on the analytical paragraph, not a rewrite.
-
-## Running it
-
-Trigger per-employer from Workshop to begin with. If it is ever batched, scope it to CRITICAL
-and HIGH: 119 employers, the population anyone will actually read, versus 10,509.

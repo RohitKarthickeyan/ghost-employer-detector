@@ -1,11 +1,7 @@
 """Canonical normalization. CLAUDE.md section 5.
 
-This is one of two implementations of the same logic. The other is shared.py in the
-Foundry transforms repo, expressed in PySpark column expressions. They must produce
-byte-identical keys: a drifting key returns nulls for everyone, and nulls look exactly
-like "no petitions", which is the fraud signal. A drifting regex manufactures fraud.
-
-Both are tested against the same fixture table. Do not edit one without the other.
+Imported by prep/ and pipeline/, never copied: a drifting key returns nulls for everyone,
+and nulls look exactly like "no petitions", which is the fraud signal.
 """
 import re
 

@@ -16,7 +16,7 @@ raw lca (3 FY, ~2.4M national)
   === MANUAL BREAK: registry scrape ===
   -> employer_sos       join registry
   -> employer_scored    flags, points, tier, explanation inputs
-  -> employer_objects   ontology-ready
+  -> employer_objects   app projection, exported to web/data/ghost.sqlite
 ```
 
 ---
@@ -49,8 +49,7 @@ The two coincide since decision 029 but stay separate names: counting LCAs over 
 than USCIS covers drags every ratio down by whatever was filed in the extra year. Employers who filed recently look fraudulent, employers who stopped look
 clean, and the ranking becomes a confident proxy for filing recency.
 
-**One place for the window:** `pipeline/io.py` `ALIGNED_FY` and `USCIS_WINDOW_END`; `--old`
-restores FY2024 + FY2025 for snapshot parity. `employer_behavior` keeps COMPLETE_FY (years with
+**One place for the window:** `pipeline/io.py` `ALIGNED_FY` and `USCIS_WINDOW_END`. `employer_behavior` keeps COMPLETE_FY (years with
 all four LCA quarters) as a separate name, equal to ALIGNED today; a partial LCA year inflates
 every seasonal share, so split them again if one is added.
 
@@ -75,21 +74,8 @@ denials.
 
 `prep/build_scrape_input.py` groups the narrowed CSVs on `employer_name_key` to build the
 registry worklist. That is a **worklist, not a feature table**, and it does not move the
-pipeline's single grain change, which still happens in Foundry at `employer_base`.
+pipeline's single grain change, which happens in `pipeline/base.py` (`employer_base`).
 
 It is useful as an independent check: it produced 10,509 keys from the same data that
 `employer_base` collapsed to 10,509 rows, in a different language.
 
----
-
-## Local-first alternative
-
-Cleaning, joining, and feature computation in polars or duckdb locally is a faster iteration
-loop and deletes a class of PySpark-specific bugs. If going this route, upload two datasets
-(`lca_filings` at filing grain, `employer_features` at employer grain containing every flag
-**input** but no flags and no score) and keep the scoring transform in Foundry.
-
-That preserves live threshold tuning, a real lineage graph, and a defensible architectural
-story: undifferentiated ETL locally, auditable scoring in the platform.
-
-**Prototype locally in polars or duckdb, never local Spark.** See `docs/decisions/005`.

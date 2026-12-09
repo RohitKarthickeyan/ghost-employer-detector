@@ -1,7 +1,7 @@
 # GRAIN: one shared attribute value, (attr_slot, attr_value). Not employer grain.
 # Gates only (allowlisted, suppresses_*), never points. Trap 11; trap 13 is why the curated
-# declines below exist. Ported from foundry-repo multitenancy_allowlist.py, which holds the
-# full reasoning and measurements behind each constant and curated note.
+# declines below exist. Reasoning and measurements behind each constant and curated note:
+# docs/progress/04-allowlist*.md, decision 007.
 import polars as pl
 
 from pipeline.enrich import flag

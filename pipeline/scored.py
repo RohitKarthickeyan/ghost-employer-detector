@@ -1,6 +1,6 @@
 # GRAIN: employer; one row per employer_name_key, equals employer_base.
-# The only place points, weights and tiers live (decision 004). Ported from foundry-repo origin/master
-# employer_scored.py; measurements behind each constant are in that file and decisions 008-017, 020.
+# The only place points, weights and tiers live (decision 004).
+# Measurements behind each constant: decisions 008-017, 020 and docs/progress/06-scoring*.md.
 import polars as pl
 
 from pipeline.enrich import flag

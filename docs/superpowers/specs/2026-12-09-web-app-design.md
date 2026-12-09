@@ -78,7 +78,7 @@ The user picked B, with the condition that generated responses are cached.
 ### App (Vercel)
 
 - Next.js, deployed on Vercel. The data artifact ships with the deployment, read-only.
-- **Queue view.** Spec from `docs/reference/workshop-build-tasks.md` Tab 1 carries over: sort
+- **Queue view.** Spec from `docs/reference/app-views.md` Tab 1 carries over: sort
   by tier then score, default to above-LOW, `scoreReasons` readable in the row, small track
   never hidden.
 - **Employer detail.** Workshop Tab 2 carries over, including the `sosEvidenceUsable` gate and
@@ -91,7 +91,7 @@ The user picked B, with the condition that generated responses are cached.
 ### Risk explanation (Claude)
 
 - Server route calls the Claude API with the prompt, guardrails and input field list from
-  `docs/reference/aip-logic-spec.md` and `aip-logic-prompt.md`, including the six fields its PASTE BLOCK (now `docs/archive/foundry/aip-fde-paste-block.md`) adds and the
+  `docs/reference/explanation-spec.md` and `explanation-prompt.md`, including the six fields its PASTE BLOCK adds and the
   "Put it simply" line the live function emits.
 - Cache: Upstash Redis (Vercel marketplace, free tier), key
   `explanation:{employer_id}:{data_version}:{prompt_version}`. Generated once per key, then

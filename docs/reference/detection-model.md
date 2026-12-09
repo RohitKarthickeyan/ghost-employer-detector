@@ -52,7 +52,7 @@ companies. See `registry-api.md`.
 Score sums to 0-100. Tiers: **CRITICAL 55+, HIGH 45+, MEDIUM 35+, LOW below.**
 
 **Calibrated 2026-08-08, previously 80/60/35.** The built distribution maxes at 84 with p99 of
-44 (small) and 54 (large), so 80+ selected one employer against PLAN.md's 5-150 band. The
+44 (small) and 54 (large), so 80+ selected one employer against the original plan's 5-150 band. The
 boundaries moved rather than the point values, because points are what tie a score to a named
 fact and a tier boundary is a triage decision about queue size.
 **These are distribution-dependent: re-measure them whenever points, rules or the ingest

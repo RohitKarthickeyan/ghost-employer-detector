@@ -34,7 +34,7 @@ def employer_poc(poc, lca):
 
     # Display contact from the most recent filing; CASE_NUMBER breaks ties (trap 6).
     parts = [c(f"EMPLOYER_POC_{p}_NAME") for p in ("FIRST", "MIDDLE", "LAST")]
-    # matches the Foundry display name: blank, NA, N/A, NONE, NOT APPLICABLE parts are dropped
+    # display name: blank, NA, N/A, NONE, NOT APPLICABLE parts are dropped
     name = pl.concat_str([pl.when(~x.str.strip_chars(" ").str.to_uppercase().is_in(["", "NA", "N/A", "NONE", "NOT APPLICABLE"])).then(x.str.strip_chars(" "))
                           for x in parts],
                          separator=" ", ignore_nulls=True)

@@ -10,7 +10,7 @@ try {
 export const MODEL = "claude-sonnet-5-5";
 export const PROMPT_VERSION = "1";
 
-// Ported from docs/reference/aip-logic-prompt.md; bump PROMPT_VERSION on any edit.
+// Ported from docs/reference/explanation-prompt.md; bump PROMPT_VERSION on any edit.
 export const SYSTEM = `You are writing a review note for an investigator about ONE employer in a Texas H-1B
 records-comparison system. You are explaining a score that has already been computed. You
 never compute, adjust, or comment on the score itself.

@@ -2,7 +2,7 @@
 
 One row per employer_name_key in the worklist. Every key gets a row, including the ones
 the registry had nothing for, because the difference between "checked and not found" and
-"never checked" has to survive into Foundry rather than being reconstructed there.
+"never checked" has to survive into the pipeline rather than being reconstructed there.
 
 THE MATCH RULE IS FEIN-CONFIRMED ONLY
 -------------------------------------
@@ -119,7 +119,7 @@ MIN_CURVE_SUPPORT = 50
 # --------------------------------------------------------------------------------------
 # Parsing helpers. Every one of these is null-safe and returns a value, never None, for
 # the flag columns. Trap 3 starts here rather than in the transform: a null written into
-# the CSV becomes a null column in Foundry and poisons the score sum.
+# the CSV becomes a null column in the pipeline and poisons the score sum.
 # --------------------------------------------------------------------------------------
 
 def fein_digits(value):
@@ -391,7 +391,7 @@ def resolve_key(key, records, curve):
 
 COLUMNS = [
     "employer_name_key",
-    # state, and the distinction that must survive into Foundry
+    # state, and the distinction that must survive into the pipeline
     "sos_checked", "sos_matched", "sos_outcome", "sos_evidence_usable",
     "sos_fein_published", "sos_fein_via_taxpayer_id", "sos_name_only_candidate",
     "sos_search_results", "sos_details_retrieved", "sos_detail_refused",
@@ -413,7 +413,7 @@ INT_COLUMNS = {"sos_checked", "sos_matched", "sos_evidence_usable", "sos_fein_pu
 def blank_row(key):
     """Every column present, every flag 0, every text column "". Never None.
 
-    A None here becomes an empty CSV cell, which Foundry reads as null, which makes the
+    A None here becomes an empty CSV cell, which the pipeline reads as null, which makes the
     score sum null for that employer and drops it silently out of the ranking (trap 3).
     The zeros are set at creation, not patched afterwards.
     """

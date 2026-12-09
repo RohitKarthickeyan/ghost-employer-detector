@@ -1,7 +1,7 @@
 """Task 2.5 - build the registry worklist from the narrowed LCA CSVs.
 
 This is a local worklist, not a feature table. The pipeline's single grain change
-still happens in Foundry at employer_base.
+still happens in pipeline/base.py (employer_base).
 
 Emits one row per distinct employer_name_key with the FEIN values seen for it, which
 the scraper uses to confirm matches: a Comptroller candidate counts as a match only

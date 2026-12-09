@@ -101,12 +101,6 @@ cd web && npm test
 All `tests/` folders, including `web/tests/`, are local-only (gitignored), so a fresh clone
 has no test suite. The web data tests read the real `web/data/ghost.sqlite`; build it first.
 
-## Parity with the original Foundry build
-
-The pipeline is a local port of Palantir Foundry transforms. `python -m pipeline.parity --old`
-diffs the local output against a Foundry snapshot in `out/foundry_snapshot/`, using the old
-FY2024-25 window and inputs that snapshot was built from. It needs that snapshot on disk.
-
 ## Layout
 
 | Path | Contents |

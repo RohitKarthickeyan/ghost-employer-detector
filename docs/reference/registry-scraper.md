@@ -87,6 +87,7 @@ events before blaming the server.**
 
 ## Why the manual break exists
 
-Foundry transforms are batch Spark jobs, not a place for tens of thousands of outbound HTTP
-calls. So the registry lookup runs locally and the result is uploaded back to `/raw/`. In
-production this would be a scheduled connector doing the identical thing.
+The pipeline is a batch job, not a place for tens of thousands of outbound HTTP calls. So the
+registry lookup runs separately (`prep/scrape_sos.py`, `prep/resolve_sos.py`) and the pipeline
+reads `out/sos_results.csv`. In production this would be a scheduled connector doing the
+identical thing.

@@ -1,5 +1,5 @@
-# GRAIN: one row per check (check_name, value, expected, result). Ported from foundry-repo origin/master
-# qa_checks.py; gate meanings in docs/reference/qa-gates.md. A zero count only passes alongside a nonzero
+# GRAIN: one row per check (check_name, value, expected, result).
+# Gate meanings in docs/reference/qa-gates.md. A zero count only passes alongside a nonzero
 # row count and the expected column count, because an empty frame reports zero nulls.
 import polars as pl
 

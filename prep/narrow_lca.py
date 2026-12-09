@@ -4,8 +4,8 @@ Grain: one LCA application.
 
 Globs every xlsx in Data/LCA/ and groups by the fiscal year in the filename, so adding
 the missing quarterly files and re-running is all that is needed to complete the data.
-One CSV per fiscal year; the union ACROSS fiscal years happens in Foundry, where
-unionByName(allowMissingColumns=True) handles the confirmed 97 vs 98 column drift.
+One CSV per fiscal year; the union ACROSS fiscal years happens in pipeline/clean.py, where
+a diagonal concat handles the confirmed 97 vs 98 column drift.
 
 No dedupe here. Cases appear in more than one file and an arbitrary keep makes the
 fiscal-year tag nondeterministic (trap 8); clean_lca dedupes with an ordered window.

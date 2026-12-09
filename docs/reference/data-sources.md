@@ -61,7 +61,6 @@ a later status change moves it forward. Use the four new files only. The old fil
 2026-11-18 because `narrow_lca.py` globs every xlsx and would have double counted. Field diff
 before deleting: all 210,387 cases matched; 3,830 changed `Certified` to `Certified - Withdrawn`;
 `WORKSITE_COUNTY` was blank in about 94 percent of old rows and is populated in the new files.
-Foundry and `out/lca_fy2026.csv` were still built from the old file.
 Rebuilt 2026-12-09 from the four new files: TX + H-1B + certified 9,207 / 14,632 / 26,348 / 12,903,
 63,090 rows, zero duplicate `CASE_NUMBER`, `DECISION_DATE` 2025-10-01 to 2026-09-30.
 
@@ -128,9 +127,9 @@ sources and the only real defence against the name-matching limitation in `limit
 
 ## Ingestion rules
 
-- **Read every column as string.** Foundry and pandas both type the same column differently
-  across fiscal years, and the union then fails or coerces silently.
-- **Convert xlsx to CSV before upload.** Foundry's xlsx parser is slow on 800k-row sheets and
+- **Read every column as string.** Inferred types differ for the same column across fiscal
+  years, and the union then fails or coerces silently.
+- **Convert xlsx to CSV first** (`prep/narrow_*.py`). Parsing 800k-row sheets is slow and
   inconsistent across files.
 - BLS uses `*` for suppressed and `#` for above-ceiling. Both force numeric columns to
   string. Filter before casting.
@@ -171,6 +170,6 @@ pair.
 Hub methodology:
 https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub/understanding-our-h-1b-employer-data-hub
 
-**Empty quoted fields are null.** `out/*.csv` holds `""` fields that Foundry's Spark ingest reads
-as null. `pipeline/io.py` reads with `null_values=[""]` to match; without it `lca_filing_objects`
+**Empty quoted fields are null.** `out/*.csv` holds `""` fields. `pipeline/io.py` reads with
+`null_values=[""]`; without it `lca_filing_objects`
 showed ~100k mismatches on `secondary_entity_name`, `attorney_email`, `lawfirm_name`, `preparer_business_name`.

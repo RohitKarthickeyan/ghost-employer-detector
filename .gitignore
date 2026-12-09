@@ -1,7 +1,6 @@
 Data/
 out/*
 !out/sos_cache.jsonl
-foundry-repo/
 .env*
 .claude/
 tests/

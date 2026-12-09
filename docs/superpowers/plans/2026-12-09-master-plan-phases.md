@@ -7,7 +7,7 @@ Constraints, execution loop and context rules: `2026-12-09-master-plan.md`.
 **0.1 Foundry snapshot.** Export via palantir MCP every dataset `employer_objects`,
 `lca_filing_objects`, `employer_edges` and `qa_checks` produce, plus `employer_scored`, to
 `out/foundry_snapshot/<dataset>.parquet`. Record row counts.
-- Context: `docs/reference/project-map.md`, `docs/archive/foundry/foundry-ops.md`.
+- Context: `docs/reference/project-map.md`.
 - Done when: 5 parquet files exist; row counts 10,509 / 158,309 / 6,505 / qa rows / 10,509;
   `qa_checks` all PASS in the snapshot; tier counts 23 / 62 / 161 / 10,263.
 
@@ -86,7 +86,7 @@ with typed queries `getQueue(filters)`, `getEmployer(id)`, `getFilings(id)`,
 - Done when: route tests pass for each query; `getPocLinked(<Duncanville id>, "poc")` returns
   both edge directions.
 
-**4.2 Queue view.** Spec from `workshop-build-tasks.md` Tab 1: tier-then-score sort, default
+**4.2 Queue view.** Spec from `app-views.md` Tab 1: tier-then-score sort, default
 above LOW, readable `scoreReasons`, filters, tier count cards, small track visible.
 - Done when: page renders the full queue locally; sort and filters tested.
 
@@ -107,12 +107,12 @@ and follows it to produce `.claude/skills/verify-ghost-app/` driving Playwright 
 ## Phase 5: Claude explanation
 
 **5.1 Explanation route.** `web/app/api/explain/[id]` calling the Anthropic SDK with the prompt,
-guardrails and inputs ported from `aip-logic-spec.md` (incl. the PASTE BLOCK fields, now `docs/archive/foundry/aip-fde-paste-block.md` and the
+guardrails and inputs ported from `explanation-spec.md` (incl. the PASTE BLOCK fields and the
 "Put it simply" line). Prompt caching: explicit `cache_control` breakpoint on the system block (not top-level auto-caching, which marks the last block), 5-minute TTL, employer data after it; verify via `usage.cache_read_input_tokens`. A `warm` script pre-generates all above-LOW explanations in one run, first call alone then the rest (an entry is readable only once the first response starts). File cache at `web/.cache/explanations/`. Above-LOW only. Regenerate
 behind `ALLOW_REGENERATE` env flag plus a rate limit. Missing key or API error: no cache write,
 UI shows "explanation unavailable".
 - Model: `claude-sonnet-5-5` only, for the route, the warm script and every test call (user directive 2026-12-09).
-- Context: `aip-logic-spec.md`, `aip-logic-prompt.md`, decision 027; claude-api skill for SDK.
+- Context: `explanation-spec.md`, `explanation-prompt.md`, decision 027; claude-api skill for SDK.
 - Done when: mocked tests prove generate once, cache hit on repeat, version change misses,
   LOW refused, failure not cached; one real call on Duncanville graded against the spec's
   checklist.

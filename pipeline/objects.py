@@ -1,6 +1,5 @@
 # GRAIN: employer_objects one row per employer_id (= employer_name_key); lca_filing_objects one row per
-# CASE_NUMBER, a projection of clean_lca with no aggregation. Ontology-backing; no beneficiary data.
-# Ported from foundry-repo origin/master employer_objects.py, lca_filing_objects.py.
+# CASE_NUMBER, a projection of clean_lca with no aggregation. Feeds the sqlite export; no beneficiary data.
 import polars as pl
 
 c = pl.col

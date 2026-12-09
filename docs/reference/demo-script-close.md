@@ -33,13 +33,12 @@ Close on the reframe. It is the strongest forward-looking idea in the project:
 
 ## Live hazards, read before presenting
 
-1. **Tab 3 must gate on `componentDrawable`, not `componentReviewable`.** The demo employer is
-   `reviewable = 0`, `drawable = 1`. Gate on the wrong one and the tab closes for no reason.
-   Corrected 2026-08-18; the earlier version of this script had it backwards.
+1. **`/component/[id]` must gate on `component_drawable`, not `component_reviewable`.** The demo
+   employer is `reviewable = 0`, `drawable = 1`. Gate on the wrong one and the page closes for
+   no reason.
 2. **Rank 20 (Spray Engineering) is a known false positive.** Address it before the audience does.
-3. **The AI explanation may not mention the cluster or the POC.** Whether the prompt edit in
-   `aip-logic-spec.md` has been applied to the live function is not verifiable from here. **Read
-   the generated paragraph on screen during rehearsal.** If it cites a rule with no number, or
+3. **The AI explanation is generated, not fixed.** **Read the generated paragraph on screen
+   during rehearsal** (`npm run warm` pre-generates it). If it cites a rule with no number, or
    says anything about the other employers beyond how many share an attribute, do not read it
    aloud. Talk over the screen instead.
 4. **The reveal depends on a live Google search.** Rehearse it, and take a screenshot as backup.
@@ -56,10 +55,6 @@ Close on the reframe. It is the strongest forward-looking idea in the project:
    **The honest framing:** June 2026 came in at 98, so the December 2025 wave was not a finale.
    The data ends September 2026; nothing after that is evidence either way.
 6. **Do not tell the lottery story on this employer's screen.** Beat 8 handles this.
-7. **`foundry-repo` local clone is 4 commits behind origin** as of 2026-08-18, and
-   `employer_objects` carries a `component_drawable` column that does not exist in the local
-   checkout. If you plan to show transform source code on screen, `git pull` first or you will
-   be showing code that is not what built the data.
 
 ---
 

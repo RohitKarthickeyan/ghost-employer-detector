@@ -1,9 +1,9 @@
 # QA gates
 
-Build this before the ontology, not after. It is the difference between catching a broken
-join and demoing one.
+Build this before any UI, not after. It is the difference between catching a broken join and
+demoing one.
 
-Transform: `qa_checks.py`. Grain is one check per row, columns
+Module: `pipeline/qa.py` (`qa_checks`). Grain is one check per row, columns
 `check_name, value, expected, result`.
 
 | Check | Expectation | If it fails |
@@ -63,7 +63,7 @@ carry the contracts that make the dataset safe to score: `employer_sos_not_found
 
 ### `employer_scored`, 8 rows
 
-`PLAN.md`'s four acceptance conditions, now enforced rather than checked by hand:
+The original build plan's four acceptance conditions, now enforced rather than checked by hand:
 `null_risk_score` 0, `score_gt_100` 0, `critical_count` in 5-150, `critical_small_track` > 0.
 
 **`critical_small_track` is the row that says whether the dual track is real.** Small entities

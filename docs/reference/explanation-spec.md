@@ -1,67 +1,25 @@
-# AIP Logic risk explanation: build spec (Phase G)
+# Risk explanation: spec
 
-**AIP Logic is authored in the browser.** There is no MCP tool for it, though it is inside AI
-FDE's "functions editing (Logic, TypeScript, Python)" capability. Everything below the line is
-written to be pasted whole into AI FDE, and is self-contained because AI FDE starts with
-minimal context.
+`web/lib/explain.ts` generates it with Claude (`MODEL`, `PROMPT_VERSION`, `FIELDS`); the prompt
+text is in `explanation-prompt.md` and is mirrored in code. Edit both and bump `PROMPT_VERSION`.
 
-**Prerequisite, satisfied 2026-08-09:** `set-employer-risk-explanation`
-(`ri.actions.main.action-type.dc5760c8-db10-48bd-bd56-d85b22441856`) is merged to main and
-modifies `Employer.risk_explanation` and nothing else.
+Continued in: `explanation-prompt.md` (prompt text, tests), `explanation-locality-poc.md`,
+`explanation-graded-output.md`.
 
-Companion document: `workshop-build-spec.md`, the investigator application.
+## What it does
 
----
-
-Continued in: `aip-logic-prompt.md` (prompt text, tests, live function), `aip-logic-locality-poc.md`,
-`aip-logic-graded-output.md`. The Foundry AI FDE paste block is in `../archive/foundry/aip-fde-paste-block.md`.
-
-# Build the risk explanation in AIP Logic
-
-## What this system is
-
-It cross-references four government datasets that nobody joins, and turns Texas H-1B sponsoring
-employers into a prioritized investigator queue. DOL certifies labor condition applications by
-attestation, so an entity can hold a certified LCA for a job that does not exist. USCIS
-adjudicates one petition at a time and cannot see the petitioner's other 34, or the eight other
-petitioners sharing its preparer and address.
-
-10,509 employers, 158,309 certified filings, Texas only. **Tiers as of 2026-08-16: CRITICAL 41,
-HIGH 97, MEDIUM 258, LOW 10,113.**
-
-## What to build
-
-An **AIP Logic function** that takes one `Employer` object, produces 4 to 6 sentences of prose,
-and writes it to `risk_explanation` using the existing action `set-employer-risk-explanation`.
-
-| Thing | Identifier |
-|---|---|
-| Ontology | `ri.ontology.main.ontology.51e8b567-0956-4f25-a783-f85fd277882a` |
-| Employer object type | `ngciab20.employer`, API name `Employer` |
-| Write-back action | `set-employer-risk-explanation` (`ri.actions.main.action-type.dc5760c8-db10-48bd-bd56-d85b22441856`) |
-| Target property | `risk_explanation` / `riskExplanation`, edit-only |
+Takes one employer row from `web/data/ghost.sqlite` and produces 4 to 6 sentences of prose plus
+a "Put it simply" line. Above-LOW employers only. Cached per
+`employer_id:data_version:prompt_version`; see `web/CONTEXT.md`.
 
 **Scoring stays out of the LLM entirely.** The model never computes, adjusts, or second-guesses
 `riskScore` or `riskTier`. It explains an already-computed score. Reproducibility and
-auditability are the reason, and the action is deliberately scoped so it cannot write a score
-even if asked to.
-
-`risk_explanation` is edit-only, so it lives in the ontology rather than the backing dataset and
-a reviewer's correction survives the next dataset rebuild. That is why it was provisioned that
-way.
+auditability are the reason.
 
 ## Pass these fields into the prompt
 
-`employerName`, `employerCity`, `naicsSector`, `track`, `filingCount`, `riskScore`, `riskTier`,
-**`scoreReasons`**, `inUscisHub`, `adjudicatedAll`, `conversionRatio`, `sosOutcome`,
-`sosEvidenceUsable`, `formationDateReliable`, `entityStatus`, `rightToTransact`, `officerCount`,
-`gatedAddressCluster`, `gatedPhoneCluster`, `gatedRepresentationCluster`, `componentSize`,
-`componentReviewable`, **`gatedPocCluster`, `gatedPocEmailCluster`, `gatedPocPersonCluster`**,
-plus the dispersion and wage fields added 2026-08-17: **`distinctSoc`, `distinctJobTitles`,
-`distinctWorksiteStates`, `avgWageAnnual`, `avgPrevailingAnnual`, `componentZeroAdjudicated`**.
-
-**All six of those were already mapped on `Employer` and simply were not being passed.** No
-build, no proposal, no ontology change. Verified against the live object type 2026-08-17.
+The list is `FIELDS` in `web/lib/explain.ts` (sqlite `employer` columns, sent camelCased).
+The notes below say why each non-obvious field is there.
 
 **`avgWageAnnual` and `avgPrevailingAnnual` are the same defect as `shared_poc` was.**
 `wages_at_prevailing_floor (+8)` and `wages_below_market (+8)` are already in `scoreReasons`
@@ -99,13 +57,13 @@ sentence quietly asserts the one thing the system exists to question. This bit t
 decision 022 on the first pass, in prose, on the demo case.
 
 **A LOCALITY OR CLUSTER COUNT IS NOT EVIDENCE ON ITS OWN.** Office towers, coworking floors and
-office-park corridors legitimately host dozens of unrelated employers. See the table above.
+office-park corridors legitimately host dozens of unrelated employers. Measured in `explanation-locality-poc.md`.
 
 ## Do NOT pass these, and know why
 
 - **`ungatedMaxCluster`.** Pre-allowlist cluster size, meaningless without suppression context.
   One employer has 406 here against a gated value of 1. A model shown 406 will write about 406
-  employers sharing an address. It exists on the object so a human can challenge the allowlist;
+  employers sharing an address. It is on the employer page so a human can challenge the allowlist;
   it is not evidence.
 - **`h1bDependent`, `willfulViolator`.** Self-attested descriptors, measured **anti-correlated**
   with the target pattern: always-dependent employers show 0.060 zero-adjudication against a

@@ -1,6 +1,6 @@
 # GRAIN: employer_graph one row per employer (equals employer_base); employer_edges one
 # unordered pair, src < dst; graph_hub_attributes one (link_type, attr_slot, attr_value).
-# Features only, no scores. Ported from foundry-repo origin/master employer_graph.py.
+# Features only, no scores.
 import polars as pl
 
 from pipeline.enrich import flag

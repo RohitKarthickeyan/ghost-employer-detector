@@ -8,7 +8,7 @@ same rows the state file would.
 
 BLS uses * for suppressed and # for above-ceiling. Both force numeric columns to
 string, so they are cleared here before anything tries to cast (CLAUDE.md section 3).
-Values stay as strings for upload; typing happens in the Foundry transform.
+Values stay as strings; typing happens in pipeline/clean.py.
 """
 import polars as pl
 

@@ -87,7 +87,7 @@ state-agnostic and scales to roughly 600,000 employers nationally with no change
 
 ## Beat 4. How the pipeline works, 90 seconds
 
-Show the lineage graph in Foundry while saying this. Five words: **narrow, enrich, collapse,
+Show `docs/reference/architecture.md`'s pipeline diagram while saying this. Five words: **narrow, enrich, collapse,
 compare, score.**
 
 > `clean_lca` narrows 1.7 million national rows to 195,999: Texas employer, H-1B, certified
@@ -114,7 +114,7 @@ compare, score.**
 > formation quarter is not.
 >
 > `employer_sos` joins the registry. `employer_scored` assigns every point. `employer_objects`
-> shapes it for the Ontology.
+> shapes it for the app.
 
 **One thing worth calling out if you have the time,** because it is the kind of detail that
 separates a working pipeline from a demo:
@@ -167,7 +167,7 @@ This beat is what makes a technical audience believe the rest. Pick two, do not 
 > **The multi-tenancy allowlist.** A shared address is only suspicious if it is not an office
 > building. One law firm here has 417 employers sharing it. Ungated, that is a 417-node hairball
 > that would dominate the graph and every score attached to it. Gated, it contributes a cluster
-> of one. Both numbers are on the object, side by side, labelled before and after, so a reviewer
+> of one. Both numbers are on the detail page, side by side, labelled before and after, so a reviewer
 > can see and challenge a suppression that already happened.
 
 > **The intrinsic-evidence gate.** An employer with no intrinsic contradiction is held at LOW
@@ -176,8 +176,8 @@ This beat is what makes a technical audience believe the rest. Pick two, do not 
 > in LOW. **So the queue sorts by tier first, then score.**
 
 > **72 automated QA checks, all passing.** And the ones I am proudest of are not value checks,
-> they are structural. One asserts the tier distribution in the Ontology-backing dataset matches
-> the scoring dataset, because those two silently diverged for a day and nothing was red. One
+> they are structural. One asserts the tier distribution in the app projection matches the
+> scoring dataset, because those two silently diverged for a day and nothing was red. One
 > asserts every scoring rule has fired at least once, because a rule was found that had **never
 > fired since the day it was written**, scoped to the wrong track, and all the checks were green
 > the whole time. Checks that ask whether a value is right will not catch a pipeline that is
