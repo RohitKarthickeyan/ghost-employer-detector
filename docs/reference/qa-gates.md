@@ -12,7 +12,7 @@ Transform: `qa_checks.py`. Grain is one check per row, columns
 | `lca_null_filing_date` | 0 | Date parsing, or `BEGIN_DATE` used instead of `RECEIVED_DATE` |
 | `lca_unknown_wage_unit` | 0 | DOL added a unit value |
 | `bls_join_rate` | > 0.90 | SOC formatting drifted; sample unmatched keys |
-| `uscis_join_rate` | 0.35-0.75 | **Below 0.20 means normalization broke**, not that employers lack petitions |
+| `uscis_join_rate` | 0.35-0.85 | **Below 0.20 means normalization broke**, not that employers lack petitions |
 | `employer_rows` | 10k-16k | Grain collapse is wrong |
 | `ambiguous_name_keys` | small | Two real companies collapsed into one key |
 | `lca_quarters_per_fy` | 4 for FY2024, FY2025 | A quarterly file is missing |
@@ -95,7 +95,8 @@ Also enforce build-blocking `Check` / `expectations`: primary key on
 agreement tail. A rate below 0.20 means normalization broke and every employer will look like
 a ghost.
 
-Band was widened from 0.35-0.60 to 0.35-0.75 on measured evidence. See
+Band was widened from 0.35-0.60 to 0.35-0.75, then to 0.35-0.85 for the FY2024-FY2026 window
+(decision 030; `allowlist_total` upper went 2400 to 2800 there too). See
 `docs/decisions/001-uscis-band-widened.md`.
 
 When encoding a band, note it appears **twice** in `qa_checks.py`: as a literal display
