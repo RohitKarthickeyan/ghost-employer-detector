@@ -4,7 +4,13 @@ import time
 import polars as pl
 
 from pipeline import io
+from pipeline.allowlist import multitenancy_allowlist
 from pipeline.base import employer_base
+from pipeline.behavior import employer_behavior
+from pipeline.duplication import employer_duplication
+from pipeline.graph import employer_edges, employer_graph, graph_hub_attributes
+from pipeline.poc import employer_poc
+from pipeline.sos import employer_sos
 from pipeline.clean import clean_bls, clean_lca, clean_uscis
 from pipeline.enrich import lca_enriched
 from pipeline.network import employer_network
@@ -30,6 +36,15 @@ def run() -> dict:
     f["employer_base"] = employer_base(f["lca_enriched"])
     f["employer_network"] = employer_network(f["employer_base"])
     f["employer_uscis"] = employer_uscis(f["employer_network"], f["clean_uscis"])
+    poc = io.read("lca_poc")
+    f["multitenancy_allowlist"] = multitenancy_allowlist(f["clean_lca"], poc)
+    f["employer_graph"] = employer_graph(f["clean_lca"], f["employer_uscis"], poc)
+    f["employer_edges"] = employer_edges(f["clean_lca"], f["employer_graph"], poc)
+    f["graph_hub_attributes"] = graph_hub_attributes(f["clean_lca"])
+    f["employer_duplication"] = employer_duplication(f["lca_enriched"], f["employer_base"])
+    f["employer_behavior"] = employer_behavior(f["lca_enriched"], f["employer_uscis"])
+    f["employer_poc"] = employer_poc(poc, f["clean_lca"])
+    f["employer_sos"] = employer_sos(f["employer_base"], io.read("sos_results"))
     return f
 
 
