@@ -18,8 +18,7 @@ Known limitations are in `docs/reference/limitations.md`.
 
 ## Prerequisites
 
-- Python 3.12+. `pip install -e .` installs polars, duckdb and pytest (see `pyproject.toml`).
-  The `prep/` scripts also need `pip install fastexcel pandas requests`.
+- Python 3.12+. `pip install -e .` installs everything (see `pyproject.toml`).
 - Node 24 (uses the built-in `node:sqlite`).
 
 ## 1. Download raw data into `Data/`
