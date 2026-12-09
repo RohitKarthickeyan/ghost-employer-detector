@@ -1,4 +1,5 @@
 import hashlib
+import os
 import json
 import sqlite3
 from pathlib import Path
@@ -16,7 +17,7 @@ INDEXES = ["employer(employer_id)", "employer(risk_tier, risk_score)", "lca_fili
 
 def data_version() -> str:
     h = hashlib.sha256()
-    for p in [*(io.path(n) for n in io.INPUTS), *sorted(Path(__file__).parent.glob("*.py"))]:
+    for p in [*(io.path(n) for n in io.INPUTS), *sorted(Path(__file__).parent.glob("*.py")), Path(__file__).parent.parent / "prep" / "normalize.py"]:
         h.update(p.read_bytes())
     return h.hexdigest()[:12]
 
@@ -27,8 +28,9 @@ def _sql_type(t) -> str:
 
 def export(f: dict, db: Path = DB, version: str | None = None) -> None:
     db.parent.mkdir(parents=True, exist_ok=True)
-    db.unlink(missing_ok=True)
-    con = sqlite3.connect(db)
+    tmp = db.with_suffix(".tmp")
+    tmp.unlink(missing_ok=True)
+    con = sqlite3.connect(tmp)
     for table, frame in TABLES.items():
         df = f[frame].with_columns(
             *(pl.col(c).map_elements(lambda v: json.dumps(v.to_list() if isinstance(v, pl.Series) else v), return_dtype=pl.String) for c, t in f[frame].schema.items()
@@ -45,6 +47,7 @@ def export(f: dict, db: Path = DB, version: str | None = None) -> None:
     con.commit()
     con.execute("VACUUM")
     con.close()
+    os.replace(tmp, db)  # atomic: readers never see a half-written db
 
 
 if __name__ == "__main__":

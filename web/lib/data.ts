@@ -55,7 +55,7 @@ export function getQueue(f: QueueFilters = {}): Employer[] {
   const p: (string | number)[] = [...tiers];
   if (f.track) where.push("track = ?"), p.push(f.track);
   if (f.naics) where.push("naics_sector = ?"), p.push(f.naics);
-  if (f.city) where.push("employer_city = upper(?)"), p.push(f.city.trim());
+  if (f.city) where.push("upper(employer_city) = upper(?)"), p.push(f.city.trim());
   if (f.minScore != null) where.push("risk_score >= ?"), p.push(f.minScore);
   if (f.maxScore != null) where.push("risk_score <= ?"), p.push(f.maxScore);
   return all<Employer>(`select * from employer where ${where.join(" and ")} order by ${TIER_ORDER}, risk_score desc, employer_name`, ...p);

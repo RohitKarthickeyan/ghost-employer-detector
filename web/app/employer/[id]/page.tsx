@@ -61,7 +61,8 @@ export default async function EmployerPage({ params }: { params: Promise<{ id: s
       {e.in_uscis_hub === 1 ? (
         <table className="kv"><tbody>
           {row("Petitions adjudicated", e.adjudicated_all)}
-          {row("Conversion ratio (adjudicated / LCA cases)", e.conversion_ratio == null ? "" : Number(e.conversion_ratio).toFixed(2))}
+          {row("Petitions adjudicated, aligned window", e.adjudicated_matched)}
+          {row("Conversion ratio (aligned adjudications / certified positions)", e.conversion_ratio == null ? "" : Number(e.conversion_ratio).toFixed(2))}
         </tbody></table>
       ) : (
         <p>No USCIS record for this employer.</p>
