@@ -14,3 +14,4 @@ th { position: sticky; top: 0; background: #fafafa; }
 .tier-CRITICAL { color: #a40000; font-weight: 600; }
 .tier-HIGH { color: #b35300; font-weight: 600; }
 .tier-MEDIUM { color: #6b5d00; }
+.kv { width: auto; } .kv th { position: static; background: none; font-weight: normal; color: #555; }
