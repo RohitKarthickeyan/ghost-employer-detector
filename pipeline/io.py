@@ -11,5 +11,5 @@ def path(name: str) -> Path:
 
 
 def read(name: str) -> pl.DataFrame:
-    """All columns as strings (data-sources.md: cast only after filtering)."""
-    return pl.read_csv(path(name), infer_schema=False)
+    """All columns as strings (data-sources.md: cast only after filtering); quoted "" is null, as Foundry reads it."""
+    return pl.read_csv(path(name), infer_schema=False, null_values=[""])
