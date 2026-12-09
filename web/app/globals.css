@@ -75,3 +75,12 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .legend { list-style: none; padding: 0; margin: 0; font-size: 13px; }
 .legend li { margin-bottom: .3rem; }
 .legend i { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; vertical-align: middle; margin-right: .4rem; }
+
+.multiselect { display: flex; flex-direction: column; gap: .2rem; font-size: 12px; color: var(--muted); }
+.multiselect details { position: relative; }
+.multiselect summary { list-style: none; cursor: pointer; min-width: 14rem; padding: .3rem 1.8rem .3rem .5rem; border: 1px solid #c9ced6; border-radius: 5px; background: #fff; color: var(--ink); font-size: 14px; position: relative; }
+.multiselect summary::-webkit-details-marker { display: none; }
+.multiselect summary::after { content: "\25BE"; position: absolute; right: .55rem; color: var(--muted); }
+.multiselect .menu { position: absolute; z-index: 5; top: calc(100% + 4px); left: 0; min-width: 100%; padding: .5rem .6rem; background: #fff; border: 1px solid #c9ced6; border-radius: 6px; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.multiselect .menu label { display: flex; flex-direction: row; gap: .4rem; align-items: center; padding: .2rem 0; color: var(--ink); font-size: 14px; white-space: nowrap; }
+.multiselect .actions { display: flex; gap: .8rem; align-items: center; margin-top: .4rem; padding-top: .4rem; border-top: 1px solid var(--line); font-size: 13px; }

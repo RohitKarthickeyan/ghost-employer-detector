@@ -13,10 +13,14 @@ const short = (n: string) => {
 };
 
 export default async function ComponentPage({ params, searchParams }: {
-  params: Promise<{ id: string }>; searchParams: Promise<{ from?: string; link?: string }>;
+  params: Promise<{ id: string }>; searchParams: Promise<{ from?: string; link?: string | string[] }>;
 }) {
   const id = decodeURIComponent((await params).id);
-  const { from, link = "" } = await searchParams;
+  const sp = await searchParams;
+  const from = sp.from;
+  const links = (Array.isArray(sp.link) ? sp.link : sp.link ? [sp.link] : []).filter(Boolean);
+  const linkQs = links.map((t) => `link=${encodeURIComponent(t)}`).join("&");
+  const linkWords = links.map((t) => (LINK_LABEL[t] ?? t).toLowerCase()).join(" or ");
   const { members, edges } = getComponent(id);
   if (!members.length) notFound();
   const h = members[0];
@@ -36,9 +40,9 @@ export default async function ComponentPage({ params, searchParams }: {
   for (const e of edges) for (const t of e.link_types_list) typeCount.set(t, (typeCount.get(t) ?? 0) + 1);
   const options = [...typeCount].sort((a, b) => b[1] - a[1])
     .map(([t, n]): [string, string] => [t, `${LINK_LABEL[t] ?? t} (${n} links)`]);
-  const shownEdges = link ? edges.filter((e) => e.link_types_list.includes(link)) : edges;
+  const shownEdges = links.length ? edges.filter((e) => links.some((t) => e.link_types_list.includes(t))) : edges;
   const linked = new Set(shownEdges.flatMap((e) => [e.src, e.dst]));
-  const shown = link ? members.filter((m) => linked.has(m.employer_id)) : members;
+  const shown = links.length ? members.filter((m) => linked.has(m.employer_id)) : members;
 
   // ponytail: circular layout with radial labels, readable to about 40 members; force layout if larger groups get drawn
   const pos = new Map(shown.map((m, i) => {
@@ -52,10 +56,11 @@ export default async function ComponentPage({ params, searchParams }: {
     else if (e.dst === from) shared.set(e.src, e.link_types_list);
   }
   const rows = here == null ? shown : shown.filter((m) => m.employer_id === from || shared.has(m.employer_id));
-  const by = link ? ` by ${(LINK_LABEL[link] ?? link).toLowerCase()}` : "";
+  const by = links.length ? ` by ${linkWords}` : "";
   const focusHref = (eid: string) =>
-    `/component/${encodeURIComponent(id)}?from=${encodeURIComponent(eid)}${link ? `&link=${encodeURIComponent(link)}` : ""}`;
-  const allHref = `/component/${encodeURIComponent(id)}${link ? `?link=${encodeURIComponent(link)}` : ""}`;
+    `/component/${encodeURIComponent(id)}?from=${encodeURIComponent(eid)}${linkQs ? `&${linkQs}` : ""}`;
+  const allHref = `/component/${encodeURIComponent(id)}${linkQs ? `?${linkQs}` : ""}`;
+  const clearHref = `/component/${encodeURIComponent(id)}${from ? `?from=${encodeURIComponent(from)}` : ""}`;
   // Hovering node i highlights edges classed e<i>; the origin employer's edges show until something is hovered.
   const css = shown.map((_, i) => `.graph svg:has(#n${i}:hover) line.e${i}{opacity:1;stroke:#2457c5;stroke-width:1.6}`).join("")
     + (here == null ? "" : `.graph svg:not(:has(a:hover)) line.e${here}{stroke:#2457c5;stroke-width:1.4}`);
@@ -79,10 +84,10 @@ export default async function ComponentPage({ params, searchParams }: {
         <p>This group is larger than a workable review set; it is drawn for context only.</p>
       )}
 
-      <LinkFilter options={options} value={link} from={from} />
+      <LinkFilter options={options} value={links} from={from} clearHref={clearHref} />
       <p className="muted">
-        {link
-          ? `${shown.length} of ${members.length} employers linked by ${(LINK_LABEL[link] ?? link).toLowerCase()} (${shownEdges.length} links).`
+        {links.length
+          ? `${shown.length} of ${members.length} employers linked by ${linkWords} (${shownEdges.length} links).`
           : `${members.length} employers, ${edges.length} links, all relation types.`}
       </p>
 
