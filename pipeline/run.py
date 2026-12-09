@@ -4,8 +4,11 @@ import time
 import polars as pl
 
 from pipeline import io
+from pipeline.base import employer_base
 from pipeline.clean import clean_bls, clean_lca, clean_uscis
 from pipeline.enrich import lca_enriched
+from pipeline.network import employer_network
+from pipeline.uscis import employer_uscis
 
 
 def dry() -> None:
@@ -24,6 +27,9 @@ def run() -> dict:
     f["clean_uscis"] = clean_uscis(io.read("uscis_fy2024"), io.read("uscis_fy2025"))
     f["clean_bls"] = clean_bls(io.read("bls_tx"))
     f["lca_enriched"] = lca_enriched(f["clean_lca"], f["clean_bls"])
+    f["employer_base"] = employer_base(f["lca_enriched"])
+    f["employer_network"] = employer_network(f["employer_base"])
+    f["employer_uscis"] = employer_uscis(f["employer_network"], f["clean_uscis"])
     return f
 
 
