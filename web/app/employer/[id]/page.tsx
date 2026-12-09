@@ -47,7 +47,12 @@ export default async function EmployerPage({ params }: { params: Promise<{ id: s
 
         <section className="panel">
           <h2>Texas registry</h2>
-          {e.sos_evidence_usable === 1 ? (
+          {e.sos_outcome === "fein_mismatch" ? (
+            <p>Checked. Texas entities with this name were found, but none carries the federal employer ID
+              (FEIN) on this employer&apos;s LCA filings, so no registry record is matched to it.</p>
+          ) : e.sos_outcome === "no_search_result" ? (
+            <p>Checked. A search of the Texas registry for this name returned no entities.</p>
+          ) : e.sos_evidence_usable === 1 ? (
             <table className="kv"><tbody>
               {row("Legal entity name", e.legal_entity_name)}
               {row("Entity status", e.entity_status)}
