@@ -3,6 +3,7 @@
 # employer_scored.py; measurements behind each constant are in that file and decisions 008-017, 020.
 import polars as pl
 
+from pipeline.enrich import flag
 from pipeline.io import USCIS_WINDOW_END
 from pipeline.graph import MAX_SHARED_ATTRIBUTE_DEGREE, attribute_values, poc_attribute_values
 
@@ -23,7 +24,6 @@ DISPERSION_MIN_STATES = 3  # conjunction input only
 TEMPLATE_INDEX = 0.60
 FORMED_WITHIN_DAYS = 548  # 18 months
 INTRINSIC, RELATIONAL, CONTEXT, EXCULPATORY = "intrinsic", "relational", "context", "exculpatory"
-REQUIRE_INTRINSIC_FOR_QUEUE = True
 TIER_CRITICAL, TIER_HIGH, TIER_MEDIUM = 55, 45, 35  # decision 010
 
 c = pl.col
@@ -89,10 +89,6 @@ def all_rule_names():
     return {name for _, rules in TRACKS for name, *_ in rules()}
 
 
-def _flag(cond):
-    return pl.when(cond).then(1).otherwise(0).cast(pl.Int32)
-
-
 def _apply(prefix, rules):
     on = pl.lit(True) if prefix == "common" else c("track") == prefix
     for name, _, kind, _ in rules:
@@ -125,12 +121,12 @@ def score(df):
         *(c(x).fill_null(0) for x in ZERO_INT), *(c(x).fill_null(0.0) for x in ZERO_FLOAT),
         *(c(x).fill_null(1) for x in ONE), c("sos_outcome").fill_null(""),
     ).with_columns(
-        component_zero_adjudicated=_flag((c("component_reviewable") == 1) & (c("component_converged") == 1)
+        component_zero_adjudicated=flag((c("component_reviewable") == 1) & (c("component_converged") == 1)
                                          & (c("component_size") >= COMPONENT_MIN_SIZE) & (c("component_adjudicated") == 0)),
-        formed_within_18m=_flag((c("formation_date_reliable") == 1)
+        formed_within_18m=flag((c("formation_date_reliable") == 1)
                                 & (c("first_filing_date") - c("formation_date")).dt.total_days()
                                 .is_between(0, FORMED_WITHIN_DAYS).fill_null(False)),
-        dispersion_conjunction=_flag((c("distinct_worksite_states") >= DISPERSION_MIN_STATES)
+        dispersion_conjunction=flag((c("distinct_worksite_states") >= DISPERSION_MIN_STATES)
                                      & ((c("gated_address_cluster") >= CLUSTER_MIN_PHYSICAL)
                                         | (c("gated_phone_cluster") >= CLUSTER_MIN_PHYSICAL))),
     )
@@ -142,16 +138,16 @@ def score(df):
         score_reasons=pl.concat_str(reasons, separator="; ", ignore_nulls=True).fill_null(""),
     ).with_columns(
         risk_score=c("raw_points").clip(0, 100),
-        score_capped=_flag(c("raw_points") > 100),
-        has_intrinsic_evidence=_flag(c("intrinsic_points") > 0),
+        score_capped=flag(c("raw_points") > 100),
+        has_intrinsic_evidence=flag(c("intrinsic_points") > 0),
     )
     return df.with_columns(
         # Queue gate first: no intrinsic evidence, no case, whatever the relational score.
-        risk_tier=pl.when(REQUIRE_INTRINSIC_FOR_QUEUE & (c("has_intrinsic_evidence") == 0)).then(pl.lit("LOW"))
+        risk_tier=pl.when(c("has_intrinsic_evidence") == 0).then(pl.lit("LOW"))
         .when(c("risk_score") >= TIER_CRITICAL).then(pl.lit("CRITICAL"))
         .when(c("risk_score") >= TIER_HIGH).then(pl.lit("HIGH"))
         .when(c("risk_score") >= TIER_MEDIUM).then(pl.lit("MEDIUM")).otherwise(pl.lit("LOW")),
-        gated_out_no_intrinsic=_flag((c("has_intrinsic_evidence") == 0) & (c("risk_score") >= TIER_MEDIUM)),
+        gated_out_no_intrinsic=flag((c("has_intrinsic_evidence") == 0) & (c("risk_score") >= TIER_MEDIUM)),
         signal_count=pl.when(c("score_reasons") == "").then(0)
         .otherwise(c("score_reasons").str.split("; ").list.len()).cast(pl.Int32),
     )
@@ -175,7 +171,7 @@ def _degree(sos, key, out):
 
 
 def _shared(deg):
-    return _flag((deg >= SHARED_OFFICER_MIN) & (deg <= SHARED_OFFICER_MAX))
+    return flag((deg >= SHARED_OFFICER_MIN) & (deg <= SHARED_OFFICER_MAX))
 
 
 def employer_scored(base, usc, graph, beh, dup, sos, allow, lca, poc, pocf):

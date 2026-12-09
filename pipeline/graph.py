@@ -3,6 +3,8 @@
 # Features only, no scores. Ported from foundry-repo origin/master employer_graph.py.
 import polars as pl
 
+from pipeline.enrich import flag
+
 MAX_SHARED_ATTRIBUTE_DEGREE = 25
 EXCLUSIVE_ATTRIBUTE_DEGREE = 3
 MAX_COMPONENT_SIZE = 25
@@ -146,10 +148,6 @@ def _components(nodes, edges):
         component_converged=pl.lit(1, pl.Int32))
 
 
-def _flag(cond):
-    return pl.when(cond).then(1).otherwise(0).cast(pl.Int32)
-
-
 def employer_graph(lca, emp, poc):
     nodes = emp.select(
         "employer_name_key",
@@ -162,7 +160,7 @@ def employer_graph(lca, emp, poc):
         s_naics=pl.col("naics_sector").fill_null(""),
         d_first=pl.col("first_filing_date"),
         d_last=pl.col("last_filing_date"),
-        is_small_track=_flag(pl.col("track") == "small"),
+        is_small_track=flag(pl.col("track") == "small"),
     )
     attrs = _with_degree(pl.concat([attribute_values(lca), poc_attribute_values(poc, lca)])).filter(
         (pl.col("family") != POC_FAMILY) | (pl.col("attr_degree") <= POC_MAX_EDGE_DEGREE))
@@ -241,9 +239,9 @@ def employer_graph(lca, emp, poc):
                          component_edge_types=pl.col("component_edge_types").fill_null("")))
     size = pl.col("component_size")
     out = out.with_columns(
-        component_is_singleton=_flag(size == 1),
-        component_oversized=_flag(size > MAX_COMPONENT_SIZE),
-        component_reviewable=_flag((size > 1) & (size <= MAX_COMPONENT_SIZE)),
+        component_is_singleton=flag(size == 1),
+        component_oversized=flag(size > MAX_COMPONENT_SIZE),
+        component_reviewable=flag((size > 1) & (size <= MAX_COMPONENT_SIZE)),
         component_pct_small_track=pl.col("component_small_track_count") / size,
         component_representation_values=pl.sum_horizontal(
             f"component_distinct_{lt}" for lt in LINK_TYPES if FAMILY[lt] == "representation"),
@@ -251,7 +249,7 @@ def employer_graph(lca, emp, poc):
             pl.col("component_corroborated_edges") / pl.col("component_edge_count")).otherwise(0.0),
     )
     # Drawable is not reviewable: an oversized component with no facilitator may still be drawn.
-    return out.with_columns(component_drawable=_flag((size > 1) & (
+    return out.with_columns(component_drawable=flag((size > 1) & (
         (size <= MAX_COMPONENT_SIZE)
         | ((size <= MAX_DRAWABLE_COMPONENT_SIZE) & (pl.col("component_representation_values") == 0)
            & (pl.col("component_pct_corroborated_edges") >= MIN_DRAWABLE_CORROBORATED_SHARE)))))
@@ -287,6 +285,6 @@ def graph_hub_attributes(lca):
         employer_count=pl.col("employer_name_key").n_unique(),
         member_sample=pl.col("employer_name_key").unique().sort().head(20).str.join("; "))
         .filter(pl.col("employer_count") >= MIN_HUB_REPORT_DEGREE)
-        .with_columns(excluded_from_graph=_flag(pl.col("employer_count") > MAX_SHARED_ATTRIBUTE_DEGREE),
-                      exclusive_tier_eligible=_flag(pl.col("employer_count") <= EXCLUSIVE_ATTRIBUTE_DEGREE))
+        .with_columns(excluded_from_graph=flag(pl.col("employer_count") > MAX_SHARED_ATTRIBUTE_DEGREE),
+                      exclusive_tier_eligible=flag(pl.col("employer_count") <= EXCLUSIVE_ATTRIBUTE_DEGREE))
         .sort(pl.col("employer_count"), "link_type", "attr_value", descending=[True, False, False]))

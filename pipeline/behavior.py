@@ -3,6 +3,7 @@
 # Every date is filing_date (RECEIVED_DATE), never BEGIN_DATE (trap 1).
 import polars as pl
 
+from pipeline.enrich import flag
 from pipeline.io import ALIGNED_FY as ALIGNED
 
 COMPLETE_FY = ALIGNED  # same years since FY2026 Q3/Q4 landed; split again if a partial LCA year is added
@@ -16,10 +17,6 @@ MIN_ALIGNED_FILINGS_FOR_WITHDRAWAL = 3
 HIGH_WITHDRAWAL_SHARE = 0.30
 
 
-def _flag(cond):
-    return pl.when(cond).then(1).otherwise(0).cast(pl.Int32)
-
-
 def _ratio(num, den):
     return pl.when(den > 0).then(num / den).otherwise(0.0).cast(pl.Float64)
 
@@ -29,13 +26,13 @@ def employer_behavior(enriched, uscis):
     d = pl.col("filing_date")
     (sm, sd), (em, ed) = PREREG
     df = enriched.with_columns(
-        in_complete_fy=_flag(pl.col("fy").is_in(COMPLETE_FY)),
-        in_aligned=_flag(pl.col("fy").is_in(ALIGNED)),
-        in_prereg=_flag(((d.dt.month() == sm) & (d.dt.day() >= sd)) | ((d.dt.month() == em) & (d.dt.day() <= ed))),
-        in_cap_file=_flag(d.dt.month().is_in(CAP_FILE_MONTHS)),
-        attest_dependent=_flag(pl.col("H_1B_DEPENDENT").fill_null("").str.strip_chars() == "Yes"),
-        attest_willful=_flag(pl.col("WILLFUL_VIOLATOR").fill_null("").str.strip_chars() == "Yes"),
-        attest_secondary=_flag(pl.col("SECONDARY_ENTITY").fill_null("").str.strip_chars() == "Yes"),
+        in_complete_fy=flag(pl.col("fy").is_in(COMPLETE_FY)),
+        in_aligned=flag(pl.col("fy").is_in(ALIGNED)),
+        in_prereg=flag(((d.dt.month() == sm) & (d.dt.day() >= sd)) | ((d.dt.month() == em) & (d.dt.day() <= ed))),
+        in_cap_file=flag(d.dt.month().is_in(CAP_FILE_MONTHS)),
+        attest_dependent=flag(pl.col("H_1B_DEPENDENT").fill_null("").str.strip_chars() == "Yes"),
+        attest_willful=flag(pl.col("WILLFUL_VIOLATOR").fill_null("").str.strip_chars() == "Yes"),
+        attest_secondary=flag(pl.col("SECONDARY_ENTITY").fill_null("").str.strip_chars() == "Yes"),
         secondary_entity_name=pl.when(pl.col("SECONDARY_ENTITY_BUSINESS_NAME").fill_null("").str.strip_chars() != "")
             .then(pl.col("SECONDARY_ENTITY_BUSINESS_NAME").str.to_uppercase().str.strip_chars()),
     )
@@ -77,10 +74,10 @@ def employer_behavior(enriched, uscis):
         beh_burst_share=_ratio(c("beh_max_14d_filings"), c("beh_filings_complete_fy")),
         beh_pct_withdrawn_aligned=_ratio(c("beh_withdrawn_filings_aligned"), c("_filings_aligned")),
         beh_worksite_states_per_filing=_ratio(c("_distinct_worksite_states").cast(pl.Float64), c("_filings_full")),
-        beh_prereg_repeats_annually=_flag((c("beh_qualifying_fy_count") >= MIN_HEAVY_FY_FOR_REPEAT)
+        beh_prereg_repeats_annually=flag((c("beh_qualifying_fy_count") >= MIN_HEAVY_FY_FOR_REPEAT)
                                           & (c("beh_prereg_heavy_fy_count") >= MIN_HEAVY_FY_FOR_REPEAT)),
-        beh_dependent_inconsistent=_flag((c("beh_pct_dependent") > 0) & (c("beh_pct_dependent") < 1)),
-        beh_any_willful_violator=_flag(c("beh_pct_willful_violator") > 0),
+        beh_dependent_inconsistent=flag((c("beh_pct_dependent") > 0) & (c("beh_pct_dependent") < 1)),
+        beh_any_willful_violator=flag(c("beh_pct_willful_violator") > 0),
     )
 
     out = uscis.select(k, _pct_withdrawn_full=c("pct_withdrawn").fill_null(0.0),
@@ -97,7 +94,7 @@ def employer_behavior(enriched, uscis):
     out = out.with_columns(
         beh_withdrawal_window_gap=(c("_pct_withdrawn_full") - c("beh_pct_withdrawn_aligned")).cast(pl.Float64),
         # withdrawn LCAs with no petition behind them
-        beh_lottery_ticket_pattern=_flag((c("_filings_aligned").fill_null(0) >= MIN_ALIGNED_FILINGS_FOR_WITHDRAWAL)
+        beh_lottery_ticket_pattern=flag((c("_filings_aligned").fill_null(0) >= MIN_ALIGNED_FILINGS_FOR_WITHDRAWAL)
                                          & (c("beh_pct_withdrawn_aligned") >= HIGH_WITHDRAWAL_SHARE)
                                          & (c("_adjudicated_matched") == 0)),
     )

@@ -3,6 +3,8 @@
 # row count and the expected column count, because an empty frame reports zero nulls.
 import polars as pl
 
+from pipeline.allowlist import ALLOWLIST_MIN_DEGREE
+from pipeline.graph import MAX_COMPONENT_SIZE
 from pipeline.io import ALIGNED_FY, USCIS_WINDOW_END
 from pipeline.scored import all_rule_names
 
@@ -19,12 +21,10 @@ SOS_FLAGS = ["flag_sos_not_found", "flag_sos_inactive", "flag_no_right_to_transa
 CRITICAL_BAND = (5, 150)
 MIN_CRITICAL_SMALL_TRACK = 1
 RISK_TIERS = ["CRITICAL", "HIGH", "MEDIUM", "LOW"]
-MAX_REVIEWABLE_COMPONENT = 25
 MAX_OVERSIZED_SHARE = 0.15
 MIN_REVIEWABLE_EMPLOYERS = 4425
 ALLOWLIST_DECLINED = 13
 ALLOWLIST_MIN_COLUMNS = 25
-ALLOWLIST_MIN_DEGREE = 2
 
 c = pl.col
 
@@ -73,7 +73,7 @@ def qa_checks(f):
 
     graph_rows = graph.height
     unconverged = _n(graph, c("component_converged").fill_null(0) != 1)
-    oversized_share = _n(graph, c("component_size") > MAX_REVIEWABLE_COMPONENT) / graph_rows if graph_rows else 0.0
+    oversized_share = _n(graph, c("component_size") > MAX_COMPONENT_SIZE) / graph_rows if graph_rows else 0.0
     reviewable = _n(graph, c("component_reviewable").fill_null(0) == 1)
 
     net_cols = [x for x in NETWORK_FEATURES if x in net.columns]

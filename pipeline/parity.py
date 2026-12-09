@@ -48,6 +48,7 @@ if __name__ == "__main__":
     f, ok = run(), True
     for name, key in KEYS.items():
         r = compare(f[name], pl.read_parquet(SNAP / f"{name}.parquet"), key)
-        ok &= clean(r)
-        print(f"{'OK  ' if clean(r) else 'DIFF'} {name}: " + ", ".join(f"{k}={v}" for k, v in r.items()))
+        good = clean(r)
+        ok &= good
+        print(f"{'OK  ' if good else 'DIFF'} {name}: " + ", ".join(f"{k}={v}" for k, v in r.items()))
     sys.exit(0 if ok else 1)

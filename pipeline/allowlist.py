@@ -4,6 +4,7 @@
 # full reasoning and measurements behind each constant and curated note.
 import polars as pl
 
+from pipeline.enrich import flag
 from pipeline.graph import (MAX_SHARED_ATTRIBUTE_DEGREE, POC_FAMILY, attribute_values,
                             filing_attributes, poc_attribute_values)
 
@@ -161,10 +162,6 @@ COLUMNS = ["allowlist_key", "link_type", "attr_slot", "attr_value", "family", "e
            "curated_distinct_suites", "curated_entry_stale"]
 
 
-def _flag(cond):
-    return pl.when(cond).then(1).otherwise(0).cast(pl.Int32)
-
-
 def _s(c):
     return (pl.col(c) if isinstance(c, str) else c).cast(pl.String)
 
@@ -208,19 +205,19 @@ def multitenancy_allowlist(lca, poc):
                        brand_exclusivity=pl.when(pl.col("brand_statewide_employers") > 0)
                        .then(pl.col("brand_members") / pl.col("brand_statewide_employers")).otherwise(0.0)))
     b = b.with_columns(
-        rule_volume_practice=_flag(rep & over_cap),
-        rule_practice_agent=_flag(rep & ~over_cap & (pl.col("firm_cooccurrence") >= PRACTICE_AGENT_COOCCURRENCE)),
-        rule_corporate_family=_flag(
+        rule_volume_practice=flag(rep & over_cap),
+        rule_practice_agent=flag(rep & ~over_cap & (pl.col("firm_cooccurrence") >= PRACTICE_AGENT_COOCCURRENCE)),
+        rule_corporate_family=flag(
             pl.col("family").is_in(["physical", POC_FAMILY])
             & (pl.col("brand_share") >= BRAND_MIN_SHARE) & (pl.col("brand_exclusivity") >= BRAND_MIN_EXCLUSIVITY)
             & (pl.col("brand_members") >= BRAND_MIN_MEMBERS)
             & (pl.col("brand_token").str.len_chars() >= BRAND_MIN_TOKEN_CHARS)),
-        curated_allowlisted=_flag(pl.col("curated_verdict") == GI),
-        curated_declined=_flag(pl.col("curated_verdict") == RC),
+        curated_allowlisted=flag(pl.col("curated_verdict") == GI),
+        curated_declined=flag(pl.col("curated_verdict") == RC),
     )
     rule_any = pl.max_horizontal("rule_volume_practice", "rule_practice_agent", "rule_corporate_family",
                                  "curated_allowlisted") == 1
-    b = b.with_columns(allowlisted=_flag((pl.col("curated_declined") == 0) & rule_any))
+    b = b.with_columns(allowlisted=flag((pl.col("curated_declined") == 0) & rule_any))
     b = b.with_columns(
         allowlist_class=pl.when(pl.col("curated_declined") == 1).then(pl.lit(""))
         .when(pl.col("curated_allowlisted") == 1).then(pl.col("curated_class"))
@@ -252,7 +249,7 @@ def multitenancy_allowlist(lca, poc):
     # corporate_family suppresses the cluster only; the edge between subsidiaries is real.
     b = b.with_columns(
         suppresses_cluster_signal=pl.col("allowlisted"),
-        suppresses_graph_edge=_flag((pl.col("allowlisted") == 1) & (pl.col("allowlist_class") != "corporate_family")),
+        suppresses_graph_edge=flag((pl.col("allowlisted") == 1) & (pl.col("allowlist_class") != "corporate_family")),
         allowlist_key=pl.concat_str(key, separator="::"),
         curated_entry_stale=pl.lit(0, pl.Int32),
     )
