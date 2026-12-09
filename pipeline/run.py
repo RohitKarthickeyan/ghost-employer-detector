@@ -34,7 +34,7 @@ def dry() -> None:
 def run(read=io.read) -> dict:
     f = {}
     f["clean_lca"] = clean_lca(*(read(f"lca_fy{y}") for y in (2024, 2025, 2026)))
-    f["clean_uscis"] = clean_uscis(read("uscis_fy2024"), read("uscis_fy2025"))
+    f["clean_uscis"] = clean_uscis(*(read(f"uscis_fy{y}") for y in io.ALIGNED_FY))
     f["clean_bls"] = clean_bls(read("bls_tx"))
     f["lca_enriched"] = lca_enriched(f["clean_lca"], f["clean_bls"])
     f["employer_base"] = employer_base(f["lca_enriched"])
@@ -62,6 +62,7 @@ def run(read=io.read) -> dict:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--old", action="store_true", help="old inputs and FY2024-FY2025 window")
     if ap.parse_args().dry:
         dry()
     else:

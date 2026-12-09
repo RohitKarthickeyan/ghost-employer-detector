@@ -41,18 +41,18 @@ which makes row-count equality structural rather than argued.
 Two count windows, and they are not interchangeable.
 
 ```
-aligned = FY2024 + FY2025             -> the ONLY valid denominator against USCIS
+aligned = FY2024 + FY2025 + FY2026    -> the ONLY valid denominator against USCIS
 full    = FY2024 + FY2025 + FY2026    -> anything computed from LCA alone
 ```
 
-Counting LCAs over three years against petitions over two drags every ratio down by whatever
-was filed in FY2026. Employers who filed recently look fraudulent, employers who stopped look
+The two coincide since decision 029 but stay separate names: counting LCAs over more years
+than USCIS covers drags every ratio down by whatever was filed in the extra year. Employers who filed recently look fraudulent, employers who stopped look
 clean, and the ranking becomes a confident proxy for filing recency.
 
-**FY2026 is a single cumulative file ending March 2026.** It has no April to June rows, so
-any seasonal share computed against it is inflated for everyone. `employer_behavior` handles
-this by defining a COMPLETE_FY window separately from ALIGNED. The two are identical today
-but for different reasons, and will diverge when FY2026 Q3/Q4 land.
+**One place for the window:** `pipeline/io.py` `ALIGNED_FY` and `USCIS_WINDOW_END`; `--old`
+restores FY2024 + FY2025 for snapshot parity. `employer_behavior` keeps COMPLETE_FY (years with
+all four LCA quarters) as a separate name, equal to ALIGNED today; a partial LCA year inflates
+every seasonal share, so split them again if one is added.
 
 State in a comment which window each feature uses.
 

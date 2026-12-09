@@ -3,7 +3,7 @@
 | Source | Grain | Notes |
 |---|---|---|
 | DOL LCA disclosure | One LCA application | Quarterly files. All four quarters per FY required. FY2024 to FY2026 complete in `Data/LCA/` |
-| USCIS H-1B Employer Data Hub | Employer x fiscal year | FY2024 and FY2025 only |
+| USCIS H-1B Employer Data Hub | Employer x fiscal year | FY2024 to FY2026 (2026-11-18 export, through FY2026 Q4) |
 | BLS OEWS | State x SOC | May 2025 state file, Texas rows |
 | Texas Comptroller | Entity | JSON API, see `registry-api.md` |
 
@@ -29,8 +29,8 @@ analysis is a different thing and is barred by the hard constraint: it requires 
 individuals across employers. It is also already published, so cite it rather than re-derive
 it.
 
-**Exclude USCIS FY2026.** Adjudication lags filing, and a partial recent year depresses every
-recent filer's ratio.
+**Aligned window is FY2024 to FY2026** (decision 029). Use only complete hub years: a partial
+recent year depresses every recent filer's ratio, because adjudication lags filing.
 
 **DOL and BLS return 403 to scripted download**, including on direct file URLs with browser
 headers. A real browser works: on 2026-11-18 a `playwright-core` script driving installed Edge

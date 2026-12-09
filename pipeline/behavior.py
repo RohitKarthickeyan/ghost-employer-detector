@@ -3,8 +3,9 @@
 # Every date is filing_date (RECEIVED_DATE), never BEGIN_DATE (trap 1).
 import polars as pl
 
-COMPLETE_FY = [2024, 2025]  # FY2026 file has no April-June rows
-ALIGNED = [2024, 2025]
+from pipeline.io import ALIGNED_FY as ALIGNED
+
+COMPLETE_FY = ALIGNED  # same years since FY2026 Q3/Q4 landed; split again if a partial LCA year is added
 PREREG = ((2, 1), (3, 20))  # (month, day) start and end, around early-March cap registration
 CAP_FILE_MONTHS = [4, 5, 6]
 BURST_DAYS = 14

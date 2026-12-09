@@ -1,9 +1,9 @@
 # GRAIN CHANGE: filing in, employer out. The only grain change in the pipeline.
-# positions_aligned = FY2024+FY2025, the only valid denominator against USCIS.
+# positions_aligned = io.ALIGNED_FY, the only valid denominator against USCIS.
 # positions_full = FY2024..FY2026, for anything computed from LCA alone.
 import polars as pl
 
-ALIGNED = [2024, 2025]
+from pipeline.io import ALIGNED_FY as ALIGNED
 FLAGS = ["flag_no_suite_token", "flag_wage_at_floor", "flag_below_market",
          "flag_level1_senior_title", "flag_worksite_out_of_state"]
 RECENT = {

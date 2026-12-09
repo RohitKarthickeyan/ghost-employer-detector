@@ -3,7 +3,8 @@
 # row count and the expected column count, because an empty frame reports zero nulls.
 import polars as pl
 
-from pipeline.scored import USCIS_WINDOW_END, all_rule_names
+from pipeline.io import ALIGNED_FY, USCIS_WINDOW_END
+from pipeline.scored import all_rule_names
 
 KEY = "employer_name_key"
 MIN_FEATURE_COLUMNS = {"employer_graph": 39, "employer_duplication": 27, "employer_behavior": 26, "employer_poc": 8}
@@ -56,7 +57,7 @@ def qa_checks(f):
     employer_rows = base.height
     uscis_rate = _n(usc, c("in_uscis_hub") == 1) / employer_rows if employer_rows else None
     ambiguous = _n(base, c("distinct_fein_last4") > 1)
-    quarters = (lca.filter(c("source_file_fy").is_in(["2024", "2025"])).group_by("source_file_fy")
+    quarters = (lca.filter(c("source_file_fy").is_in([str(y) for y in ALIGNED_FY])).group_by("source_file_fy")
                 .agg(q=c("source_file_quarter").n_unique())["q"].min())
 
     feature_rows = []

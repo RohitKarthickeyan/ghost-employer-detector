@@ -3,9 +3,9 @@
 # employer_scored.py; measurements behind each constant are in that file and decisions 008-017, 020.
 import polars as pl
 
+from pipeline.io import USCIS_WINDOW_END
 from pipeline.graph import MAX_SHARED_ATTRIBUTE_DEGREE, attribute_values, poc_attribute_values
 
-USCIS_WINDOW_END = pl.date(2025, 9, 30)  # bump whenever USCIS data is refreshed
 BURST_HIGH = 0.70  # measured, large track only
 BURST_EXTREME = 0.90
 LOW_CONVERSION = 0.25  # measured: below large-track p10
