@@ -1,0 +1,16 @@
+Data/
+out/
+foundry-repo/
+.env*
+.claude/
+tests/
+CLAUDE.md
+AGENTS.md
+**/CONTEXT.md
+docs/progress/
+PRD*.md
+prep/test_*.py
+__pycache__/
+.venv/
+node_modules/
+.mcp.json
