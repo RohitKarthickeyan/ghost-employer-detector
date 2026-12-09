@@ -14,8 +14,6 @@ What it does not do:
   aggregate.
 - **Texas only.** Fiscal years FY2024 to FY2026.
 
-Known limitations are in `docs/reference/limitations.md`.
-
 ## Prerequisites
 
 - Python 3.12+. `pip install -e .` installs everything (see `pyproject.toml`).
@@ -23,7 +21,7 @@ Known limitations are in `docs/reference/limitations.md`.
 
 ## 1. Download raw data into `Data/`
 
-`Data/` is not version controlled. Source details: `docs/reference/data-sources.md`.
+`Data/` is not version controlled.
 
 | Source | Where | Put it in |
 |---|---|---|
@@ -58,7 +56,7 @@ python prep/resolve_sos.py
 The scrape is polite (one worker, sleeps between requests) and takes hours. It is resumable:
 results append to `out/sos_cache.jsonl` and cached keys are skipped, so rerun it after an
 interruption. `resolve_sos.py` turns the cache into `out/sos_results.csv` using FEIN-confirmed
-matches only. API details: `docs/reference/registry-api.md`.
+matches only.
 
 ## 4. Build the database
 
@@ -68,7 +66,7 @@ python -m pipeline.run
 
 Builds every frame, prints row counts and the QA summary, and writes `web/data/ghost.sqlite`.
 It exits 1 if any QA gate fails, but still writes the database. `python -m pipeline.run --dry`
-lists the inputs it will read. Gates are described in `docs/reference/qa-gates.md`.
+lists the inputs it will read.
 
 ## 5. Run the app
 
@@ -108,5 +106,3 @@ has no test suite. The web data tests read the real `web/data/ghost.sqlite`; bui
 | `prep/` | Download narrowing, normalization, registry scraper |
 | `pipeline/` | Polars/duckdb transforms, scoring, QA, sqlite export |
 | `web/` | Next.js investigator app |
-| `docs/reference/` | Data sources, traps, detection model, limitations |
-| `docs/decisions/` | One file per design decision |
