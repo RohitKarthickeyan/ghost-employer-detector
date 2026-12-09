@@ -1,4 +1,4 @@
-Data/
+/Data/
 out/*
 !out/sos_cache.jsonl
 .env*
