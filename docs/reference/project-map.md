@@ -64,6 +64,7 @@ the MCP tools** - `create_global_proposal` opens it, approval is a UI action, an
 | `multitenancy_allowlist` | `ri.foundry.main.dataset.c6327a03-c579-4a77-a154-899e4a65de34` |
 | `employer_sos` | `ri.foundry.main.dataset.9feb7fc7-bbc8-4766-b2ea-e6b0a15f64e8` |
 | `employer_scored` | `ri.foundry.main.dataset.f8962826-f8cf-427a-9422-5695c4e33fbe` |
+| `employer_edges` | `ri.foundry.main.dataset.eeef4fa5-b770-44ba-a389-ae0aeacfe32b` |
 | `employer_objects` | `ri.foundry.main.dataset.e79a3a3e-6f78-4cdc-94e9-9e3b767c2809` |
 | `lca_filing_objects` | `ri.foundry.main.dataset.a67f0dce-07c5-4fcf-adeb-d6ca52529585` |
 | `build_specs` | `ri.foundry.main.dataset.3fc52eb0-8724-4af0-887f-b9d3353df0ce` |

@@ -48,7 +48,7 @@ to the snapshot where the snapshot has that dataset (otherwise to the downstream
 
 ## Phase 2: New data
 
-**2.1 Windows decision.** Write decision 028: aligned window becomes FY2024 to FY2026 (both
+**2.1 Windows decision.** Write decision 029: aligned window becomes FY2024 to FY2026 (both
 sources complete), retiring "Exclude USCIS FY2026". Update `data-sources.md`, `architecture.md`.
 - Done when: decision file exists; reference docs agree; window constants changed in one place.
 
