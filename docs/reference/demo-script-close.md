@@ -36,7 +36,7 @@ Close on the reframe. It is the strongest forward-looking idea in the project:
 1. **Tab 3 must gate on `componentDrawable`, not `componentReviewable`.** The demo employer is
    `reviewable = 0`, `drawable = 1`. Gate on the wrong one and the tab closes for no reason.
    Corrected 2026-08-18; the earlier version of this script had it backwards.
-2. **Rank 2 is a known false positive.** Address it before the audience does.
+2. **Rank 20 (Spray Engineering) is a known false positive.** Address it before the audience does.
 3. **The AI explanation may not mention the cluster or the POC.** Whether the prompt edit in
    `aip-logic-spec.md` has been applied to the live function is not verifiable from here. **Read
    the generated paragraph on screen during rehearsal.** If it cites a rule with no number, or
@@ -45,18 +45,16 @@ Close on the reframe. It is the strongest forward-looking idea in the project:
 4. **The reveal depends on a live Google search.** Rehearse it, and take a screenshot as backup.
    Search results move.
 5. **Do not say "16-person company" or any employee count.** See beat 7.
-5b. **NEVER call Duncanville dormant, quiet, or wound down. MEASURED 2026-08-23.** The cluster's
-   peak month is **June, two years running: 59 filings in June 2024, 70 in June 2025.** June 2026
-   is outside the data. Meanwhile Jan-Feb-Mar 2026 reads 0, 1, 3 against 1, 1, 5 in 2024 and
-   0, 1, 2 in 2025, so the recent lull is **the same lull that preceded both of those Junes.**
-   Their Apr-Jun rate is about 2.4x their off-season baseline. Any recency claim anchored to a
-   window ending 2026-03-25 measures seasonality and reports it as activity. This is decision
+5b. **NEVER call Duncanville dormant, quiet, or wound down. Re-measured 2026-12-09.** Outside
+   December 2025 (599), the cluster's peak month is **June, three years running: 59 filings in
+   June 2024, 70 in June 2025, 98 in June 2026.** Jan-Feb-Mar reads 1, 1, 5 in 2024, 0, 1, 2 in
+   2025 and 0, 1, 3 in 2026: **the same lull precedes every June.** Any recency claim anchored to
+   a window edge measures seasonality and reports it as activity. This is decision
    002 (the filing peak is April to June) and decision 017 (absence past the window edge is not
    evidence) arriving together, and it is easy to walk into: it was walked into on 2026-08-23
    while comparing Duncanville to the Slesha cluster.
-   **The honest framing, and it is a better line anyway:** if a DOL refresh lands and June 2026
-   is near zero, that is the first real evidence of a wind-down. If it is another 60-plus, the
-   December 2025 wave was not a finale. Today those two are indistinguishable.
+   **The honest framing:** June 2026 came in at 98, so the December 2025 wave was not a finale.
+   The data ends September 2026; nothing after that is evidence either way.
 6. **Do not tell the lottery story on this employer's screen.** Beat 8 handles this.
 7. **`foundry-repo` local clone is 4 commits behind origin** as of 2026-08-18, and
    `employer_objects` carries a `component_drawable` column that does not exist in the local
@@ -70,7 +68,7 @@ Close on the reframe. It is the strongest forward-looking idea in the project:
 Beats 1, 2, 7 and 8 only.
 
 Open with the gap between the three agencies. State the claim the system makes and does not
-make. Show the queue: 10,509 to 247, and `scoreReasons` in the row. Open the demo employer, and
+make. Show the queue: 12,323 to 262, and `scoreReasons` in the row. Open the demo employer, and
 give exactly three facts: **17 certifications against zero matched petitions, offered wage equal
 to prevailing wage to the dollar on all 17, and 16 job titles across 9 states**. Say the
 certifications-are-not-employees correction. Then the reveal, including the discipline beat about

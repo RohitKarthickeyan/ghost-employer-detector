@@ -9,9 +9,9 @@ Workshop module: **Ghost Employer Investigator**,
 
 ### Tab 1, the Investigator Queue
 
-> This is the whole thesis in one screen. 10,509 employers reduced to **247**.
+> This is the whole thesis in one screen. 12,323 employers reduced to **262**.
 >
-> 23 CRITICAL, 62 HIGH, 162 MEDIUM.
+> 27 CRITICAL, 58 HIGH, 177 MEDIUM.
 >
 > And the most important column is not the score. It is **`scoreReasons`**, right there in the
 > row. Every rule that fired and the points it carried. An investigator can dismiss a case
@@ -19,16 +19,16 @@ Workshop module: **Ghost Employer Investigator**,
 
 Filter to CRITICAL. **Point at the clustering without having engineered it:**
 
-> Look at the top ten. Four of them are the same city, and I never told the system that
+> Look at the top ten. Nine of them are the same city, and I never told the system that
 > Duncanville was interesting. It got there from addresses, phone numbers and shared points of
 > contact.
 
-**Be honest about rank 2 before anyone asks.** `Spray Engineering Devices US Inc` scores 72:
+**Be honest about rank 20 before anyone asks.** `Spray Engineering Devices US Inc` scores 60, CRITICAL:
 
-> Rank two is a false positive and I know it is. It is the US arm of a 30-year-old Indian
+> Rank twenty is a false positive and I know it is. It is the US arm of a 30-year-old Indian
 > process-engineering firm with a hundred patents. One filing, an inactive registry status, and
-> a shared address put it here. A prioritization system that produces zero false positives at
-> the top of the queue has a threshold set too high to be useful, and the cost of this one is
+> a shared address put it here. A prioritization system that produces zero false positives in
+> the CRITICAL tier has a threshold set too high to be useful, and the cost of this one is
 > that somebody spends four minutes on Google.
 
 ### Tab 2, Employer Detail
@@ -47,7 +47,7 @@ Click `DIGITAL TECHNOLOGIES LLC`.
 > **USCIS.** In the hub. One adjudicated petition. Matched to new employment or change of
 > employer: **zero**. Conversion ratio zero.
 >
-> That is the central contradiction. DOL certified 17 applications covering 16 positions. The
+> That is the central contradiction. DOL certified 17 applications, 16 of them for new employment. The
 > agency that actually decides whether a worker may be hired shows no corresponding
 > new-employment petition at all.
 >
@@ -76,7 +76,7 @@ Click `DIGITAL TECHNOLOGIES LLC`.
 ### Tab 3, the Component
 
 **Gate this tab on `componentDrawable`, NOT on `componentReviewable`.** Corrected 2026-08-18.
-`DIGITAL TECHNOLOGIES LLC` is `componentReviewable = 0` at component size 32, but
+`DIGITAL TECHNOLOGIES LLC` is `componentReviewable = 0` at component size 31, but
 `componentDrawable = 1`. The two flags exist precisely to separate these questions: reviewable
 gates **scoring**, drawable gates **the picture**. An oversized component stays drawable when no
 attorney, law firm or preparer value holds it together and corroborated edges are the majority,
@@ -85,7 +85,7 @@ because the shared-facilitator explanation does not apply to it.
 Gate on reviewable and the tab closes on the demo employer for no good reason. This distinction
 is worth 15 seconds on stage:
 
-> This component is 32 employers, which is over the threshold where I let a component carry
+> This component is 31 employers, which is over the threshold where I let a component carry
 > points, because groups that large are usually a law firm's client list. So it scores nothing
 > here. But it is still safe to *look* at, because nothing shared by an attorney or a preparer is
 > holding it together. Those are two different questions and the system answers them separately.
@@ -93,14 +93,14 @@ is worth 15 seconds on stage:
 **The connected-employers table is the strongest single screen in the demo.** From the selected
 employer, traverse `edgesAsSource` and `edgesAsTarget`, union them, filter `linkTypesList` on one
 attribute type, then traverse back to Employer. Filtered to `poc` on the demo employer it returns
-**27 employers**, 26 of them also sharing the address, 24 of those `corroborated`.
+**26 employers**, 25 of them also sharing the address, all 25 `corroborated`.
 
 `CLOUD BIG DATA TECHNOLOGIES LLC`, the company Bloomberg actually named, is a row in that table.
 
-**Say 27 and 10 are answering different questions, or do not put them on screen together.**
-`gatedPocPersonCluster` is 10: how many employers name the *same* person. The 27 is how many are
+**Say 26 and 10 are answering different questions, or do not put them on screen together.**
+`gatedPocPersonCluster` is 10: how many employers name the *same* person. The 26 is how many are
 POC-linked at all, across every point of contact on every filing. `employerPocName` shows only
-the most recent one, and this employer has two. A screen showing 27 beside a panel reading 10
+the most recent one, and this employer has two. A screen showing 26 beside a panel reading 10
 contradicts itself, and that is exactly what a sharp reviewer catches.
 
 ### The AI explanation
@@ -126,7 +126,7 @@ contradicts itself, and that is exactly what a sharp reviewer catches.
 > Everything you have seen came from three government datasets and a state registry. The
 > pipeline has never read a news article. It does not know what a news article is.
 >
-> It ranked this employer number one out of 10,509 on arithmetic.
+> It ranked this employer seventh out of 12,323 on arithmetic, and the six above it share its road.
 >
 > Now. This is the employer's own named point of contact, from Section C of the Department of
 > Labor form. The employer wrote this name themselves. It is on 10 of the 34 companies on this
@@ -140,7 +140,7 @@ and told Bloomberg he is only a registered agent for the companies.
 
 > The reporting names 13 related companies.
 >
-> **This pipeline found 34 on one road, holding 1,026 certified labor condition applications.**
+> **This pipeline found 34 on one road, holding 1,145 certified labor condition applications.**
 
 **Now the discipline beat. Do not skip it. It is worth more than the reveal.**
 
@@ -156,16 +156,17 @@ and told Bloomberg he is only a registered agent for the companies.
 >
 > There is also something in the data the reporting does not cover. The largest month in this
 > cluster's entire history is **December 2025**, well after that investigation was published.
-> 599 certified applications in three weeks, 58 percent of everything the cluster has ever
+> 599 certified applications in three weeks, 52 percent of everything the cluster has ever
 > filed, across 21 entities, eleven of which filed between 50 and 57 each.
 >
-> And I will flag the limit on that too: my data ends in March 2026, so I cannot tell you what
-> happened after. Absence past the edge of the window is not evidence of anything.
+> And it did not stop there: June 2026 brought 98 more, from four entities. My data ends in
+> September 2026, so I cannot tell you what happened after. Absence past the edge of the window
+> is not evidence of anything.
 
 **Then land it:**
 
 > The point is not that I found a case that was already in the newspaper. The point is that the
 > case that was in the newspaper is **the one case where I can check my own work**, and the
-> system independently put it at the top of the queue from public records alone.
+> system independently put that road at the top of the queue from public records alone.
 >
-> There are 246 other employers in this queue. Nobody has written about those.
+> There are 245 employers in this queue off that road. Nobody has written about those.

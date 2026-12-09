@@ -1,7 +1,7 @@
 # Demo script
 
-Written 2026-08-18. Every number below was queried live from `employer_objects` and `qa_checks`
-on that date, not copied from the docs. Re-verify before presenting if anything rebuilds.
+Re-verified 2026-12-09 against `web/data/ghost.sqlite` (FY2024-FY2026, decision 029), queried live,
+not copied from the docs. Re-verify before presenting if anything rebuilds.
 
 Target length **10 minutes**. A 5-minute cut is marked at the end.
 
@@ -14,16 +14,16 @@ CLAUDE.md.
 
 | Fact | Value |
 |---|---|
-| Employers in scope | 10,509 |
-| Certified LCA filings | 158,309 |
-| Tiers | CRITICAL **23**, HIGH **62**, MEDIUM **162**, LOW **10,262** |
-| The queue (above LOW) | **247** |
+| Employers in scope | 12,323 |
+| Certified LCA filings | 195,999 |
+| Tiers | CRITICAL **27**, HIGH **58**, MEDIUM **177**, LOW **12,061** |
+| The queue (above LOW) | **262** |
 | QA checks | **72 of 72 PASS** |
-| Rank 1 | `DIGITAL TECHNOLOGIES LLC`, Duncanville, score **73**, CRITICAL, 8 signals |
-| Wheatland Rd, Duncanville | **34 employers, 1,026 certified LCAs**, 16 of them above LOW |
+| Demo employer | `DIGITAL TECHNOLOGIES LLC`, Duncanville, score **73**, CRITICAL, 8 signals, **rank 7** in the app (ranks 1-8 all Wheatland Rd) |
+| Wheatland Rd, Duncanville | **34 employers, 1,145 certified LCAs**, 17 of them above LOW |
 | One POC person | on **10** of those 34 companies |
 
-**Do not say 35 and 1,027.** That is a city-wide count and it sweeps in an unrelated filer.
+**Do not say 35 and 1,146.** That is a city-wide count and it sweeps in an unrelated filer.
 
 ---
 
@@ -64,7 +64,7 @@ Say this early and mean it. It is the credibility of the whole demo.
 
 > Four sources, all public, all government.
 >
-> **DOL LCA disclosure data.** Three fiscal years, roughly 2.4 million rows nationally. One row
+> **DOL LCA disclosure data.** Three fiscal years, roughly 1.7 million rows nationally. One row
 > per application. It carries the employer, the address, the phone, the job title, the wage,
 > the worksite, the attorney, the preparer, and the employer's own named point of contact.
 >
@@ -76,10 +76,10 @@ Say this early and mean it. It is the credibility of the whole demo.
 > occupation code, so an offered wage can be read against the real market and not just against
 > the employer's own attestation.
 >
-> **The Texas Comptroller business registry.** Scraped for all 10,509 employers, no sampling.
+> **The Texas Comptroller business registry.** Scraped for all 12,323 employers, no sampling.
 > Entity status, right to transact, state of formation, registered agent, officers.
 >
-> Scope is Texas. 10,509 employers, 158,309 certified filings.
+> Scope is Texas. 12,323 employers, 195,999 certified filings.
 
 **If asked why Texas:** the registry has a usable public API and the pipeline needed a state
 where entity resolution could be verified rather than assumed. The LCA, USCIS and BLS layer is
@@ -90,18 +90,18 @@ state-agnostic and scales to roughly 600,000 employers nationally with no change
 Show the lineage graph in Foundry while saying this. Five words: **narrow, enrich, collapse,
 compare, score.**
 
-> `clean_lca` narrows 2.4 million national rows to 158,309: Texas employer, H-1B, certified
+> `clean_lca` narrows 1.7 million national rows to 195,999: Texas employer, H-1B, certified
 > only.
 >
 > `lca_enriched` joins BLS and computes the per-filing flags. Still one row per filing.
 >
-> **Then the grain changes, exactly once, at `employer_base`.** 158,309 filings collapse to
-> 10,509 employers. Grain is the number one source of bugs in a pipeline like this, so it is
+> **Then the grain changes, exactly once, at `employer_base`.** 195,999 filings collapse to
+> 12,323 employers. Grain is the number one source of bugs in a pipeline like this, so it is
 > written in a comment at the top of every single transform, and it changes in exactly one
 > place.
 >
 > Then four transforms run **in parallel off the same filing-grain input**, each producing
-> exactly 10,509 rows.
+> exactly 12,323 rows.
 >
 > `employer_network` builds address, phone and representation clusters. `employer_uscis` left
 > joins the federal hub. `employer_behavior` computes filing burst, withdrawal rate and
@@ -120,9 +120,9 @@ compare, score.**
 separates a working pipeline from a demo:
 
 > There are two time windows and they are not interchangeable. LCA counts against USCIS
-> petitions must use FY2024 plus FY2025 only, because USCIS FY2026 data does not exist yet.
-> Count three years of LCAs against two years of petitions and every recent filer looks like a
-> ghost. The ranking silently becomes a proxy for filing recency. Each feature states its window
+> petitions must use only fiscal years both sources cover completely, FY2024 to FY2026 here.
+> Count a year of LCAs against a year of petitions that is missing or partial and every recent
+> filer looks like a ghost. The ranking silently becomes a proxy for filing recency. Each feature states its window
 > in a comment.
 
 ## Beat 5. The scoring model, 60 seconds
@@ -157,7 +157,7 @@ separates a working pipeline from a demo:
 
 This beat is what makes a technical audience believe the rest. Pick two, do not do all four.
 
-> **Null is not a finding, and this is the single biggest risk in the system.** 36.6 percent of
+> **Null is not a finding, and this is the single biggest risk in the system.** 36.8 percent of
 > employers get no usable answer from the Texas registry, mostly because the registry publishes
 > no FEIN for them. If the app renders that as a blank registry panel, a human reads "no record
 > of this company exists", which is the strongest possible ghost signal, manufactured entirely
@@ -165,7 +165,7 @@ This beat is what makes a technical audience believe the rest. Pick two, do not 
 > names the three specific non-answers and forbids converting any absence into evidence.
 
 > **The multi-tenancy allowlist.** A shared address is only suspicious if it is not an office
-> building. One law firm here has 406 employers sharing it. Ungated, that is a 406-node hairball
+> building. One law firm here has 417 employers sharing it. Ungated, that is a 417-node hairball
 > that would dominate the graph and every score attached to it. Gated, it contributes a cluster
 > of one. Both numbers are on the object, side by side, labelled before and after, so a reviewer
 > can see and challenge a suppression that already happened.
