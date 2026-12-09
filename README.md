@@ -1,77 +1,36 @@
 # Ghost Employer Detection Engine
 
-Cross-references four public government datasets about Texas H-1B sponsoring employers and
-produces a prioritized review queue. Each employer in the queue arrives with the specific
-records that contradict each other, cited to their source.
+An investigator tool that cross-references four public government datasets about Texas H-1B
+sponsoring employers and turns 12,323 employers into a prioritized review queue of a few hundred.
+Each employer in the queue arrives with the specific records that contradict each other, already
+assembled.
 
-What it does not do:
+## Why it matters
 
-- **It never asserts fraud.** It shows that government records contradict each other in
-  ways that are hard to explain innocently, and that a human should look. Employer names are
-  shown, always framed as records, never as an accusation.
-- **No individual beneficiary analysis.** All data is employer-grain. There are no worker
-  names in any source, and none are matched or scraped. Worker-side signals appear only in
-  aggregate.
-- **Texas only.** Fiscal years FY2024 to FY2026.
+The Department of Labor certifies labor condition applications by attestation, so a shell company
+can hold a certified application for a job that does not exist. USCIS adjudicates one petition at a
+time and cannot see that the same address, phone number or contact person appears across dozens of
+other petitioners. Each agency sees its own slice. Joining the Department of Labor, USCIS, Bureau of
+Labor Statistics and Texas business registry records gives the cross-agency view that none of them
+has alone, and points a human reviewer at the employers worth a closer look.
 
-## Prerequisites
+## Features
 
-- Python 3.12+. `pip install -e .` installs everything (see `pyproject.toml`).
-- Node 24 (uses the built-in `node:sqlite`).
+- **Review queue** sorted by risk tier and score, with filters and a plain-language list of the
+  records that contradict for each employer.
+- **Employer detail** covering filings, Texas registry status, USCIS outcomes and network clusters.
+- **Claude explanations** that summarize why an employer was flagged and what to verify first.
+- **Linked-group graph** showing employers that share addresses, phones, contacts or filing agents,
+  filterable by relation type, with a focus view of any one employer's direct links.
+- **QA gates** on every pipeline run, so a broken join cannot quietly look like a signal.
 
-## 1. Download raw data into `Data/`
+## Stack
 
-`Data/` is not version controlled.
+- **Pipeline:** Python 3.12, polars, duckdb. Builds a single SQLite artifact (`web/data/ghost.sqlite`).
+- **App:** Next.js and TypeScript on Node 24 (`node:sqlite`), deployed on Vercel.
+- **Explanations:** Claude Sonnet through the Anthropic SDK, with prompt caching.
 
-| Source | Where | Put it in |
-|---|---|---|
-| DOL LCA disclosure, FY2024 to FY2026, all four quarterly files per year | dol.gov/agencies/eta/foreign-labor/performance | `Data/LCA/*.xlsx` |
-| USCIS H-1B Employer Data Hub, Texas export | uscis.gov H-1B Employer Data Hub | `Data/USCIS/` |
-| BLS OEWS May 2025, all-data workbook | bls.gov/oes | `Data/BLS/oesm25all/all_data_M_2025.xlsx` |
-
-DOL and BLS refuse scripted downloads (HTTP 403); use a browser. LCA quarterly files are
-quarter-scoped: never mix in DOL's older cumulative FY2026 Q2 file. The USCIS file is
-UTF-16 and tab-separated despite its `.csv` extension. Check the exact file names the
-scripts expect at the top of each `prep/narrow_*.py`.
-
-## 2. Narrow into `out/`
-
-Run from the repo root:
-
-```
-python prep/narrow_lca.py
-python prep/narrow_lca_poc.py
-python prep/narrow_uscis.py
-python prep/narrow_bls.py
-python prep/build_scrape_input.py
-```
-
-## 3. Texas Comptroller registry (slow)
-
-```
-python prep/scrape_sos.py
-python prep/resolve_sos.py
-```
-
-The scrape is polite (one worker, sleeps between requests) and takes hours. It is resumable:
-results append to `out/sos_cache.jsonl` and cached keys are skipped, so rerun it after an
-interruption. `resolve_sos.py` turns the cache into `out/sos_results.csv` using FEIN-confirmed
-matches only.
-
-## 4. Build the database
-
-```
-python -m pipeline.run
-```
-
-Builds every frame, prints row counts and the QA summary, and writes `web/data/ghost.sqlite`.
-It exits 1 if any QA gate fails, but still writes the database. `python -m pipeline.run --dry`
-lists the inputs it will read.
-
-The built database is committed, so a fresh clone can skip steps 1 to 4 and run the app.
-Stop a running app before rebuilding: on Windows it holds the file open and the swap fails.
-
-## 5. Run the app
+## Run locally
 
 ```
 cd web
@@ -79,33 +38,5 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. The queue is at `/`, employer detail at `/employer/<id>`.
-For a production build: `npm run build && npm start`.
-
-### Optional: AI explanations
-
-Each above-LOW employer can show a plain-language explanation generated by Claude
-(`claude-sonnet-5-5`). Put `ANTHROPIC_API_KEY=...` in a `.env` file at the repo root. Without
-a key the app works normally and shows "Explanation unavailable".
-
-Explanations are cached in `web/.cache/explanations/`. `npm run warm` pre-generates all of
-them and **makes real, billed API calls**. Run `npm run warm -- --dry` first to see how many,
-or `--limit N` to cap it.
-
-## Tests
-
-```
-pytest tests/fast
-cd web && npm test
-```
-
-All `tests/` folders, including `web/tests/`, are local-only (gitignored), so a fresh clone
-has no test suite. The web data tests read the real `web/data/ghost.sqlite`; build it first.
-
-## Layout
-
-| Path | Contents |
-|---|---|
-| `prep/` | Download narrowing, normalization, registry scraper |
-| `pipeline/` | Polars/duckdb transforms, scoring, QA, sqlite export |
-| `web/` | Next.js investigator app |
+Set `ANTHROPIC_API_KEY` in a root `.env` for explanations. To rebuild the database from raw data,
+run `python -m pipeline.run` from the repo root.
