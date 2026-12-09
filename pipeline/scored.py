@@ -193,7 +193,7 @@ def employer_scored(base, usc, graph, beh, dup, sos, allow, lca, poc, pocf):
         ungated_poc_cluster=c("degree").max(),
     )
     officers = (sos.filter(c("sos_officer_key_list").is_not_null() & (c("sos_officer_key_list").str.strip_chars(" ") != ""))
-                .select("employer_name_key", officer=c("sos_officer_key_list").str.split("|")).explode("officer")
+                .select("employer_name_key", officer=c("sos_officer_key_list").str.split("|")).explode("officer", empty_as_null=False)
                 .filter(c("officer").str.strip_chars(" ") != ""))
     officer = (officers.join(_degree(officers, "officer", "officer_degree"), on="officer", how="left")
                .group_by("employer_name_key").agg(max_officer_degree=c("officer_degree").max())
