@@ -68,6 +68,9 @@ Builds every frame, prints row counts and the QA summary, and writes `web/data/g
 It exits 1 if any QA gate fails, but still writes the database. `python -m pipeline.run --dry`
 lists the inputs it will read.
 
+The built database is committed, so a fresh clone can skip steps 1 to 4 and run the app.
+Stop a running app before rebuilding: on Windows it holds the file open and the swap fails.
+
 ## 5. Run the app
 
 ```
