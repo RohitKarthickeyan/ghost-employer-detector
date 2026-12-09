@@ -46,6 +46,16 @@ export default async function ComponentPage({ params, searchParams }: {
     return [m.employer_id, { i, a, x: C + R * Math.cos(a), y: C + R * Math.sin(a) }];
   }));
   const here = from ? pos.get(from)?.i : undefined;
+  const shared = new Map<string, string[]>();
+  for (const e of shownEdges) {
+    if (e.src === from) shared.set(e.dst, e.link_types_list);
+    else if (e.dst === from) shared.set(e.src, e.link_types_list);
+  }
+  const rows = here == null ? shown : shown.filter((m) => m.employer_id === from || shared.has(m.employer_id));
+  const by = link ? ` by ${(LINK_LABEL[link] ?? link).toLowerCase()}` : "";
+  const focusHref = (eid: string) =>
+    `/component/${encodeURIComponent(id)}?from=${encodeURIComponent(eid)}${link ? `&link=${encodeURIComponent(link)}` : ""}`;
+  const allHref = `/component/${encodeURIComponent(id)}${link ? `?link=${encodeURIComponent(link)}` : ""}`;
   // Hovering node i highlights edges classed e<i>; the origin employer's edges show until something is hovered.
   const css = shown.map((_, i) => `.graph svg:has(#n${i}:hover) line.e${i}{opacity:1;stroke:#2457c5;stroke-width:1.6}`).join("")
     + (here == null ? "" : `.graph svg:not(:has(a:hover)) line.e${here}{stroke:#2457c5;stroke-width:1.4}`);
@@ -93,7 +103,7 @@ export default async function ComponentPage({ params, searchParams }: {
             const deg = (p.a * 180) / Math.PI, left = Math.cos(p.a) < 0;
             const lx = C + (R + r + 6) * Math.cos(p.a), ly = C + (R + r + 6) * Math.sin(p.a);
             return [
-              <a key={m.employer_id} id={`n${p.i}`} href={href(m.employer_id)}>
+              <a key={m.employer_id} id={`n${p.i}`} href={focusHref(m.employer_id)}>
                 <circle className={p.i === here ? "here" : undefined} cx={p.x} cy={p.y} r={r} fill={TIER_COLOR[m.risk_tier]} />
                 <title>{`${m.employer_name} (${m.risk_tier}, score ${m.risk_score}, ${m.filing_count} filings)`}</title>
               </a>,
@@ -110,17 +120,25 @@ export default async function ComponentPage({ params, searchParams }: {
             {Object.entries(TIER_COLOR).map(([t, c]) => <li key={t}><i style={{ background: c }} />{t}</li>)}
           </ul>
           <p className="muted">Node size is filing count. A line means two employers share a filing attribute:
-            address, phone, point of contact, attorney, law firm or preparer. Hover a node to show its links; click to open it.</p>
-          {here != null && <p className="muted">Outlined: the employer you came from.</p>}
+            address, phone, point of contact, attorney, law firm or preparer. Hover a node to show its links; click it to list its links in the
+            table below. Names in the table open the employer.</p>
+          {here != null && <p className="muted">Outlined: the employer in focus.</p>}
         </div>
       </div>
 
+      {here == null ? (
+        <h2>All {shown.length} employers in the graph</h2>
+      ) : (
+        <h2>{shown[here].employer_name} and the {shared.size} employers linked to it{by}{" "}
+          <small className="muted">(<a href={allHref}>show all {shown.length} in the graph</a>)</small></h2>
+      )}
       <table>
-        <thead><tr><th>Employer</th><th>City</th><th>Tier</th><th>Score</th><th>Filings</th><th>USCIS adjudicated</th><th>First filing</th></tr></thead>
+        <thead><tr><th>Employer</th>{here != null && <th>Shared with it</th>}<th>City</th><th>Tier</th><th>Score</th><th>Filings</th><th>USCIS adjudicated</th><th>First filing</th></tr></thead>
         <tbody>
-          {shown.map((m) => (
+          {rows.map((m) => (
             <tr key={m.employer_id}>
               <td><a href={href(m.employer_id)}>{m.employer_name}</a></td>
+              {here != null && <td>{m.employer_id === from ? "(this employer)" : (shared.get(m.employer_id) ?? []).map((t) => LINK_LABEL[t] ?? t).join(", ")}</td>}
               <td>{m.employer_city}</td>
               <td><span className={`badge tier-${m.risk_tier}`}>{m.risk_tier}</span></td>
               <td>{m.risk_score}</td>
