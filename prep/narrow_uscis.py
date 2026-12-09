@@ -5,15 +5,14 @@ Grain: employer x fiscal year.
 The file is UTF-16 and TAB separated despite its .csv extension, and its headers carry
 trailing whitespace. It is already filtered to Texas.
 
-FY2026 is dropped on purpose (CLAUDE.md section 3): adjudication lags filing, and a
-partial recent year depresses every recent filer's ratio.
+Writes FY2024 to FY2026; which years enter the aligned window is decided downstream.
 """
 import pandas as pd
 
 from normalize import employer_name_key
 
 SRC = "Data/USCIS/Employer Information 2026-11-18.csv"
-KEEP_FY = {"2024", "2025"}
+KEEP_FY = {"2024", "2025", "2026"}
 
 # CLAUDE.md section 4 restricts the LCA denominator to NEW_EMPLOYMENT + CHANGE_EMPLOYER
 # positions, so the numerator has to be the matching petition types, not a blanket total.
@@ -29,6 +28,11 @@ ALL_ADJ = MATCHED + [
 ]
 
 
+def to_count(s):
+    """Hub counts of 1,000+ carry a thousands comma (trap 16)."""
+    return pd.to_numeric(s.str.replace(",", "", regex=False), errors="coerce").fillna(0).astype(int)
+
+
 def main():
     df = pd.read_csv(SRC, sep="\t", encoding="utf-16", dtype=str).fillna("")
     df.columns = [c.strip() for c in df.columns]
@@ -42,7 +46,7 @@ def main():
     df["tax_id_last4"] = df["Tax ID"].str.strip()
 
     for c in ALL_ADJ:
-        df[c] = pd.to_numeric(df[c], errors="coerce").fillna(0).astype(int)
+        df[c] = to_count(df[c])
 
     df["adjudicated_matched"] = df[MATCHED].sum(axis=1)
     df["adjudicated_all"] = df[ALL_ADJ].sum(axis=1)
@@ -75,7 +79,7 @@ def main():
               f"adjudicated_all={sub['adjudicated_all'].sum():,}")
 
     dropped = df[~df["Fiscal Year"].str.strip().isin(KEEP_FY)]
-    print(f"  excluded FY2026 and other: {len(dropped):,} rows (per section 3)")
+    print(f"  excluded other FY: {len(dropped):,} rows")
 
 
 if __name__ == "__main__":
