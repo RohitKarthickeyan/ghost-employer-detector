@@ -5,6 +5,8 @@ sponsoring employers and turns 12,323 employers into a prioritized review queue 
 Each employer in the queue arrives with the specific records that contradict each other, already
 assembled.
 
+**Live:** https://ghost-employer-detector.vercel.app/
+
 ## Inspiration
 
 This project was inspired by the 2024 Bloomberg investigation, ["Thousands of US Work Visas Are
