@@ -13,6 +13,7 @@ from pipeline.graph import employer_edges, employer_graph, graph_hub_attributes
 from pipeline.poc import employer_poc
 from pipeline.sos import employer_sos
 from pipeline.clean import clean_bls, clean_lca, clean_uscis
+from pipeline.export import DB, export
 from pipeline.enrich import lca_enriched
 from pipeline.network import employer_network
 from pipeline.objects import employer_objects, lca_filing_objects
@@ -75,4 +76,6 @@ if __name__ == "__main__":
             print(f"FAIL {name}: {value} (expected {expected})")
         fails = (qa["result"] == "FAIL").sum()
         print(f"qa: {qa.height - fails} PASS, {fails} FAIL; done in {time.perf_counter() - t:.1f}s")
+        export(f)
+        print(f"wrote {DB} ({DB.stat().st_size / 1e6:.1f} MB)")
         sys.exit(1 if fails else 0)
