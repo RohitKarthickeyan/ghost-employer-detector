@@ -1,18 +1,22 @@
 import { notFound } from "next/navigation";
 import { getComponent } from "../../../lib/data";
+import LinkFilter from "./LinkFilter";
 
 const TIER_COLOR: Record<string, string> = { CRITICAL: "#a40000", HIGH: "#b35300", MEDIUM: "#d4b106", LOW: "#9aa0a8" };
 const S = 880, C = S / 2, R = 240;
+const LINK_LABEL: Record<string, string> = {
+  address: "Address", phone: "Phone", poc: "Point of contact", attorney: "Attorney", lawfirm: "Law firm", preparer: "Preparer",
+};
 const short = (n: string) => {
   const t = n.replace(/[,.]/g, "").replace(/\s+(LLC|INC|CORP|CORPORATION|LTD|LP|PLLC|CO)$/i, "");
   return t.length > 24 ? t.slice(0, 23) + "\u2026" : t;
 };
 
 export default async function ComponentPage({ params, searchParams }: {
-  params: Promise<{ id: string }>; searchParams: Promise<{ from?: string }>;
+  params: Promise<{ id: string }>; searchParams: Promise<{ from?: string; link?: string }>;
 }) {
   const id = decodeURIComponent((await params).id);
-  const from = (await searchParams).from;
+  const { from, link = "" } = await searchParams;
   const { members, edges } = getComponent(id);
   if (!members.length) notFound();
   const h = members[0];
@@ -28,16 +32,24 @@ export default async function ComponentPage({ params, searchParams }: {
     );
   }
 
+  const typeCount = new Map<string, number>();
+  for (const e of edges) for (const t of e.link_types_list) typeCount.set(t, (typeCount.get(t) ?? 0) + 1);
+  const options = [...typeCount].sort((a, b) => b[1] - a[1])
+    .map(([t, n]): [string, string] => [t, `${LINK_LABEL[t] ?? t} (${n} links)`]);
+  const shownEdges = link ? edges.filter((e) => e.link_types_list.includes(link)) : edges;
+  const linked = new Set(shownEdges.flatMap((e) => [e.src, e.dst]));
+  const shown = link ? members.filter((m) => linked.has(m.employer_id)) : members;
+
   // ponytail: circular layout with radial labels, readable to about 40 members; force layout if larger groups get drawn
-  const pos = new Map(members.map((m, i) => {
-    const a = (2 * Math.PI * i) / members.length - Math.PI / 2;
+  const pos = new Map(shown.map((m, i) => {
+    const a = (2 * Math.PI * i) / shown.length - Math.PI / 2;
     return [m.employer_id, { i, a, x: C + R * Math.cos(a), y: C + R * Math.sin(a) }];
   }));
   const here = from ? pos.get(from)?.i : undefined;
   // Hovering node i highlights edges classed e<i>; the origin employer's edges show until something is hovered.
-  const css = members.map((_, i) => `.graph svg:has(#n${i}:hover) line.e${i}{opacity:1;stroke:#2457c5;stroke-width:1.6}`).join("")
+  const css = shown.map((_, i) => `.graph svg:has(#n${i}:hover) line.e${i}{opacity:1;stroke:#2457c5;stroke-width:1.6}`).join("")
     + (here == null ? "" : `.graph svg:not(:has(a:hover)) line.e${here}{stroke:#2457c5;stroke-width:1.4}`);
-  const maxF = Math.max(...members.map((m) => m.filing_count), 1);
+  const maxF = Math.max(...shown.map((m) => m.filing_count), 1);
 
   return (
     <main>
@@ -57,10 +69,17 @@ export default async function ComponentPage({ params, searchParams }: {
         <p>This group is larger than a workable review set; it is drawn for context only.</p>
       )}
 
+      <LinkFilter options={options} value={link} from={from} />
+      <p className="muted">
+        {link
+          ? `${shown.length} of ${members.length} employers linked by ${(LINK_LABEL[link] ?? link).toLowerCase()} (${shownEdges.length} links).`
+          : `${members.length} employers, ${edges.length} links, all relation types.`}
+      </p>
+
       <div className="graph">
         <style>{css}</style>
         <svg width={S} height={S} viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Employers linked by shared filing attributes">
-          {edges.map((e) => {
+          {shownEdges.map((e) => {
             const a = pos.get(e.src), b = pos.get(e.dst);
             return a && b && (
               <line key={e.edge_id} className={`e${a.i} e${b.i}`} x1={a.x} y1={a.y} x2={b.x} y2={b.y}>
@@ -68,7 +87,7 @@ export default async function ComponentPage({ params, searchParams }: {
               </line>
             );
           })}
-          {members.map((m) => {
+          {shown.map((m) => {
             const p = pos.get(m.employer_id)!;
             const r = 5 + 13 * Math.sqrt(m.filing_count / maxF);
             const deg = (p.a * 180) / Math.PI, left = Math.cos(p.a) < 0;
@@ -90,8 +109,8 @@ export default async function ComponentPage({ params, searchParams }: {
           <ul className="legend">
             {Object.entries(TIER_COLOR).map(([t, c]) => <li key={t}><i style={{ background: c }} />{t}</li>)}
           </ul>
-          <p className="muted">Node size is filing count. A line means two employers share an address, phone,
-            representation or point of contact. Hover a node to show its links; click to open it.</p>
+          <p className="muted">Node size is filing count. A line means two employers share a filing attribute:
+            address, phone, point of contact, attorney, law firm or preparer. Hover a node to show its links; click to open it.</p>
           {here != null && <p className="muted">Outlined: the employer you came from.</p>}
         </div>
       </div>
@@ -99,7 +118,7 @@ export default async function ComponentPage({ params, searchParams }: {
       <table>
         <thead><tr><th>Employer</th><th>City</th><th>Tier</th><th>Score</th><th>Filings</th><th>USCIS adjudicated</th><th>First filing</th></tr></thead>
         <tbody>
-          {members.map((m) => (
+          {shown.map((m) => (
             <tr key={m.employer_id}>
               <td><a href={href(m.employer_id)}>{m.employer_name}</a></td>
               <td>{m.employer_city}</td>
