@@ -62,6 +62,8 @@ a later status change moves it forward. Use the four new files only. The old fil
 before deleting: all 210,387 cases matched; 3,830 changed `Certified` to `Certified - Withdrawn`;
 `WORKSITE_COUNTY` was blank in about 94 percent of old rows and is populated in the new files.
 Foundry and `out/lca_fy2026.csv` were still built from the old file.
+Rebuilt 2026-12-09 from the four new files: TX + H-1B + certified 9,207 / 14,632 / 26,348 / 12,903,
+63,090 rows, zero duplicate `CASE_NUMBER`, `DECISION_DATE` 2025-10-01 to 2026-09-30.
 
 Corroborated by `CASE_NUMBER` overlap: FY2024 is exactly zero across all six quarter pairs;
 FY2025 has 1,731 duplicates (0.29 percent), all involving Q1. Cumulative files would overlap
