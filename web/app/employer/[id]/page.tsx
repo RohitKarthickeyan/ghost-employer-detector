@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { getEmployer, getFilings } from "../../../lib/data";
+import Explanation from "./Explanation";
 
 const v = (x: unknown) => (x == null || x === "" ? "" : String(x));
 const money = (x: unknown) => (x == null ? "" : `$${Math.round(Number(x)).toLocaleString()}`);
@@ -54,7 +55,7 @@ export default async function EmployerPage({ params }: { params: Promise<{ id: s
       ) : (
         <p>No scored rule fired.</p>
       )}
-      {/* explanation panel mounts here */}
+      {e.risk_tier !== "LOW" && <Explanation id={e.employer_id} />}
 
       <h2>USCIS</h2>
       {e.in_uscis_hub === 1 ? (
