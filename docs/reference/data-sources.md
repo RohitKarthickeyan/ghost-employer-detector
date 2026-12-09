@@ -168,3 +168,7 @@ pair.
 
 Hub methodology:
 https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub/understanding-our-h-1b-employer-data-hub
+
+**Empty quoted fields are null.** `out/*.csv` holds `""` fields that Foundry's Spark ingest reads
+as null. `pipeline/io.py` reads with `null_values=[""]` to match; without it `lca_filing_objects`
+showed ~100k mismatches on `secondary_entity_name`, `attorney_email`, `lawfirm_name`, `preparer_business_name`.
